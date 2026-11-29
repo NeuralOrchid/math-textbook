@@ -3602,3 +3602,113 @@ $(x-1)(x^2+ax-a+1)=0$
     \task \(0 < a < 3\)
 \end{tasks}
 \end{example}
+
+\subsection{عدد طلایی}
+
+\begin{minipage}[c]{0.60\textwidth}
+مستطیل طلایی، مستطیلی است که نسبتِ مجموع طول و عرض آن به طول آن برابر باشد با نسبت طول به عرض مستطیل.
+
+$$\frac{x}{y} = \frac{x+y}{x}$$
+
+نسبت طول به عرض این مستطیل را نسبت طلایی می‌گویند.
+
+\end{minipage} \hfill
+\begin{minipage}[c]{0.36\textwidth}
+\begin{tikzpicture}[
+    x=0.62cm, y=0.62cm,
+    >=Stealth,
+    line cap=round, line join=round,
+  ]
+
+  % ---------------- parameters -----------------
+  \def\h{4}                         % short side  = y
+  \pgfmathsetmacro\w{\h*1.618034}   % long  side  = x
+  % successive square sides (divide by phi each time)
+  \pgfmathsetmacro\sB{\h/1.618034}
+  \pgfmathsetmacro\sC{\sB/1.618034}
+  \pgfmathsetmacro\sD{\sC/1.618034}
+  \pgfmathsetmacro\sE{\sD/1.618034}
+  \pgfmathsetmacro\yB{\h-\sB}       % bottom edge of square B
+  \pgfmathsetmacro\xC{\w-\sC}       % left   edge of square C
+
+  % ---------------- outer golden rectangle -----
+  \draw[thick, fill=blue!5] (0,0) rectangle (\w,\h);
+
+  % ---------------- the squares -----------------
+  \draw[thick] (0,0)            rectangle (\h,\h);         % A
+  \draw[thick] (\h,\yB)         rectangle (\w,\h);         % B
+  \draw[thick] (\xC,0)          rectangle (\w,\yB);        % C
+  \draw[thick] (\h,0)           rectangle (\h+\sD,\sD);    % D
+  \draw[thick] (\h,\sD)         rectangle (\h+\sE,\yB);    % E
+
+  % ---------------- golden spiral ---------------
+  \draw[MPSecondary, very thick] (0,0)      arc (180:90:\h); 
+  \draw[MPSecondary, very thick] (\h,\h)    arc (90:0:\sB);     
+  \draw[MPSecondary, very thick] (\w,\yB)   arc (0:-90:\sC);    
+  \draw[MPSecondary, very thick] (\xC,0)    arc (270:180:\sD);  
+  \draw[MPSecondary, very thick] (\h,\sD)   arc (180:90:\sE);
+
+  % ---------------- dimension arrows ------------
+  \def\d{0.8}
+  \draw[<->] (0,-\d) -- (\w,-\d) node[midway, below] {\large $x$};
+  \draw[<->] (-\d,0) -- (-\d,\h) node[midway, left]  {\large $y$};
+
+  % thin extension lines
+  \draw[gray, dashed] (0,0)  -- (0,-\d-0.15);
+  \draw[gray, dashed] (\w,0) -- (\w,-\d-0.15);
+  \draw[gray, dashed] (0,0)  -- (-\d-0.15,0);
+  \draw[gray, dashed] (0,\h) -- (-\d-0.15,\h);
+
+  % optional: the defining equation next to the figure
+  % \node[right, align=left] at (\w+0.4,\h/2)
+  %   {$\dfrac{x}{y}=\varphi\approx1.618$};
+
+\end{tikzpicture}
+\end{minipage}
+
+عرض مستطیل را $y=1$ در نظر می‌گیریم تا این نسبت را محاسبه کنیم:
+\hfill
+$\frac{x+1}{x}=\frac{x}{1}$
+
+\[
+\Longrightarrow x^2 = x+1 \Rightarrow x^2 - x - 1 = 0 \Rightarrow x = \frac{-b\pm \sqrt{\Delta}}{2a} \left\{
+    \begin{aligned}
+        x_1 &= \frac{1 + \sqrt{5}}{2} = \varphi\approx1.618 \quad \text{\rl{عدد طلایی}}
+        \\
+        x_2 &= \frac{1 - \sqrt{5}}{2} \quad \text{\rl{غیر قابل قبول}}
+    \end{aligned}
+\right.
+\]
+
+\begin{example}
+    اگر $x$ عدد طلایی باشد، حاصل $4x^2-2\sqrt{5}$ برابر با کدام است؟
+    
+    \begin{tasks}(2)
+        \task \(-4\sqrt{5}\)
+        \task \(4\sqrt{5}\)
+        \task \(26\)
+        \task \(6\)
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    نسبت طول به عرض یک مستطیل 5 به 4 است. با افزایش طول مستطیل، یک مستطیل طلایی خواهیم داشت.
+    نسبت مساحت مستطیل طلایی به مستطیل اولیه کدام است؟
+    \hfill{\small\color{MPSecondary}(کنکور سراسری 1402)}
+
+    \begin{tasks}(2)
+        \task \(0/3+\sqrt{5}\)
+        \task \(0/2(1+\sqrt{5})\)
+        \task \(0/6+0/2\sqrt{5}\)
+        \task \(0/4(1+\sqrt{5})\)
+    \end{tasks}
+\end{example}
+
+\begin{remark}[معادلات گویا]
+    معادلاتی که در آن‌ها مجهول در مخرج یک عبارت گویا (کسری با صورت و مخرج چند جمله‌ای) قرار دارد.
+\end{remark}
+
+\begin{remark}
+    برای حل یک معادلۀ گویا می‌توان دو طرف تساوی را پس از تجزیه کردن مخرج‌ها، در کوچک‌ترین مضرب مشترک(ک‌م‌م) مخرج‌ها ضرب کرد تا معادله از شکل کسری خارج شود. جواب‌های بدست آمده نباید مخرج هیچ یک از کسرها را صفر کنند و این جواب‌ها باید در معادلۀ اولیه صدق نمایند.
+\end{remark}
+
