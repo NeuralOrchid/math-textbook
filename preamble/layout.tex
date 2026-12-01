@@ -17,29 +17,94 @@
 
 \automark[section]{chapter}
 
-\ihead{\headmark}
+
+% ------------------------------------------
+% CHAPTER NUMBER IN WORDS
+% ------------------------------------------
+
+% Chapter number in ordinal words
+\renewcommand*{\chaptermarkformat}{%
+    فصل~\tartibi{chapter}\enskip
+}
+
+% ------------------------------------------
+% SCHOOL LOGO
+% ------------------------------------------
+
+\newcommand*{\MPHeaderLogo}{%
+    \raisebox{-0.15\height}{%
+        \includegraphics[
+            height=6.5mm,
+            keepaspectratio
+        ]{assets/logo-ofogh.pdf}%
+    }%
+}
+
+
+% ------------------------------------------
+% INNER HEADER
+% ------------------------------------------
+
+\ihead{%
+    \ifodd\value{page}%
+        % Odd pages: school logo
+        \MPHeaderLogo
+    \else
+        % Even pages: chapter title
+        {%
+            \bfseries
+            \color{MPPrimary}%
+            \headmark
+        }%
+    \fi
+}
+
+
+% ------------------------------------------
+% OUTER HEADER
+% ------------------------------------------
+
+\ohead{%
+    \ifodd\value{page}%
+        % Odd pages: teacher
+        {%
+            \color{MPSecondary}%
+            مدرس: \bfseries آرمان رضایی
+        }%
+    \else
+        % Even pages: course name
+        {%
+            \color{MPTextMuted}%
+            ریاضی یازدهم تجربی
+        }%
+    \fi
+}
+
+
+% ------------------------------------------
+% HEADER TYPOGRAPHY
+% ------------------------------------------
 
 \setkomafont{pagehead}{
     \normalfont
+    \persiansffamily
     \small
     \color{MPSecondary}
 }
 
-\setkomafont{pagenumber}{
-    \normalfont
-    \small
-    \bfseries
-    \color{MPSecondary}
-}
 
-% Modern KOMA-Script configuration
+% ------------------------------------------
+% HEADER SEPARATOR
+% ------------------------------------------
+
 \KOMAoptions{
-    headsepline=0.4pt
+    headsepline=0.35pt
 }
 
 \setkomafont{headsepline}{
-    \color{MPSecondary}
+    \color{MPBorder}
 }
+
 
 \pagestyle{scrheadings}
 
