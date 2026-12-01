@@ -10,7 +10,6 @@
 \newenvironment{example}{%
 
     \par
-    \addvspace{0.4\baselineskip}%
     \noindent
 
     \refstepcounter{mpexample}%
@@ -21,4 +20,7 @@
         \bfseries
         \color{MPSecondary}%
         مثال~\thempexample)%
-    }}\nobreak\hspace{0.5em}\ignorespaces}{\ignorespacesafterend}
+    }}\nobreak\hspace{0.5em}\ignorespaces}{
+        \addvspace{0.4\baselineskip}
+        \ignorespacesafterend
+    }
