@@ -1,0 +1,97 @@
+\chapter{ترسیم‌های هندسی}
+
+\begin{minipage}[c]{0.71\textwidth}
+    \vspace{0pt}
+
+        دایره $C(O,r)$ را در نظر بگیرید.
+
+        هر نقطه که از نقطۀ $O$ به فاصلۀ $r$ باشد، روی دایره قرار دارد و
+        
+        هر نقطه که روی دایره باشد، از نقطۀ $O$ به فاصلۀ $r$ است.
+
+\end{minipage}\hfill\begin{minipage}[c]{0.25\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.8cm,
+        y=0.8cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % Circle
+        \fill[MPSecondary!5] (0,0) circle (1.55);
+        \draw[line width=1.2pt] (0,0) circle (1.55);
+
+        % Radius
+        \draw[line width=1pt] (0,0) -- (1.55,0);
+        \node[below=2pt] at (0.8,0) {$r$};
+
+        % Center
+        \fill (0,0) circle (1.6pt);
+        \node[below left=2pt] at (0,0) {$O$};
+
+        % Circle label
+        \node[below=5pt] at (0,-1.55) {$C$};
+
+    \end{tikzpicture}
+\end{minipage}
+
+نقاط داخل دایره $C(O,r)$:
+
+نقاط بیرون دایره $C(O,r)$:
+
+\begin{example}
+اگر $AB=10$ باشد، چند نقطه در صفحه می‌توان یافت که از $A$ به فاصلۀ $6$ و از $B$ به فاصلۀ $4$ باشند؟
+
+\begin{tasks}(4)
+    \task $0$
+    \task $1$
+    \task $2$
+    \task بی‌شمار
+\end{tasks}
+\end{example}
+
+\begin{example}
+نقطۀ $T$ به فاصلۀ $3x+1$ از خط $d$ قرار دارد. اگر هیچ نقطه‌ای روی خط $d$ به فاصلۀ $10$ تا نقطۀ $T$ وجود نداشته باشد، مقدار $x$ کدام گزینه می‌تواند باشد؟
+
+\begin{tasks}(2)
+    \task $1$
+    \task $2$
+    \task $3$
+    \task $4$
+\end{tasks}
+\end{example}
+
+\begin{minipage}[c]{0.58\textwidth}
+\begin{example}
+مربعی به ضلع $4$ مفروض است. اگر $A$ ناحیه‌ای درون مربع باشد که هر نقطه درون آن ناحیه، فاصله‌اش از تمام رأس‌های مربع بیشتر از یک باشد، بیشترین مساحت ناحیۀ $A$ کدام است؟
+
+\begin{tasks}(1)
+    \task $16-\pi$
+    \task $16-2\pi$
+    \task $\pi$
+    \task $\dfrac{\pi}{4}$
+\end{tasks}
+\end{example}
+\end{minipage}\hfill\begin{minipage}[c]{0.39\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.9cm,
+        y=0.9cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % Square with side length 4
+        \draw[line width=1.1pt] (0,0) rectangle (4,4);
+
+        % Unit marks on all four sides
+        \foreach \t in {1,2,3} {
+            \draw[line width=0.9pt] (\t,4) -- ++(0,-0.14); % Top side
+            \draw[line width=0.9pt] (\t,0) -- ++(0,0.14); % Bottom side
+            \draw[line width=0.9pt] (0,\t) -- ++(0.14,0); % Left side
+            \draw[line width=0.9pt] (4,\t) -- ++(-0.14,0); % Right side
+        }
+
+    \end{tikzpicture}
+\end{minipage}
