@@ -3853,7 +3853,6 @@ $\displaystyle \frac{x+1}{x}=\frac{x}{1}$
         \sqrt{x+\sqrt{x-2}}-\sqrt{2-x}
     \)
     چند ریشهٔ حقیقی دارد؟
-
     \hfill {\small\color{MPSecondary}(دی 1401)}
 
     \begin{tasks}(2)
@@ -3925,3 +3924,195 @@ $\displaystyle \frac{x+1}{x}=\frac{x}{1}$
         \item در صورت وجود، جواب دیگر را بیابید.
     \end{enumerate}
 \end{example}
+
+\begin{remark}[قضیه]
+فاصلۀ نقطۀ
+$\displaystyle \Point{A}{x_1}{y_1}$
+از خط
+$\displaystyle L: ax+by+c=0$
+برابر است با:
+\hfill
+$\displaystyle AH = \frac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$
+\end{remark}
+
+\begin{minipage}[c]{0.45\textwidth}
+\begin{remark}[اثبات]
+\begin{center}
+\begin{tikzpicture}[
+    scale=0.95,
+    line cap=round,
+    line join=round
+]
+    % Points
+    \coordinate (H) at (0,0);
+    \coordinate (A) at (-0.42,1.2);
+    \coordinate (P) at (-2.7,-0.945);
+    \coordinate (Q) at (2.7,0.945);
+
+    % Line L
+    \draw[thick] (P)--(Q)
+        node[pos=0.82, above, sloped] {$ax+by+c=0$};
+
+    % Perpendicular line Delta
+    \draw[thick, densely dotted] (A)--(0.42,-1.2);
+
+    % Right angle mark
+    \draw[thick]
+        (H)--(0.141,0.049)
+        --(0.091,0.190)
+        --(-0.049,0.141);
+
+    % Labels
+    \fill (A) circle (1.2pt);
+    \node[above right] at (A)
+        {$\Point{A}{x_1}{y_1}$};
+
+    \node[below left] at (P) {$L$};
+    \node[below right] at (0.42,-1.2) {$\Delta$};
+    \node[below right] at (H) {$H$};
+
+\end{tikzpicture}
+\end{center}
+\end{remark}
+\end{minipage}
+\begin{minipage}[c]{0.45\textwidth}
+شیب خط $L$ برابر است با:
+\hfill
+$\displaystyle m=-\frac{a}{b}$
+
+شیب خط $\Delta$ برابر است با:
+\hfill
+$\displaystyle m'=\frac{b}{a}$
+
+معادلۀ خط $\Delta$:
+\hfill
+$\displaystyle y-y_1=\frac{b}{a}(x-x_1)$
+
+یا
+\hfill
+$\displaystyle \frac{y-y_1}{b}=\frac{x-x_1}{a} \quad \text{(I)}$
+
+\end{minipage}
+
+
+
+
+
+نقطۀ $H$ محل برخورد دو خط $L$ و $\Delta$ است.
+\hfill
+$ \displaystyle \text{(I)} \quad
+\frac{y-y_1}{b}
+=
+\frac{x-x_1}{a}
+=k $
+
+
+
+
+\[
+\left\{
+    \begin{aligned}
+        x&=ak+x_1
+        \\
+        y&=bk+y_1
+    \end{aligned}
+\right. \qquad \text{\rl{مختصات نقاط روی $\Delta$:}}
+\]
+
+در معادلۀ خط $L$ قرار می‌دهیم:
+\hfill
+$ \displaystyle \quad
+a(ak+x_1)+b(bk+y_1)+c=0
+$
+
+
+\[
+\Longrightarrow
+\boxed{
+k=-\frac{ax_1+by_1+c}{a^2+b^2}
+}
+\]
+
+اکنون با استفاده از فاصلۀ دو نقطه داریم:
+
+\[
+AH
+=\sqrt{(x-x_1)^2+(y-y_1)^2}\\[6pt]
+=\sqrt{a^2k^2+b^2k^2}\\[6pt]
+=|k|\sqrt{a^2+b^2}\\[6pt]
+=\frac{|ax_1+by_1+c|}
+{\sqrt{a^2+b^2}}
+\]
+
+% عبارت داخل کادر در تصویر اصلی خوانایی کافی ندارد؛
+% بنابراین از حدس زدن و بازنویسی آن خودداری شده است.
+
+\subsection{مخصوص دانش‌آموزان علاقمند}
+
+% ------------------------------------------------
+% فاصله دو خط موازی
+% ------------------------------------------------
+
+\begin{center}
+\begin{tikzpicture}[
+    scale=1,
+    line cap=round,
+    line join=round
+]
+    % Parallel lines
+    \coordinate (A) at (0,0.6);
+    \coordinate (B) at (0,-0.9);
+
+    % Upper line d
+    \draw[thick,->] (-2.7,0.6)--(1.8,0.6);
+    \node[above] at (-1.9,0.6) {$ax+by+c=0$};
+    \node[right] at (2,0.6) {$d$};
+
+    % Lower line d'
+    \draw[thick,->] (-2.7,-0.9)--(1.8,-0.9);
+    \node[below] at (-1.9,-0.9) {$ax+by+c'=0$};
+    \node[right] at (2,-0.9) {$d'$};
+
+    % Perpendicular segment
+    \draw[thick,densely dotted] (A)--(B);
+
+    % Right angle marks
+    \draw[thick]
+        (A)--(0.15,0.6)--(0.15,0.45)--(0,0.45);
+
+    \draw[thick]
+        (B)--(0.15,-0.9)--(0.15,-0.75)--(0,-0.75);
+
+    % Point A and labels
+    \fill (A) circle (1.3pt);
+    \node[above right] at (A)
+        {$\Point{A}{x_1}{y_1}$};
+
+    \node[right] at (0.12,-0.15) {$L$};
+
+\end{tikzpicture}
+\end{center}
+
+فاصلۀ دو خط موازی $d$ و $d'$:
+
+فاصلۀ نقطۀ $A$ از خط $d'$:
+
+\[
+L=\frac{|ax_1+by_1+c'|}
+        {\sqrt{a^2+b^2}}
+\]
+
+مختصات نقطۀ $A$ در معادلۀ خط $d$ صدق می‌کند؛ پس:
+$\displaystyle
+ax_1+by_1+c=0$
+بنابراین:
+$\displaystyle
+ax_1+by_1=-c$
+
+در نتیجه:
+\[
+\boxed{
+L=\frac{|-c+c'|}
+        {\sqrt{a^2+b^2}}
+}
+\]
