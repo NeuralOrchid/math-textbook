@@ -1,8 +1,6 @@
 \chapter{ترسیم‌های هندسی}
 
 \begin{minipage}[c]{0.71\textwidth}
-    \vspace{0pt}
-
         دایره $C(O,r)$ را در نظر بگیرید.
 
         هر نقطه که از نقطۀ $O$ به فاصلۀ $r$ باشد، روی دایره قرار دارد و
@@ -19,7 +17,6 @@
     ]
 
         % Circle
-        \fill[MPSecondary!5] (0,0) circle (1.55);
         \draw[line width=1.2pt] (0,0) circle (1.55);
 
         % Radius
@@ -93,5 +90,173 @@
             \draw[line width=0.9pt] (4,\t) -- ++(-0.14,0); % Right side
         }
 
+    \end{tikzpicture}
+\end{minipage}
+
+
+\begin{minipage}[c]{0.71\textwidth}
+\begin{example}
+پاره‌خط $AB$ به طول $L$ مفروض است. اگر با توجه به مقدار $L$، فقط یک نقطه در صفحه وجود داشته باشد که از $A$ به فاصله $4$ و از $B$ به فاصله $6$ باشد، آنگاه مجموع مقادیر ممکن برای $L$ کدام است؟ 
+
+\begin{tasks}(2)
+    \task $6$
+    \task $12$
+    \task $10$
+    \task $9$
+\end{tasks}
+\end{example}
+
+\end{minipage}\hfill
+\begin{minipage}[c]{0.25\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.75cm,
+        y=0.75cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % External tangency
+        \draw[line width=1.1pt]
+            (0,2.4) circle (0.85);
+
+        \draw[line width=1.1pt]
+            (1.95,2.4) circle (1.10);
+
+        % Internal tangency
+        \draw[line width=1.1pt]
+            (0.95,0) circle (1.05);
+
+        \draw[line width=1.1pt]
+            (1.20,0) circle (0.80);
+
+    \end{tikzpicture}
+\end{minipage}
+
+\vspace{0.4\baselineskip}
+
+\begin{minipage}[c]{0.57\textwidth}
+
+خطی مانند $d$ را در نظر بگیرید. تمام نقاطی را که به فاصلۀ $2$ سانتی‌متر از خط $d$ هستند مشخص کنید.
+
+\end{minipage}\hfill
+\begin{minipage}[c]{0.37\textwidth}
+    \centering
+
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % Given line
+        \draw[line width=1.2pt]
+            (0,0) -- (5.0,0);
+
+        % Line label
+        \node[right=3pt] at (5.0,0) {$d$};
+
+    \end{tikzpicture}
+\end{minipage}
+
+\vspace{0.4\baselineskip}
+
+\begin{minipage}[c]{0.64\textwidth}
+\begin{example}
+نقطۀ $A$ به فاصلۀ $5$ سانتی‌متر از خط $d$ قرار دارد. چند نقطه وجود دارد که فاصله‌شان از $A$ برابر $4$ و از خط $d$ برابر $2$ باشد؟
+\end{example}
+
+\end{minipage}\hfill
+\begin{minipage}[c]{0.31\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.8cm,
+        y=0.8cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % Horizontal line
+        \draw[line width=1.2pt]
+            (0,0) -- (5.2,0);
+
+        % Point A and perpendicular projection
+        \coordinate (P) at (1.75,1.65);
+
+        \fill (P) circle (1.8pt);
+
+        \node[above right=2pt] at (P) {$A$};
+
+        % Dotted perpendicular
+        \draw[
+            dotted,
+            line width=1.2pt
+        ]
+            (P) -- (1.75,0);
+
+        % Right-angle marker
+        \draw[line width=0.9pt]
+            (1.55,0) -- (1.55,0.20) -- (1.75,0.20);
+
+        % Distance brace
+        \draw[
+            decorate,
+            decoration={
+                brace,
+                amplitude=5pt
+            },
+            line width=0.9pt
+        ]
+            (1.35,0.05) -- (1.35,1.60);
+
+        % Distance label
+        \node[left=7pt] at (1.35,0.82) {$5$};
+
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{0.64\textwidth}
+\begin{example}
+مربعی $ABCD$ به ضلع $3$ مفروض است. چند نقطه روی محیط مربع $ABCD$ وجود دارد که فاصله‌شان از قطر $AC$ برابر $\dfrac{3}{2}$ است؟
+
+\begin{tasks}(2)
+    \task $4$
+    \task $2$
+    \task $1$
+    \task صفر
+\end{tasks}
+\end{example}
+
+\end{minipage}\hfill
+\begin{minipage}[c]{0.31\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.9cm,
+        y=0.9cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % Square ABCD
+        \draw[line width=1.1pt]
+            (0,0) rectangle (3,3);
+
+        % Diagonal AC
+        \draw[
+            dotted,
+            line width=1.2pt
+        ]
+            (0,3) -- (3,0);
+
+        % Vertex labels
+        \node[above left=2pt] at (0,3) {$A$};
+        \node[above right=2pt] at (3,3) {$B$};
+        \node[below right=2pt] at (3,0) {$C$};
+        \node[below left=2pt] at (0,0) {$D$};
+
+        % Right-angle marker at C
+        \draw[line width=0.8pt]
+            (2.76,0) -- (2.76,0.24) -- (3,0.24);
     \end{tikzpicture}
 \end{minipage}
