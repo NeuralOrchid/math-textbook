@@ -35,7 +35,7 @@
 \newcommand*{\MPHeaderLogo}{%
     \raisebox{-0.15\height}{%
         \includegraphics[
-            height=11.5mm,
+            height=8.2mm,
             keepaspectratio
         ]{assets/logo-ofogh.pdf}%
     }%
@@ -48,10 +48,11 @@
 
 \ihead{%
     \ifodd\value{page}%
-        % Odd pages: school logo
-        \hfill\MPHeaderLogo
+        % Odd pages: school logo — move toward center
+        \hfill\raisebox{1mm}{\MPHeaderLogo}\hspace*{8.5mm}%
     \else
-        % Even pages: chapter title
+        % Even pages: chapter title — move slightly right
+        \hspace*{7mm}%
         {%
             \bfseries
             \color{MPPrimary}%
@@ -71,12 +72,6 @@
         {%
             \color{MPSecondary}%
             مدرس: \bfseries عبدالطیف پَقه
-        }%
-    \else
-        % Even pages: course name
-        {%
-            \color{MPTextMuted}%
-            \hfill ریاضی یازدهم تجربی
         }%
     \fi
 }
@@ -106,103 +101,56 @@
 % Custom geometric header ornament
 \newcommand*{\MPHeaderOrnament}{%
     \begin{tikzpicture}[x=1pt,y=1pt,baseline=0pt]
+        \draw[white, line width=1pt] (0,0) circle (1pt);
+        \draw[white, line width=1pt] (\paperwidth,0) circle (1pt);
+
         \ifodd\value{page}%
-            % ==================================
-            % ODD PAGES — SPINE ON THE LEFT
-            % ==================================
-
-            % Main line and curved flourish
             \draw[
                 MPRibbonFrame,
                 line width=1.15pt,
                 line cap=round,
-                line join=round
+                line join=round,
+                rounded corners=12pt
             ]
-                (10,0)
-                .. controls (17,0) and (18,3.2) .. (25,3.2)
-                .. controls (32,3.2) and (33,0) .. (40,0)
-                -- (\the\dimexpr\layerwidth-7pt\relax,0);
+                (\paperwidth-8.5mm-2pt,0)
+                -- (1.2cm,0)
+                -- (1.2cm,-6cm+2pt);
 
-            % Spine diamond
-            \draw[
-                draw=MPRibbonFrame,
-                fill=MPBackground,
-                line width=1.15pt,
-                line join=round
-            ]
-                (0,0) -- (5,4) -- (10,0) -- (5,-4) -- cycle;
-
-            % Diamond center
-            \fill[MPRibbonFrame] (5,0) circle (1.2pt);
-
-            % Outer circular terminal
-            \fill[MPBackground]
-                (\the\dimexpr\layerwidth-5pt\relax,0) circle (2.1pt);
-
-            \draw[
-                MPRibbonFrame,
-                line width=1.15pt
-            ]
-                (\the\dimexpr\layerwidth-5pt\relax,0) circle (2.1pt);
-
+            \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-8.5mm,0) circle (2.1pt);
+            \draw[MPRibbonFrame, line width=1.15pt] (1.2cm,-6cm) circle (2.1pt);
         \else
-            % ==================================
-            % EVEN PAGES — SPINE ON THE RIGHT
-            % ==================================
-
-            % Main line and mirrored curved flourish
             \draw[
                 MPRibbonFrame,
                 line width=1.15pt,
                 line cap=round,
-                line join=round
+                line join=round,
             ]
-                (\the\dimexpr\layerwidth-10pt\relax,0)
-                .. controls
-                    (\the\dimexpr\layerwidth-17pt\relax,0)
-                    and
-                    (\the\dimexpr\layerwidth-18pt\relax,3.2)
-                ..
-                    (\the\dimexpr\layerwidth-25pt\relax,3.2)
-                .. controls
-                    (\the\dimexpr\layerwidth-32pt\relax,3.2)
-                    and
-                    (\the\dimexpr\layerwidth-33pt\relax,0)
-                ..
-                    (\the\dimexpr\layerwidth-40pt\relax,0)
-                -- (7pt,0);
-
-            % Spine diamond
-            \draw[
-                draw=MPRibbonFrame,
-                fill=MPBackground,
-                line width=1.15pt,
-                line join=round
-            ]
-                (\the\layerwidth,0)
-                -- (\the\dimexpr\layerwidth-5pt\relax,4)
-                -- (\the\dimexpr\layerwidth-10pt\relax,0)
-                -- (\the\dimexpr\layerwidth-5pt\relax,-4)
-                -- cycle;
-
-            % Diamond center
-            \fill[MPRibbonFrame]
-                (\the\dimexpr\layerwidth-5pt\relax,0) circle (1.2pt);
-
-            % Outer circular terminal
-            \fill[MPBackground] (5pt,0) circle (2.1pt);
-
+                (8.5mm+2pt,0)
+                -- (3.3cm,0);
+            
+            \node[text=MPRibbonFrame] at (5cm,0) {\rl{ریاضی یازدهم تجربی}};
+            
             \draw[
                 MPRibbonFrame,
-                line width=1.15pt
+                line width=1.15pt,
+                line cap=round,
+                line join=round,
+                rounded corners=12pt
             ]
-                (5pt,0) circle (2.1pt);
+                (6.7cm,0)
+                -- (\paperwidth-1.2cm,0)
+                -- (\paperwidth-1.2cm,-6cm+2pt);
+
+            \draw[MPRibbonFrame, line width=1.15pt] (8.5mm,0) circle (2.1pt);
+            \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-1.2cm,-6cm) circle (2.1pt);
         \fi
     \end{tikzpicture}%
 }
 
-% Replace the standard KOMA-Script separator
+% Full-page ornament layer
 \ModifyLayer[
+    hoffset=0pt,
+    width=\paperwidth,
     contents={\MPHeaderOrnament}
 ]{scrheadings.head.below.line}
 
