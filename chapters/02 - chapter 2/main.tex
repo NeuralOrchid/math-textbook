@@ -1122,10 +1122,228 @@ $x-y+z$
 \begin{example}
 اگر $a$ واسطۀ هندسی بین $x$ و $y$ باشد، کدام تناسب درست است؟
 
-\begin{tasks}(4)
+\begin{tasks}(2)
 \task $\displaystyle \frac{y+a}{x+a} = \frac{y}{x}$
 \task $\displaystyle \frac{a-y}{x-a} = \frac{y}{a}$
 \task $\displaystyle \frac{y+a}{x+a} = \frac{x}{a}$
 \task $\displaystyle \frac{a-y}{x-a} = \frac{y}{x}$
 \end{tasks}
 \end{example}
+
+\begin{remark}[توجه]
+\begin{enumerate}
+    \item استدلالی که از مشاهده و بررسی موضوعی در چند حالت، نتیجه‌ای کلی در آن موضوع گرفته می‌شود یا به اصطلاح «از جزء به کل می‌رسیم»، \underline{استدلال استقرایی} نامیده می‌شود.
+
+    \item استدلال استنتاجی، نتیجه‌گیری منطقی بر پایه‌ی واقعیت‌هایی است که درستی آن‌ها را پذیرفته‌ایم. (از کل به جزء می‌رسد)
+
+    \item نتیجه‌ای که با استدلال استنتاجی به دست می‌آید، قضیه نامیده می‌شود.
+\end{enumerate}
+\end{remark}
+
+\vspace{0.5\baselineskip}
+
+\begin{remark}[نکته]    
+\begin{minipage}[c]{0.45\textwidth}
+    \centering
+    \[
+        S=a\cdot b\cdot\sin\theta
+    \]
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,0);
+        \coordinate (B) at (4,0);
+        \coordinate (C) at (5.3,2);
+        \coordinate (D) at (1.3,2);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--(D)--cycle;
+
+        \node[below=3pt] at (2,0) {$a$};
+        \node[left=3pt] at (0.65,1) {$b$};
+
+        \draw (0.48,0) arc[start angle=0,end angle=56,radius=0.48];
+        \node at (0.78,0.25) {$\theta$};
+    \end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \[
+        S=\frac{1}{2}\,a\cdot b\cdot\sin\theta
+    \]
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,0);
+        \coordinate (B) at (3.5,0);
+        \coordinate (C) at (2.2,2.2);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \node[below=3pt] at (1.75,0) {$a$};
+        \node[left=3pt] at (0.9,1.1) {$b$};
+
+        \draw (0.42,0) arc[start angle=0,end angle=45,radius=0.42];
+        \node at (0.68,0.23) {$\theta$};
+    \end{tikzpicture}
+\end{minipage}
+
+\vspace{0.4\baselineskip}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2.1,2.4);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (5,0);
+        \coordinate (P) at (1.5,0);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt]
+            (A)--(P);
+
+        \node at (1.2,0.65) {$S_1$};
+        \node at (3.2,0.75) {$S_2$};
+
+        \node[below=3pt] at (0.75,0) {$x$};
+        \node[below=3pt] at (3.25,0) {$y$};
+    \end{tikzpicture}
+     \[
+        \frac{S_1}{S_2}=\frac{x}{y}
+    \]
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (1.8,2.3);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.5,0);
+        \coordinate (M) at (2.25,0);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \draw[
+            dotted,
+            line width=1.2pt
+        ]
+            (A)--(M);
+
+        \node at (0.85,0.55) {$S_1$};
+        \node at (3.25,0.55) {$S_2$};
+
+        \node[below] at (M) {$M$};
+        \node[below right] at (0.6,0) {(وسط)};
+    \end{tikzpicture}
+    \[
+        S_1=S_2
+    \]
+\end{minipage}
+\end{remark}
+
+\begin{minipage}[c]{0.65\textwidth}
+\begin{example}
+در شکل زیر $BN=2NC$ و $AM=3MC$ می‌باشد. مساحت مثلث سایه خورده چه کسری از مساحت مثلث $ABC$ است؟
+
+\begin{tasks}(4)
+    \task $\dfrac{1}{3}$
+    \task $\dfrac{1}{4}$
+    \task $\dfrac{3}{8}$
+    \task $\dfrac{2}{9}$
+\end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.30\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.9cm,
+        y=0.6cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2.1,4);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.7,0);
+        \coordinate (N) at (3.13,0);
+        \coordinate (M) at (4.05,1);
+
+        \fill[
+            pattern=dots,
+            pattern color=MPPrimary
+        ]
+            (A)--(N)--(M)--cycle;
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \draw[line width=1.1pt]
+            (A)--(N);
+
+        \draw[line width=1.1pt]
+            (N)--(M);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below=3pt] at (N) {$N$};
+        \node[right=3pt] at (M) {$M$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{remark}[قضیه تالس]
+اگر در مثلث $ABC$، پاره‌خط $DE$ موازی ضلع $BC$ باشد، داریم:
+
+\begin{minipage}[c]{0.58\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.95cm,
+        y=0.65cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2.3,3.8);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (5.2,0);
+        \coordinate (D) at (0.92,1.52);
+        \coordinate (E) at (4.04,1.52);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \draw[line width=1.1pt]
+            (D)--(E);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[left=3pt] at (B) {$B$};
+        \node[right=3pt] at (C) {$C$};
+        \node[left=3pt] at (D) {$D$};
+        \node[right=3pt] at (E) {$E$};
+    \end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.32\textwidth}
+    \centering
+    \[
+        \frac{AD}{DB}=\frac{AE}{EC}
+    \]
+\end{minipage}
+\end{remark}
+
