@@ -1705,3 +1705,101 @@ $x-y+z$
         \task در یک مثلث متساوی‌الاضلاع، هر نیمساز میانه نیز هست.
     \end{tasks}
 \end{example}
+
+
+% --------------------------------------------------
+% برهان خلف و قضایای دو شرطی
+% --------------------------------------------------
+
+\begin{remark}[برهان خلف یا اثبات غیرمستقیم]
+    بدین صورت که به جای اینکه به طور مستقیم از فرض شروع کنیم
+    و به درستی حکم برسیم، فرض می‌کنیم حکم درست نباشد
+    (فرض خلف) و به یک تناقض یا یک نتیجۀ غیرممکن می‌رسیم
+    و به این ترتیب، فرض خلف باطل و درستی حکم ثابت می‌شود.
+\end{remark}
+
+\begin{example}
+    اگر $n\in\mathbb{N}$ و $n^2$ عددی فرد باشد،
+    آنگاه $n$ نیز عددی فرد است.
+\end{example}
+
+% متن اثبات در تصویر وجود ندارد؛ فضای خالی حفظ شده است.
+\noindent\textbf{اثبات:}\par
+\vspace{2.3cm}
+
+% --------------------------------------------------
+% عکس قضیه تالس
+% --------------------------------------------------
+
+\noindent
+\begin{minipage}[c]{0.47\textwidth}
+    \begin{remark}[عکس قضیۀ تالس]
+        \[
+            \frac{AD}{DB}
+            =
+            \frac{AE}{EC}
+            \quad\Longrightarrow\quad
+            DE\parallel BC
+        \]
+    \end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.46\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=1cm,
+        y=1cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % Triangle ABC
+        \coordinate (A) at (0,4);
+        \coordinate (B) at (-2.2,0);
+        \coordinate (C) at (2.7,0);
+
+        % Points D and E on the sides
+        \coordinate (D) at (-0.88,2.4);
+        \coordinate (E) at (1.08,2.4);
+
+        % Triangle sides
+        \draw[line width=1.1pt]
+            (A) -- (B) -- (C) -- cycle;
+
+        % Parallel segment DE
+        \draw[line width=1.1pt]
+            (D) -- (E);
+
+        % Vertex and point labels
+        \node[above=2pt] at (A) {$A$};
+        \node[left=3pt] at (D) {$D$};
+        \node[right=3pt] at (E) {$E$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+
+    \end{tikzpicture}
+\end{minipage}
+
+% متن اثبات در تصویر وجود ندارد؛ فضای خالی حفظ شده است.
+\noindent\textbf{اثبات:}\par
+\vspace{2.8cm}
+
+% --------------------------------------------------
+% قضایای دو شرطی
+% --------------------------------------------------
+
+\begin{remark}
+    قضیۀ تالس و عکس آن هر دو درست‌اند. چنین قضیه‌هایی را
+    \underline{قضیه‌های دو شرطی} می‌نامیم. قضیه‌های دو شرطی را با نماد
+    $\Longleftrightarrow$ (اگر و تنها اگر) بیان می‌کنند.
+\end{remark}
+
+\begin{remark}[مثال‌هایی از قضایای دو شرطی]
+    \par
+    \begin{enumerate}
+        \item در یک مثلث دو ضلع برابرند اگر و تنها اگر
+        زاویه‌های روبه‌رو به آن‌ها با هم برابر باشند.
+
+        \item در یک مثلث متساوی‌الاضلاع، یک پاره‌خط نیم‌ساز
+        است اگر و تنها اگر میانه باشد.
+    \end{enumerate}
+\end{remark}
