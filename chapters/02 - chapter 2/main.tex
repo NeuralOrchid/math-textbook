@@ -2475,3 +2475,147 @@ $x-y+z$
         \node[left=4pt] at (0.375,1.5) {$3$};
     \end{tikzpicture}
 \end{minipage}
+
+\section{تشابه مثلث‌ها}
+
+\noindent
+\begin{minipage}[c]{0.40\textwidth}
+    دو مثلث $\overset{\triangle}{ABC}$ و $\overset{\triangle}{A'B'C'}$ متشابه هستند، هرگاه زوایای متناظرشان برابر باشند و نسبت اضلاع متناظر در دو مثلث یکسان باشد.
+\end{minipage}\hfill
+\begin{minipage}[c]{0.57\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0.882,1.232);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (2.8,-0.154);
+
+        \coordinate (Ap) at (4.592,1.134);
+        \coordinate (Bp) at (3.682,-0.896);
+        \coordinate (Cp) at (7.868,-0.308);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt] (Ap)--(Bp)--(Cp)--cycle;
+
+        \foreach \P in {A,B,C,Ap,Bp,Cp}
+            \fill (\P) circle (1.7pt);
+
+        \node[above=3pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+
+        \node[above=3pt] at (Ap) {$A'$};
+        \node[below left=2pt] at (Bp) {$B'$};
+        \node[right=3pt] at (Cp) {$C'$};
+    \end{tikzpicture}
+\end{minipage}
+
+\[
+\overset{\triangle}{ABC} \sim \overset{\triangle}{A'B'C'}
+\Longleftrightarrow
+\begin{cases}
+\hat A=\hat A',\quad
+\hat B=\hat B',\quad
+\hat C=\hat C',\\[6pt]
+\dfrac{AB}{A'B'}=
+\dfrac{AC}{A'C'}=
+\dfrac{BC}{B'C'}.
+\end{cases}
+\]
+
+\begin{remark}[نسبت تشابه(K)]
+    در این صورت نسبت اضلاع متناظر دو مثلث را \underline{نسبت تشابه} دو مثلث می‌نامیم.
+\end{remark}
+
+\begin{example}
+    مثلاً اگر
+    $\dfrac{AB}{A'B'}=\dfrac{2}{3}$
+    باشد، می‌گوییم مثلث $\overset{\triangle}{ABC}$ با مثلث $\overset{\triangle}{A'B'C'}$ به نسبت
+    $K=\dfrac{2}{3}$
+    متشابه است.
+\end{example}
+
+\begin{remark}[توجه]
+    \begin{enumerate}[label=\arabic*.]
+        \item هرگاه دو زاویه از مثلثی با دو زاویه از مثلث دیگر برابر باشند، دو مثلث متشابه‌اند. \textup{(ز.ز)}
+
+        \item هرگاه اندازه‌های دو ضلع از مثلثی با اندازه‌های دو ضلع از مثلث دیگر متناسب باشند و زاویۀ بین آن‌ها هم‌اندازه باشد، دو مثلث متشابه‌اند. \textup{(ض.ز.ض)}
+
+        \item هرگاه اندازه‌های سه ضلع از مثلثی با اندازه‌های سه ضلع از مثلث دیگر متناسب باشند، دو مثلث متشابه‌اند. \textup{(ض.ض.ض)}
+        
+        \item اگر دو مثلث $\overset{\triangle}{ABC}$ و $\overset{\triangle}{A'B'C'}$ متشابه باشند و نسبت تشابه (نسبت اضلاع) برابر $K$ باشد، در موارد زیر:
+    \end{enumerate}
+\end{remark}
+
+
+\begin{enumerate}
+    \begin{minipage}[c]{0.36\textwidth}
+        \item نسبت ارتفاع‌ها، نیمسازها و میانه‌های نظیر دو مثلث برابر $K$ است.
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.61\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (Ap) at (0.938,1.162);
+            \coordinate (Bp) at (0,0);
+            \coordinate (Cp) at (2.8,-0.168);
+            \coordinate (Hp) at (0.865,-0.052);
+
+            \coordinate (A) at (4.214,1.162);
+            \coordinate (B) at (3.57,-0.882);
+            \coordinate (C) at (7.658,0.126);
+            \coordinate (H) at (4.652,-0.615);
+
+            \draw[line width=1.1pt] (Ap)--(Bp)--(Cp)--cycle;
+            \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+
+            \draw[dashed,line width=1pt] (Ap)--(Hp);
+            \draw[dashed,line width=1pt] (A)--(H);
+
+            \draw[line width=0.8pt]
+                (Hp)--(0.975,-0.058)--(0.982,0.051)--(0.872,0.058);
+
+            \draw[line width=0.8pt]
+                (H)--(4.759,-0.589)--(4.733,-0.482)--(4.626,-0.508);
+
+            \foreach \P in {Ap,Bp,Cp,A,B,C}
+                \fill (\P) circle (1.7pt);
+
+            \node[above] at (Ap) {$A'$};
+            \node[below left] at (Bp) {$B'$};
+            \node[below right] at (Cp) {$C'$};
+
+            \node[above left] at (A) {$A$};
+            \node[below left] at (B) {$B$};
+            \node[right] at (C) {$C$};
+
+            \node[left] at (0.50,0.65) {$a'$};
+            \node[above right] at (2.03,0.55) {$b'$};
+            \node[below] at (1.42,-0.22) {$c'$};
+            \node[right] at (1.02,0.52) {$h'$};
+
+            \node[left] at (3.89,0.14) {$a$};
+            \node[above] at (6.0,0.76) {$b$};
+            \node[below] at (5.6,-0.46) {$c$};
+            \node[right] at (4.48,0.30) {$h$};
+        \end{tikzpicture}
+    \end{minipage}
+
+    \item نسبت محیط‌های دو مثلث برابر $K$ است.
+    \hfill
+    $ \displaystyle
+        \frac{a}{a'}=
+        \frac{b}{b'}=
+        \frac{c}{c'}=K
+        \Longrightarrow
+        \underline{\hspace{2.3cm}}=K
+    $
+
+    \item نسبت مساحت‌های دو مثلث برابر $K^2$ می‌باشد.
+    \hfill
+    $\displaystyle \frac{S}{S'}=\frac{\frac{1}{2}ch}{\frac{1}{2}c'h'}$
+\end{enumerate}
