@@ -1803,3 +1803,189 @@ $x-y+z$
         است اگر و تنها اگر میانه باشد.
     \end{enumerate}
 \end{remark}
+
+\begin{remark}[مثال نقض]
+به مثالی که از آن برای رد یک حکم کلی استفاده می‌شود، مثال نقض می‌گوییم.
+«همه اعداد اول فردند» یک حکم کلی در مورد تمام اعداد اول است.
+\end{remark}
+
+\begin{example}
+اگر بخواهیم حکم «اگر $x$ عدد گنگ باشد، آنگاه $2x^2-4x+5$ همواره عددی گنگ است» را رد کنیم، از کدام عدد زیر به عنوان مثال نقض استفاده کنیم؟
+
+\begin{tasks}(2)
+    \task $2\sqrt{3}+2$
+    \task $3\sqrt{2}-2$
+    \task $5\sqrt{2}+1$
+    \task $4\sqrt{2}+5$
+\end{tasks}
+\end{example}
+
+
+\begin{minipage}[c]{0.25\textwidth}
+    \begin{remark}[نکته ۱]
+        در مثلث $ABC$، $M$ و $N$ وسط اضلاع باشند، آنگاه:
+    \end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.35\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        scale=0.72,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,3.8);
+        \coordinate (B) at (-1,0);
+        \coordinate (C) at (4,0.2);
+
+        \coordinate (M) at ($(A)!0.5!(B)$);
+        \coordinate (N) at ($(A)!0.5!(C)$);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt] (M)--(N);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[left=2pt] at (M) {$M$};
+        \node[right=2pt] at (N) {$N$};
+
+        \node[below=2pt] at ($(M)!0.5!(N)$) {$x$};
+        \node[below=3pt] at ($(B)!0.5!(C)$) {$2x$};
+    \end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.34\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        scale=0.60,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (TA) at (0,7);
+        \coordinate (TB) at (-3.5,0);
+        \coordinate (TC) at (3.5,0);
+
+        \draw[line width=1.1pt] (TA)--(TB)--(TC)--cycle;
+
+        \foreach \k in {1,...,6}{
+            \pgfmathsetmacro{\h}{7-\k}
+            \pgfmathsetmacro{\w}{\k/2}
+
+            \draw[line width=1pt] (-\w,\h)--(\w,\h);
+            \node[below=1pt,inner sep=1pt] at (0,\h) {$\k x$};
+        }
+
+        \node[below=2pt] at (0,0) {$7x$};
+
+        \foreach \i in {1,...,7}{
+            \pgfmathsetmacro{\t}{\i/7 - 0.07}
+
+            \coordinate (L\i) at ($(TA)!\t!(TB)$);
+            \coordinate (R\i) at ($(TA)!\t!(TC)$);
+
+            \draw[line width=0.8pt]
+                ($(L\i)+(-0.06,0.07)$)--($(L\i)+(0.06,-0.07)$);
+
+            \draw[line width=0.8pt]
+                ($(R\i)+(-0.07,-0.07)$)--($(R\i)+(0.05,0.05)$);
+
+            \draw[line width=0.8pt]
+                ($(R\i)+(-0.12,-0.02)$)--($(R\i)+(0,0.10)$);
+        }
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{0.53\textwidth}
+    \begin{remark}[نکته ۲]
+        اگر وسط‌های اضلاع $ABC$ را به هم وصل کنیم، چهار مثلث هم‌نهشت ایجاد می‌شود.
+    \end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.43\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        scale=0.75,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2,3.5);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.5,0.1);
+
+        \coordinate (M) at ($(A)!0.5!(B)$);
+        \coordinate (N) at ($(A)!0.5!(C)$);
+        \coordinate (P) at ($(B)!0.5!(C)$);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt] (M)--(N)--(P)--cycle;
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[left=2pt] at (M) {$M$};
+        \node[right=2pt] at (N) {$N$};
+        \node[below=2pt] at (P) {$P$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{remark}[نکته ۳]
+    \begin{minipage}[c]{0.65\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            scale=0.82,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0,4);
+            \coordinate (B) at (-2.2,0);
+            \coordinate (C) at (3.2,0);
+
+            \coordinate (D) at ($(A)!0.25!(B)$);
+            \coordinate (F) at ($(A)!0.5!(B)$);
+            \coordinate (E) at ($(A)!0.5!(C)$);
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+
+            \draw[line width=1.1pt] (D)--(E);
+            \draw[line width=1.1pt] (F)--(E);
+            \draw[line width=1.1pt] (F)--(C);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(F)!0.45!(E)$)--($(F)!0.58!(E)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(B)!0.48!(C)$)--($(B)!0.58!(C)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(D)!0.40!(E)$)--($(D)!0.50!(E)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(D)!0.55!(E)$)--($(D)!0.60!(E)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(F)!0.40!(C)$)--($(F)!0.50!(C)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(F)!0.50!(C)$)--($(F)!0.55!(C)$);
+
+            \node[above=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+
+            \draw[decorate,decoration={brace,amplitude=3pt,raise=1pt}]
+                (A)--(D);
+
+            \draw[decorate,decoration={brace,mirror,amplitude=6pt,raise=1pt}]
+                (A)--(F);
+
+            \draw[decorate,decoration={brace,mirror,amplitude=10pt,raise=4pt}]
+                (A)--(B);
+
+            \node[below right=0.5pt] at ($(A)!0.5!(D)$) {$x$};
+            \node[above left=5pt] at ($(A)!0.5!(F)$) {$y$};
+            \node[above left=7pt] at ($(A)!0.5!(B)$) {$z$};
+        \end{tikzpicture}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.22\textwidth}
+        \centering
+        $\displaystyle y^2=x\cdot z$
+    \end{minipage}
+\end{remark}
