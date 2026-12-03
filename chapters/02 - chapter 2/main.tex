@@ -1140,8 +1140,6 @@ $x-y+z$
 \end{enumerate}
 \end{remark}
 
-\vspace{0.5\baselineskip}
-
 \begin{remark}[نکته]    
 \begin{minipage}[c]{0.45\textwidth}
     \centering
@@ -1194,8 +1192,6 @@ $x-y+z$
         \node at (0.68,0.23) {$\theta$};
     \end{tikzpicture}
 \end{minipage}
-
-\vspace{0.4\baselineskip}
 
 \noindent
 \begin{minipage}[c]{0.36\textwidth}
@@ -1347,7 +1343,6 @@ $x-y+z$
 \end{minipage}
 \end{remark}
 
-
 \begin{remark}[توجه]
     اگر دو خط موازی را مورب قطع کنند، آنگاه:
 
@@ -1360,12 +1355,12 @@ $x-y+z$
             =
             \widehat{3}
             =
-            \widehat{6}
+            \widehat{4}
         \]
         \[
             \widehat{5}
             =
-            \widehat{4}
+            \widehat{6}
             =
             \widehat{7}
             =
@@ -1374,7 +1369,7 @@ $x-y+z$
         \[
             \left\{
             \begin{aligned}
-                \widehat{3}+\widehat{4} &= 180^\circ,\\
+                \widehat{3}+\widehat{6} &= 180^\circ,\\
                 \widehat{2}+\widehat{7} &= 180^\circ.
             \end{aligned}
             \right.
@@ -1388,9 +1383,6 @@ $x-y+z$
             line cap=round,
             line join=round
         ]
-            \coordinate (T) at (2.25,2);
-            \coordinate (S) at (1.38,0);
-
             \draw[line width=1.1pt]
                 (0,2) -- (5.2,2);
 
@@ -1400,22 +1392,19 @@ $x-y+z$
             \draw[line width=1.1pt]
                 (0.8,-0.8) -- (3.4,2.8);
 
-            \node[above left=2pt] at (T) {$5$};
-            \node[above right=2pt] at (T) {$1$};
-            \node[below left=2pt] at (T) {$2$};
-            \node[below right=2pt] at (T) {$4$};
+            \node[above left=2pt] at (2.922,2) {$5$};
+            \node[above right=2pt] at (3.022,1.9) {$1$};
+            \node[below left=2pt] at (2.622,2.1) {$2$};
+            \node[below right=2pt] at (2.722,2) {$6$};
 
-            \node[above left=2pt] at (S) {$7$};
-            \node[above right=2pt] at (S) {$3$};
-            \node[below left=2pt] at (S) {$6$};
-            \node[below right=2pt] at (S) {$8$};
+            \node[above left=2pt] at (1.478,0) {$7$};
+            \node[above right=2pt] at (1.578,-0.1) {$3$};
+            \node[below left=2pt] at (1.178,0.1) {$4$};
+            \node[below right=2pt] at (1.278,0) {$8$};
         \end{tikzpicture}
     \end{minipage}
 \end{remark}
 
-\vspace{0.5\baselineskip}
-
-\noindent
 \begin{minipage}[c]{0.56\textwidth}
     \textbf{تعمیم قضیۀ تالس:}
     در مثلث $ABC$، اگر $DE\parallel BC$ باشد، آنگاه:
@@ -1438,7 +1427,7 @@ $x-y+z$
         \coordinate (A) at (2.2,3.8);
         \coordinate (B) at (0,0);
         \coordinate (C) at (4.8,0);
-        \coordinate (D) at (0.99,2.09);
+        \coordinate (D) at (1.21,2.09);
         \coordinate (E) at (3.33,2.09);
 
         \draw[line width=1.1pt]
@@ -1467,14 +1456,8 @@ $x-y+z$
     \end{tikzpicture}
 \end{minipage}
 
-\vspace{0.8\baselineskip}
-
 \begin{example}
-    در شکل زیر اگر $DE\parallel BC$ و
-    \[
-        \frac{AD}{AB}=\frac{3}{7},
-    \]
-    آنگاه مساحت مثلث $ADE$ چند درصد مساحت مثلث $DEC$ است؟
+    در شکل زیر اگر $\dfrac{AD}{AB}=\dfrac{3}{7}$ و $DE\parallel BC$ آنگاه مساحت مثلث $ADE$ چند درصد مساحت مثلث $DEC$ است؟
 
     \par\vspace{0.25\baselineskip}
     \noindent
@@ -1574,4 +1557,151 @@ $x-y+z$
             \node[below=5pt] at ($(Q)!0.5!(P)$) {$10$};
         \end{tikzpicture}
     \end{minipage}
+\end{example}
+
+\begin{example}
+    در شکل مقابل، $\dfrac{MA}{MB}=\dfrac{3}{7}$ و چهارضلعی $MNPB$ متوازی‌الاضلاع است. مساحت مثلث $OMN$ چند درصد مساحت مثلث $AMN$ است؟
+
+    \noindent
+    \begin{minipage}[c]{0.24\textwidth}
+        \begin{tasks}(1)
+            \task $63$
+            \task $60$
+            \task $70$
+            \task $84$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.71\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.72cm,
+            y=0.72cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (1.5,5.6);
+            \coordinate (B) at (0,0);
+            \coordinate (C) at (10,0);
+            \coordinate (M) at (1.05,3.92);
+            \coordinate (N) at (4.05,3.92);
+            \coordinate (P) at (3,0);
+            \coordinate (O) at (3.735,2.744);
+
+            \draw[line width=1.1pt]
+                (A) -- (B) -- (C) -- cycle;
+
+            \draw[line width=1.1pt]
+                (M) -- (N);
+
+            \draw[line width=1.1pt]
+                (P) -- (N);
+
+            \draw[line width=1.1pt]
+                (M) -- (C);
+
+            \draw[
+                -{Stealth[length=2mm]},
+                line width=0.8pt
+            ]
+                ($(B)!0.62!(M)$) -- ($(B)!0.74!(M)$);
+
+            \draw[
+                -{Stealth[length=2mm]},
+                line width=0.8pt
+            ]
+                ($(P)!0.52!(N)$) -- ($(P)!0.64!(N)$);
+
+            \foreach \p in {A,B,C,M,N,P,O} {
+                \fill (\p) circle (1.8pt);
+            }
+
+            \node[above left=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[left=3pt] at (M) {$M$};
+            \node[above right=2pt] at (N) {$N$};
+            \node[below=4pt] at (P) {$P$};
+            \node[right=3pt] at (O) {$O$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    در مثلث $ABC$، $\left(AB=\dfrac{2}{3}AC\right)$، پاره‌خط $ND$ موازی میانهٔ $AM$ است. نسبت $\dfrac{AD}{AE}$ کدام است؟
+    
+    \hfill{\small\color{MPSecondary}(کنکور ریاضی 1394)}
+
+    \begin{minipage}[c]{0.24\textwidth}
+        \begin{tasks}(1)
+            \task $\dfrac{4}{9}$
+            \task $\dfrac{5}{9}$
+            \task $\dfrac{2}{3}$
+            \task $\dfrac{4}{5}$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.71\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.85cm,
+            y=0.85cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (B) at (0,0);
+            \coordinate (C) at (7,0);
+            \coordinate (A) at (2,3.6);
+            \coordinate (D) at (2.8,5.04);
+            \coordinate (M) at (3.5,0);
+            \coordinate (N) at (4.9,0);
+            \coordinate (E) at (4,2.16);
+
+            \draw[line width=1.1pt]
+                (B) -- (D);
+
+            \draw[line width=1.1pt]
+                (A) -- (C);
+
+            \draw[line width=1.1pt]
+                (B) -- (C);
+
+            \draw[line width=1.1pt]
+                (A) -- (M);
+
+            \draw[
+                dotted,
+                line width=1.2pt
+            ]
+                (D) -- (N);
+
+            \foreach \p in {A,B,C,D,E,M,N} {
+                \fill (\p) circle (1.8pt);
+            }
+
+            \node[above left=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[right=3pt] at (C) {$C$};
+            \node[above right=2pt] at (D) {$D$};
+            \node[right=3pt] at (E) {$E$};
+            \node[below=3pt] at (M) {$M$};
+            \node[below=3pt] at (N) {$N$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{remark}
+    اگر جای فرض و حکم یک قضیه را عوض کنیم، آنچه حاصل می‌شود «عکس قضیه» است. عکس قضیه می‌تواند درست یا نادرست باشد.
+\end{remark}
+
+\begin{example}
+    عکس کدام‌یک از قضایای زیر درست است؟
+
+    \begin{tasks}(1)
+        \task در لوزی قطرها بر هم عمودند.
+
+        \task اگر دو مثلث همنهشت باشند، آنگاه هر سه ضلع نظیر در دو مثلث برابرند.
+
+        \task در یک مثلث متساوی‌الساقین، زاویه‌های روبه‌رو به اضلاع برابر، با هم برابرند.
+
+        \task در یک مثلث متساوی‌الاضلاع، هر نیمساز میانه نیز هست.
+    \end{tasks}
 \end{example}
