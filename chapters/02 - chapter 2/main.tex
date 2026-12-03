@@ -2619,3 +2619,174 @@ $x-y+z$
     \hfill
     $\displaystyle \frac{S}{S'}=\frac{\frac{1}{2}ch}{\frac{1}{2}c'h'}$
 \end{enumerate}
+
+\begin{example}
+به ازای کدام مقدار از $y$، دو مثلث شکل زیر متشابه‌اند؟
+($AB$ و $CD$ موازی نیستند.)
+
+\begin{minipage}[c]{0.30\textwidth}
+    \begin{tasks}(2)
+        \task $4$
+        \task $3$
+        \task $4/5$
+        \task $6$
+    \end{tasks}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.65\textwidth}
+\centering
+\begin{tikzpicture}[
+    x=0.8cm,
+    y=0.8cm,
+    line cap=round,
+    line join=round
+]
+    \coordinate (A) at (-1.8,1.5);
+    \coordinate (B) at (1.6,1.2);
+    \coordinate (C) at (-1.6,-1.2);
+    \coordinate (D) at (2,-5/3);
+
+    \draw[line width=1.1pt] (A)--(B);
+    \draw[line width=1.1pt] (C)--(D);
+    \draw[line width=1.1pt] (A)--(D);
+    \draw[line width=1.1pt] (C)--(B);
+
+    \node[above left] at (A) {$A$};
+    \node[above right] at (B) {$B$};
+    \node[below left] at (C) {$C$};
+    \node[below right] at (D) {$D$};
+
+    \node[above] at (-0.1,1.35) {$y$};
+    \node[below] at (0.2,-1.43) {$9$};
+
+    \path (A)--(D) node[pos=0.237, sloped, above=1pt, inner sep=1pt] {$x-1$};
+    \path (A)--(D) node[pos=0.737, sloped, above=1pt, inner sep=1pt] {$x+2$};
+    \path (C)--(B) node[pos=0.25,  sloped, above=1pt, inner sep=1pt] {$x+\frac{1}{2}$};
+    \path (C)--(B) node[pos=0.75,  sloped, above=1pt, inner sep=1pt] {$x$};
+\end{tikzpicture}
+\end{minipage}
+\end{example}
+
+\begin{example}
+    در شکل زیر مساحت مثلث $COD$ چند برابر مساحت مثلث $AOB$ است؟
+
+    \begin{minipage}[c]{0.30\textwidth}
+        \begin{tasks}(2)
+            \task $3$
+            \task $4$
+            \task $9$
+            \task $16$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.65\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.85cm,
+            y=0.85cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0.8,16/15);
+            \coordinate (O) at (0,0);
+            \coordinate (B) at (0.8,0);
+            \coordinate (C) at (-4,0);
+            \coordinate (D) at (-1.44,-1.92);
+
+            \draw[line width=1.1pt] (A)--(D);
+            \draw[line width=1.1pt] (C)--(B);
+            \draw[line width=1.1pt] (A)--(B);
+            \draw[line width=1.1pt] (C)--(D);
+
+            \draw[line width=0.9pt]
+                (0.8,0)--(0.68,0)--(0.68,0.12)--(0.8,0.12)--cycle;
+
+            \draw[line width=0.9pt]
+                (-1.44,-1.92)
+                -- (-1.536,-1.848)
+                -- (-1.464,-1.752)
+                -- (-1.368,-1.824)
+                -- cycle;
+
+            \node[above right] at (A) {$A$};
+            \node[below right] at (B) {$B$};
+            \node[above] at (O) {$O$};
+            \node[left] at (C) {$C$};
+            \node[below] at (D) {$D$};
+
+            \node[above left] at (0.4,8/15) {$5$};
+            \node[below] at (0.4,0) {$3$};
+            \node[below left] at (-2.72,-0.96) {$12$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    نسبت اضلاع دو مثلث متشابه برابر $\dfrac{2}{5}$ و محیط مثلث بزرگ‌تر
+    $15$ واحد بیشتر از محیط مثلث کوچک‌تر است. مجموع محیط‌های دو مثلث
+    چند واحد است؟
+
+    \begin{tasks}(4)
+        \task $20$
+        \task $25$
+        \task $27$
+        \task $35$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    نسبت مساحت دو مثلث متشابه $ABC$ و $A'B'C'$ به صورت
+    $\dfrac{S_{ABC}}{S_{A'B'C'}}=\dfrac{9}{16}$ است.
+    اگر بزرگ‌ترین ضلع مثلث $ABC$، $7$ واحد و نسبت کوچک‌ترین ضلع به
+    بزرگ‌ترین ضلع مثلث $A'B'C'$، $\dfrac{2}{3}$ باشد،
+    اندازهٔ کوچک‌ترین ضلع مثلث $A'B'C'$ چند واحد است؟
+
+    \begin{minipage}[t]{0.36\textwidth}
+        \begin{tasks}(2)
+            \task $\dfrac{7}{3}$
+            \task $\dfrac{14}{3}$
+            \task $\dfrac{56}{9}$
+            \task $\dfrac{28}{9}$
+        \end{tasks}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    در چهارضلعی $BCDE$، زاویه‌های روبه‌رو مکمل یکدیگرند.
+    اگر $BC=20$ و $DE=12$، آنگاه مساحت چهارضلعی چند برابر
+    مساحت مثلث $ABC$ است؟
+
+    \begin{minipage}[c]{0.25\textwidth}
+        \begin{tasks}(1)
+            \task $0/54$
+            \task $0/64$
+            \task $0/72$
+            \task $0/80$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.60\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.8cm,
+            y=0.65cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0,3.8);
+            \coordinate (B) at (-2.4,0);
+            \coordinate (C) at (2.4,0);
+            \coordinate (E) at ($(A)!0.6!(B)$);
+            \coordinate (D) at ($(A)!0.4!(C)$);
+
+            \draw[line width=1.1pt]
+                (A)--(B)--(C)--(A);
+
+            \draw[line width=1.1pt]
+                (E)--(D);
+
+            \node[above=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[left=2pt] at (E) {$E$};
+            \node[right=2pt] at (D) {$D$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
