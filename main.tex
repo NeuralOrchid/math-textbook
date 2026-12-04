@@ -4,7 +4,7 @@
     twoside=true,
     open=right,
     parskip=half,
-    DIV=12,
+    % DIV=14, % It looked good but I don't need that much space for spine
     headheight=10mm,
     footheight=10mm
 ]{scrbook}
@@ -12,6 +12,14 @@
 % ==========================================
 % PREAMBLE CONFIGURATION
 % ==========================================
+
+\usepackage[
+    a4paper,
+    left=0.5in,
+    right=0.5in,
+    top=20mm,
+    bottom=25mm
+]{geometry}
 
 \input{preamble/packages}
 \input{preamble/language}
@@ -35,7 +43,7 @@
 % Front matter
 \frontmatter
 
-\tableofcontents
+% \tableofcontents
 
 % Main matter
 \mainmatter
