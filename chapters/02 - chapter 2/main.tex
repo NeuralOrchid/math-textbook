@@ -1,5 +1,6 @@
 \chapter{ترسیم‌های هندسی}
 
+
 \begin{minipage}[c]{0.71\textwidth}
         دایره $C(O,r)$ را در نظر بگیرید.
 
@@ -3314,3 +3315,186 @@ $x-y+z$
         \end{tikzpicture}
     \end{minipage}
 \end{example}
+
+\begin{remark}[نکته]
+در یک ذوزنقۀ قائم‌الزاویه، اگر قطرها بر هم عمود باشند، در آن صورت طول ساق قائم برابر است با:
+\end{remark}
+\noindent
+\begin{minipage}[c]{0.38\textwidth}
+    \centering
+    $\displaystyle x^2=a\times b$
+\end{minipage}\hfill
+\begin{minipage}[c]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.5cm,
+        y=0.5cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,3.873);
+        \coordinate (B) at (3,3.873);
+        \coordinate (C) at (5,0);
+        \coordinate (D) at (0,0);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+        \draw[line width=1.0pt] (A)--(C);
+        \draw[line width=1.0pt] (D)--(B);
+
+        \draw[line width=0.8pt] (0.28,3.873)--(0.28,3.593)--(0,3.593);
+        \draw[line width=0.8pt] (0.28,0)--(0.28,0.28)--(0,0.28);
+        \draw[line width=0.8pt] (2.0173,2.3104)--(2.1275,2.4527)--(1.9852,2.5629);
+
+        \draw[dotted,line width=0.9pt] (-2.65,0)--(0,0);
+
+        \node[above=2pt] at (1.5,3.873) {$a$};
+        \node[left=3pt] at (0,1.9365) {$x$};
+        \node[below=2pt] at (2.5,0) {$b$};
+    \end{tikzpicture}
+\end{minipage}
+
+\noindent
+\begin{minipage}[c]{0.58\textwidth}
+    \begin{example}
+        در ذوزنقۀ قائم‌الزاویۀ زیر، اندازۀ ساق قائم کدام است؟
+        \begin{tasks}(2)
+            \task $5$
+            \task $6$
+            \task $7$
+            \task $8$
+        \end{tasks}
+    \end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.40cm,
+        y=0.40cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,6);
+        \coordinate (B) at (4,6);
+        \coordinate (C) at (9,0);
+        \coordinate (D) at (0,0);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+        \draw[line width=1.0pt] (A)--(C);
+        \draw[line width=1.0pt] (D)--(B);
+
+        \draw[line width=0.8pt] (0.28,6)--(0.28,5.72)--(0,5.72);
+        \draw[line width=0.8pt] (0.28,0)--(0.28,0.28)--(0,0.28);
+        \draw[line width=0.8pt] (3.0022,3.9985)--(3.1575,4.2315)--(2.9245,4.3868);
+
+        \node[above=2pt] at (2,6) {$4$};
+        \node[below=2pt] at (4.5,0) {$9$};
+    \end{tikzpicture}
+\end{minipage}
+
+\noindent
+\begin{minipage}[c]{0.18\textwidth}
+    \begin{remark}[نکته]\end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.68\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.82cm,
+        y=0.82cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,7);
+        \coordinate (L) at (-3.3,0);
+        \coordinate (R) at (3.3,0);
+
+        \draw[line width=1.15pt] (A)--(L)--(R)--cycle;
+
+        \draw[line width=1.0pt] (-0.55,5.8333)--(0.55,5.8333);
+        \draw[line width=1.0pt] (-1.1,4.6667)--(1.1,4.6667);
+        \draw[line width=1.0pt] (-1.65,3.5)--(1.65,3.5);
+        \draw[line width=1.0pt] (-2.2,2.3333)--(2.2,2.3333);
+        \draw[line width=1.0pt] (-2.75,1.1667)--(2.75,1.1667);
+
+        \draw[line width=0.9pt] (-0.336,6.5452)--(-0.137,6.4514);
+        \draw[line width=0.9pt] (-0.413,6.3819)--(-0.214,6.2881);
+        \draw[line width=0.9pt] (-0.886,5.3786)--(-0.687,5.2848);
+        \draw[line width=0.9pt] (-0.963,5.2152)--(-0.764,5.1214);
+        \draw[line width=0.9pt] (-1.436,4.2119)--(-1.237,4.1181);
+        \draw[line width=0.9pt] (-1.513,4.0486)--(-1.314,3.9548);
+        \draw[line width=0.9pt] (-1.986,3.0452)--(-1.787,2.9514);
+        \draw[line width=0.9pt] (-2.063,2.8819)--(-1.864,2.7881);
+        \draw[line width=0.9pt] (-2.536,1.8786)--(-2.337,1.7848);
+        \draw[line width=0.9pt] (-2.613,1.7152)--(-2.414,1.6214);
+        \draw[line width=0.9pt] (-3.086,0.7119)--(-2.887,0.6181);
+        \draw[line width=0.9pt] (-3.163,0.5486)--(-2.964,0.4548);
+
+        \draw[line width=0.9pt] (0.1755,6.3698)--(0.3745,6.4636);
+        \draw[line width=0.9pt] (0.7255,5.2031)--(0.9245,5.2969);
+        \draw[line width=0.9pt] (1.2755,4.0364)--(1.4745,4.1302);
+        \draw[line width=0.9pt] (1.8255,2.8698)--(2.0245,2.9636);
+        \draw[line width=0.9pt] (2.3755,1.7031)--(2.5745,1.7969);
+        \draw[line width=0.9pt] (2.9255,0.5364)--(3.1245,0.6302);
+
+        \node at (0,6.4167) {\footnotesize $S$};
+        \node at (0,5.25) {\small $3S$};
+        \node at (0,4.0833) {\small $5S$};
+        \node at (0,2.9167) {\small $7S$};
+        \node at (0,1.75) {\small $9S$};
+        \node at (0,0.5833) {\small $11S$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{samepage}
+\begin{example}
+    یک ساق ذوزنقه به سه قسمت مساوی تقسیم شده است. هر چهار پاره‌خط موازی یکدیگرند. نسبت مساحت دو ناحیۀ سایه‌زده، کدام است؟
+    \hfill {\small\color{MPTextMuted}(خارج ۹۸)}
+
+    \noindent
+    \begin{minipage}[c]{0.27\textwidth}
+        \begin{tasks}(2)
+            \task $\dfrac{1}{6}$
+            \task $\dfrac{1}{5}$
+            \task $\dfrac{2}{9}$
+            \task $\dfrac{1}{4}$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.68\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.82cm,
+            y=0.82cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (TL) at (0,3);
+            \coordinate (TR) at (4,3);
+            \coordinate (BR) at (7,0);
+            \coordinate (BL) at (-1,0);
+            \coordinate (DB) at (2.4,0);
+
+            \coordinate (Lone) at (-0.3333,2);
+            \coordinate (Rone) at (5,2);
+            \coordinate (Done) at (3.4667,2);
+
+            \coordinate (Ltwo) at (-0.6667,1);
+            \coordinate (Rtwo) at (6,1);
+            \coordinate (Dtwo) at (2.9333,1);
+
+            \fill[pattern=north east lines,pattern color=MPText]
+                (TR)--(Done)--(Rone)--cycle;
+
+            \fill[pattern=north east lines,pattern color=MPText]
+                (Dtwo)--(Rtwo)--(BR)--(DB)--cycle;
+
+            \draw[line width=1.1pt] (TL)--(TR)--(BR)--(BL)--cycle;
+            \draw[line width=1.1pt] (TR)--(DB);
+
+            \draw[densely dashed,line width=0.9pt] (Lone)--(Done);
+            \draw[line width=0.9pt] (Done)--(Rone);
+
+            \draw[densely dashed,line width=0.9pt] (Ltwo)--(Dtwo);
+            \draw[line width=0.9pt] (Dtwo)--(Rtwo);
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+\end{samepage}
