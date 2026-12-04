@@ -2950,3 +2950,162 @@ $x-y+z$
         \node[below=2pt] at (2,0) {$6$};
     \end{tikzpicture}
 \end{minipage}
+
+\section{روابط طولی در مثلث قائم‌الزاویه}
+
+\noindent
+\begin{minipage}[c]{0.49\textwidth}
+    در هر مثلث قائم‌الزاویه، ارتفاع وارد بر وتر، دو مثلث قائم‌الزاویه به وجود می‌آورد که با هم و با مثلث اصلی متشابه‌اند.
+    \[
+        \begin{aligned}
+            b\cdot c &= a\cdot h\\
+            h^2 &= x\cdot y\\
+            b^2 &= y\cdot a\\
+            c^2 &= x\cdot a
+        \end{aligned}
+    \]
+\end{minipage}\hfill
+\begin{minipage}[c]{0.47\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.78cm,
+        y=0.78cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (6,0);
+        \coordinate (A) at (2.16,2.88);
+        \coordinate (H) at (2.16,0);
+
+        \draw[line width=1.1pt] (B) -- (A) -- (C) -- cycle;
+        \draw[line width=1pt] (A) -- (H);
+
+        \draw[line width=0.8pt]
+            (2.052,2.736) -- (2.196,2.628) -- (2.304,2.772);
+        \draw[line width=0.8pt]
+            (1.98,0) -- (1.98,0.18) -- (2.16,0.18);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below=1pt] at (H) {$H$};
+
+        \node[left=3pt] at (1.05,1.48) {$c$};
+        \node[right=3pt] at (4.12,1.48) {$b$};
+        \node[left=3pt] at (2.16,1.48) {$h$};
+
+        \node at (1.08,-0.34) {$x$};
+        \node at (4.08,-0.34) {$y$};
+
+        \draw[<->,line width=0.75pt] (-0.05,-0.76) -- (6.05,-0.76);
+        \node[below=1pt] at (3,-0.76) {$a$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{remark}
+    در مثلث قائم‌الزاویه، \underline{میانه وارد بر وتر}، نصف وتر است.
+\end{remark}
+
+\begin{minipage}[c]{0.60\textwidth}
+    \[
+        AM=\frac{1}{2}BC
+    \]
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.78cm,
+        y=0.78cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.5,0);
+        \coordinate (A) at (1.62,2.16);
+        \coordinate (M) at (2.25,0);
+
+        \draw[line width=1.1pt] (B) -- (A) -- (C) -- cycle;
+        \draw[line width=1pt] (A) -- (M);
+        \draw[line width=0.8pt]
+            (1.53,2.04) -- (1.65,1.95) -- (1.74,2.07);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below=1pt] at (M) {$M$};
+    \end{tikzpicture}
+\end{minipage}
+
+\vspace{0.5\baselineskip}
+
+\begin{example}
+    در مثلث قائم‌الزاویه $ABC$ ($\widehat{A}=90^\circ$)، اگر $AB=5$ و $AC=12$ باشد، اندازۀ ارتفاع $AH$ برابر است با:
+    \begin{tasks}(4)
+        \task $\dfrac{60}{13}$
+        \task $\dfrac{13}{60}$
+        \task $\dfrac{60}{17}$
+        \task $\dfrac{17}{60}$
+    \end{tasks}
+\end{example}
+
+
+\noindent
+\begin{minipage}[c]{0.58\textwidth}
+\begin{example}
+        در شکل زیر، $h_1$ و $h_2$ ارتفاع‌های دو مثلث قائم‌الزاویه هستند. نسبت $\dfrac{h_2}{h_1}$ کدام است؟
+        \hfill
+        {\small\color{MPSecondary}(کنکور سراسری 1398)}
+        
+        \begin{tasks}(2)
+            \task $\dfrac{3}{5}$
+            \task $\dfrac{4}{5}$
+            \task $\dfrac{2}{3}$
+            \task $\dfrac{3}{4}$
+        \end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.39\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.72cm,
+        y=0.72cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (5,0);
+        \coordinate (A) at (1.8,2.4);
+        \coordinate (H) at (1.8,0);
+        \coordinate (Q) at (2.952,1.536);
+
+        \draw[line width=1.1pt] (B) -- (A) -- (C) -- cycle;
+        \draw[line width=1pt] (A) -- (H);
+        \draw[dashed,line width=0.95pt] (H) -- (Q);
+
+        \draw[line width=0.8pt]
+            (1.71,2.28) -- (1.83,2.16) -- (1.92,2.31);
+        \draw[line width=0.8pt]
+            (1.65,0) -- (1.65,0.15) -- (1.8,0.15);
+        \draw[line width=0.8pt]
+            (2.84,1.62) -- (2.756,1.508) -- (2.868,1.424);
+
+        \node[left=2pt] at (0.88,1.25) {$3$};
+        \node[right=2pt] at (3.48,1.2) {$4$};
+        \node[left=2pt] at (1.8,1.45) {$h_1$};
+        \node[right=3pt] at (2.55,0.9) {$h_2$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+    در مثلث قائم‌الزاویه $ABC$، اضلاع قائم $AB=3\sqrt{5}$ و $AC=6$، ارتفاع $AH$ و میانۀ $AM$ رسم شده است. مساحت مثلث $ABC$ چند برابر مساحت مثلث $AMH$ است؟
+    \hfill
+    {\small\color{MPSecondary}(کنکور سراسری 1398)}
+
+    \begin{tasks}(4)
+        \task $10$
+        \task $12$
+        \task $15$
+        \task $18$
+    \end{tasks}
+\end{example}
