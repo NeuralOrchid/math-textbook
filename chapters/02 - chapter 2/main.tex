@@ -1,5 +1,6 @@
 \chapter{ترسیم‌های هندسی}
 
+
 \begin{minipage}[c]{0.71\textwidth}
         دایره $C(O,r)$ را در نظر بگیرید.
 
@@ -1122,10 +1123,2378 @@ $x-y+z$
 \begin{example}
 اگر $a$ واسطۀ هندسی بین $x$ و $y$ باشد، کدام تناسب درست است؟
 
-\begin{tasks}(4)
+\begin{tasks}(2)
 \task $\displaystyle \frac{y+a}{x+a} = \frac{y}{x}$
 \task $\displaystyle \frac{a-y}{x-a} = \frac{y}{a}$
 \task $\displaystyle \frac{y+a}{x+a} = \frac{x}{a}$
 \task $\displaystyle \frac{a-y}{x-a} = \frac{y}{x}$
 \end{tasks}
 \end{example}
+
+\begin{remark}[توجه]
+\begin{enumerate}
+    \item استدلالی که از مشاهده و بررسی موضوعی در چند حالت، نتیجه‌ای کلی در آن موضوع گرفته می‌شود یا به اصطلاح «از جزء به کل می‌رسیم»، \underline{استدلال استقرایی} نامیده می‌شود.
+
+    \item استدلال استنتاجی، نتیجه‌گیری منطقی بر پایه‌ی واقعیت‌هایی است که درستی آن‌ها را پذیرفته‌ایم. (از کل به جزء می‌رسد)
+
+    \item نتیجه‌ای که با استدلال استنتاجی به دست می‌آید، قضیه نامیده می‌شود.
+\end{enumerate}
+\end{remark}
+
+\begin{remark}[نکته]    
+\begin{minipage}[c]{0.45\textwidth}
+    \centering
+    \[
+        S=a\cdot b\cdot\sin\theta
+    \]
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,0);
+        \coordinate (B) at (4,0);
+        \coordinate (C) at (5.3,2);
+        \coordinate (D) at (1.3,2);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--(D)--cycle;
+
+        \node[below=3pt] at (2,0) {$a$};
+        \node[left=3pt] at (0.65,1) {$b$};
+
+        \draw (0.48,0) arc[start angle=0,end angle=56,radius=0.48];
+        \node at (0.78,0.25) {$\theta$};
+    \end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \[
+        S=\frac{1}{2}\,a\cdot b\cdot\sin\theta
+    \]
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,0);
+        \coordinate (B) at (3.5,0);
+        \coordinate (C) at (2.2,2.2);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \node[below=3pt] at (1.75,0) {$a$};
+        \node[left=3pt] at (0.9,1.1) {$b$};
+
+        \draw (0.42,0) arc[start angle=0,end angle=45,radius=0.42];
+        \node at (0.68,0.23) {$\theta$};
+    \end{tikzpicture}
+\end{minipage}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2.1,2.4);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (5,0);
+        \coordinate (P) at (1.5,0);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt]
+            (A)--(P);
+
+        \node at (1.2,0.65) {$S_1$};
+        \node at (3.2,0.75) {$S_2$};
+
+        \node[below=3pt] at (0.75,0) {$x$};
+        \node[below=3pt] at (3.25,0) {$y$};
+    \end{tikzpicture}
+     \[
+        \frac{S_1}{S_2}=\frac{x}{y}
+    \]
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.85cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (1.8,2.3);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.5,0);
+        \coordinate (M) at (2.25,0);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \draw[
+            dotted,
+            line width=1.2pt
+        ]
+            (A)--(M);
+
+        \node at (0.85,0.55) {$S_1$};
+        \node at (3.25,0.55) {$S_2$};
+
+        \node[below] at (M) {$M$};
+        \node[below right] at (0.6,0) {(وسط)};
+    \end{tikzpicture}
+    \[
+        S_1=S_2
+    \]
+\end{minipage}
+\end{remark}
+
+\begin{minipage}[c]{0.65\textwidth}
+\begin{example}
+در شکل زیر $BN=2NC$ و $AM=3MC$ می‌باشد. مساحت مثلث سایه خورده چه کسری از مساحت مثلث $ABC$ است؟
+
+\begin{tasks}(4)
+    \task $\dfrac{1}{3}$
+    \task $\dfrac{1}{4}$
+    \task $\dfrac{3}{8}$
+    \task $\dfrac{2}{9}$
+\end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.30\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.9cm,
+        y=0.6cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2.1,4);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.7,0);
+        \coordinate (N) at (3.13,0);
+        \coordinate (M) at (4.05,1);
+
+        \fill[
+            pattern=dots,
+            pattern color=MPPrimary
+        ]
+            (A)--(N)--(M)--cycle;
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \draw[line width=1.1pt]
+            (A)--(N);
+
+        \draw[line width=1.1pt]
+            (N)--(M);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below=3pt] at (N) {$N$};
+        \node[right=3pt] at (M) {$M$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{remark}[قضیه تالس]
+اگر در مثلث $ABC$، پاره‌خط $DE$ موازی ضلع $BC$ باشد، داریم:
+
+\begin{minipage}[c]{0.58\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.95cm,
+        y=0.65cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2.3,3.8);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (5.2,0);
+        \coordinate (D) at (0.92,1.52);
+        \coordinate (E) at (4.04,1.52);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+
+        \draw[line width=1.1pt]
+            (D)--(E);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[left=3pt] at (B) {$B$};
+        \node[right=3pt] at (C) {$C$};
+        \node[left=3pt] at (D) {$D$};
+        \node[right=3pt] at (E) {$E$};
+    \end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.32\textwidth}
+    \centering
+    \[
+        \frac{AD}{DB}=\frac{AE}{EC}
+    \]
+\end{minipage}
+\end{remark}
+
+\begin{remark}[توجه]
+    اگر دو خط موازی را مورب قطع کنند، آنگاه:
+
+    \par\noindent
+    \begin{minipage}[c]{0.55\textwidth}
+        \[
+            \widehat{1}
+            =
+            \widehat{2}
+            =
+            \widehat{3}
+            =
+            \widehat{4}
+        \]
+        \[
+            \widehat{5}
+            =
+            \widehat{6}
+            =
+            \widehat{7}
+            =
+            \widehat{8}
+        \]
+        \[
+            \left\{
+            \begin{aligned}
+                \widehat{3}+\widehat{6} &= 180^\circ,\\
+                \widehat{2}+\widehat{7} &= 180^\circ.
+            \end{aligned}
+            \right.
+        \]
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.37\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.7cm,
+            y=0.7cm,
+            line cap=round,
+            line join=round
+        ]
+            \draw[line width=1.1pt]
+                (0,2) -- (5.2,2);
+
+            \draw[line width=1.1pt]
+                (0,0) -- (5.2,0);
+
+            \draw[line width=1.1pt]
+                (0.8,-0.8) -- (3.4,2.8);
+
+            \node[above left=2pt] at (2.922,2) {$5$};
+            \node[above right=2pt] at (3.022,1.9) {$1$};
+            \node[below left=2pt] at (2.622,2.1) {$2$};
+            \node[below right=2pt] at (2.722,2) {$6$};
+
+            \node[above left=2pt] at (1.478,0) {$7$};
+            \node[above right=2pt] at (1.578,-0.1) {$3$};
+            \node[below left=2pt] at (1.178,0.1) {$4$};
+            \node[below right=2pt] at (1.278,0) {$8$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{remark}
+
+\begin{minipage}[c]{0.56\textwidth}
+    \textbf{تعمیم قضیۀ تالس:}
+    در مثلث $ABC$، اگر $DE\parallel BC$ باشد، آنگاه:
+    \[
+        \frac{AD}{AB}
+        =
+        \frac{AE}{AC}
+        =
+        \frac{DE}{BC}
+    \]
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.72cm,
+        y=0.72cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2.2,3.8);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.8,0);
+        \coordinate (D) at (1.21,2.09);
+        \coordinate (E) at (3.33,2.09);
+
+        \draw[line width=1.1pt]
+            (A) -- (B) -- (C) -- cycle;
+
+        \draw[line width=1.1pt]
+            (D) -- (E);
+
+        \draw[
+            -{Stealth[length=1.6mm]},
+            line width=0.8pt
+        ]
+            ($(D)!0.43!(E)$) -- ($(D)!0.57!(E)$);
+
+        \draw[
+            -{Stealth[length=1.6mm]},
+            line width=0.8pt
+        ]
+            ($(B)!0.43!(C)$) -- ($(B)!0.57!(C)$);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[left=2pt] at (D) {$D$};
+        \node[right=2pt] at (E) {$E$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+    در شکل زیر اگر $\dfrac{AD}{AB}=\dfrac{3}{7}$ و $DE\parallel BC$ آنگاه مساحت مثلث $ADE$ چند درصد مساحت مثلث $DEC$ است؟
+
+    \par\vspace{0.25\baselineskip}
+    \noindent
+    \begin{minipage}[c]{0.28\textwidth}
+        \begin{tasks}(1)
+            \task $70$
+            \task $75$
+            \task $78$
+            \task $84$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.67\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=1cm,
+            y=0.85cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (1.1,4);
+            \coordinate (B) at (0,0);
+            \coordinate (C) at (5.4,0);
+            \coordinate (D) at (0.572,2.08);
+            \coordinate (E) at (3.164,2.08);
+
+            \draw[line width=1.1pt]
+                (A) -- (B) -- (C) -- cycle;
+
+            \draw[line width=1.1pt]
+                (D) -- (E);
+
+            \draw[
+                dotted,
+                line width=1.1pt
+            ]
+                (D) -- (C);
+
+            \node[above left=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[left=2pt] at (D) {$D$};
+            \node[above right=2pt] at (E) {$E$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    در شکل زیر محیط ذوزنقۀ $MNPQ$ برابر $23$ است.
+    امتداد ساق‌های این ذوزنقه در $A$ متقاطع‌اند.
+    محیط مثلث $AMN$ کدام است؟
+
+    \par\vspace{0.25\baselineskip}
+    \noindent
+    \begin{minipage}[c]{0.28\textwidth}
+        \begin{tasks}(1)
+            \task $14$
+            \task $12$
+            \task $10$
+            \task $8$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.67\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.85cm,
+            y=0.85cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (Q) at (0,0);
+            \coordinate (P) at (5.2,0);
+            \coordinate (M) at (1.56,2.7);
+            \coordinate (N) at (3.64,2.7);
+            \coordinate (A) at (2.6,4.5);
+
+            \draw[line width=1.1pt]
+                (Q) -- (M) -- (N) -- (P) -- cycle;
+
+            \draw[
+                dotted,
+                line width=1.1pt
+            ]
+                (M) -- (A);
+
+            \draw[
+                dotted,
+                line width=1.1pt
+            ]
+                (N) -- (A);
+
+            \node[left=3pt] at (M) {$M$};
+            \node[right=3pt] at (N) {$N$};
+            \node[below left=2pt] at (Q) {$Q$};
+            \node[below right=2pt] at (P) {$P$};
+
+            \node[below=4pt] at ($(M)!0.5!(N)$) {$4$};
+            \node[below=5pt] at ($(Q)!0.5!(P)$) {$10$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    در شکل مقابل، $\dfrac{MA}{MB}=\dfrac{3}{7}$ و چهارضلعی $MNPB$ متوازی‌الاضلاع است. مساحت مثلث $OMN$ چند درصد مساحت مثلث $AMN$ است؟
+
+    \noindent
+    \begin{minipage}[c]{0.24\textwidth}
+        \begin{tasks}(1)
+            \task $63$
+            \task $60$
+            \task $70$
+            \task $84$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.71\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.72cm,
+            y=0.72cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (1.5,5.6);
+            \coordinate (B) at (0,0);
+            \coordinate (C) at (10,0);
+            \coordinate (M) at (1.05,3.92);
+            \coordinate (N) at (4.05,3.92);
+            \coordinate (P) at (3,0);
+            \coordinate (O) at (3.735,2.744);
+
+            \draw[line width=1.1pt]
+                (A) -- (B) -- (C) -- cycle;
+
+            \draw[line width=1.1pt]
+                (M) -- (N);
+
+            \draw[line width=1.1pt]
+                (P) -- (N);
+
+            \draw[line width=1.1pt]
+                (M) -- (C);
+
+            \draw[
+                -{Stealth[length=2mm]},
+                line width=0.8pt
+            ]
+                ($(B)!0.62!(M)$) -- ($(B)!0.74!(M)$);
+
+            \draw[
+                -{Stealth[length=2mm]},
+                line width=0.8pt
+            ]
+                ($(P)!0.52!(N)$) -- ($(P)!0.64!(N)$);
+
+            \foreach \p in {A,B,C,M,N,P,O} {
+                \fill (\p) circle (1.8pt);
+            }
+
+            \node[above left=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[left=3pt] at (M) {$M$};
+            \node[above right=2pt] at (N) {$N$};
+            \node[below=4pt] at (P) {$P$};
+            \node[right=3pt] at (O) {$O$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    در مثلث $ABC$، $\left(AB=\dfrac{2}{3}AC\right)$، پاره‌خط $ND$ موازی میانهٔ $AM$ است. نسبت $\dfrac{AD}{AE}$ کدام است؟
+    
+    \hfill{\small\color{MPSecondary}(کنکور ریاضی 1394)}
+
+    \begin{minipage}[c]{0.24\textwidth}
+        \begin{tasks}(1)
+            \task $\dfrac{4}{9}$
+            \task $\dfrac{5}{9}$
+            \task $\dfrac{2}{3}$
+            \task $\dfrac{4}{5}$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.71\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.85cm,
+            y=0.85cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (B) at (0,0);
+            \coordinate (C) at (7,0);
+            \coordinate (A) at (2,3.6);
+            \coordinate (D) at (2.8,5.04);
+            \coordinate (M) at (3.5,0);
+            \coordinate (N) at (4.9,0);
+            \coordinate (E) at (4,2.16);
+
+            \draw[line width=1.1pt]
+                (B) -- (D);
+
+            \draw[line width=1.1pt]
+                (A) -- (C);
+
+            \draw[line width=1.1pt]
+                (B) -- (C);
+
+            \draw[line width=1.1pt]
+                (A) -- (M);
+
+            \draw[
+                dotted,
+                line width=1.2pt
+            ]
+                (D) -- (N);
+
+            \foreach \p in {A,B,C,D,E,M,N} {
+                \fill (\p) circle (1.8pt);
+            }
+
+            \node[above left=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[right=3pt] at (C) {$C$};
+            \node[above right=2pt] at (D) {$D$};
+            \node[right=3pt] at (E) {$E$};
+            \node[below=3pt] at (M) {$M$};
+            \node[below=3pt] at (N) {$N$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{remark}
+    اگر جای فرض و حکم یک قضیه را عوض کنیم، آنچه حاصل می‌شود «عکس قضیه» است. عکس قضیه می‌تواند درست یا نادرست باشد.
+\end{remark}
+
+\begin{example}
+    عکس کدام‌یک از قضایای زیر درست است؟
+
+    \begin{tasks}(1)
+        \task در لوزی قطرها بر هم عمودند.
+
+        \task اگر دو مثلث همنهشت باشند، آنگاه هر سه ضلع نظیر در دو مثلث برابرند.
+
+        \task در یک مثلث متساوی‌الساقین، زاویه‌های روبه‌رو به اضلاع برابر، با هم برابرند.
+
+        \task در یک مثلث متساوی‌الاضلاع، هر نیمساز میانه نیز هست.
+    \end{tasks}
+\end{example}
+
+
+% --------------------------------------------------
+% برهان خلف و قضایای دو شرطی
+% --------------------------------------------------
+
+\begin{remark}[برهان خلف یا اثبات غیرمستقیم]
+    بدین صورت که به جای اینکه به طور مستقیم از فرض شروع کنیم
+    و به درستی حکم برسیم، فرض می‌کنیم حکم درست نباشد
+    (فرض خلف) و به یک تناقض یا یک نتیجۀ غیرممکن می‌رسیم
+    و به این ترتیب، فرض خلف باطل و درستی حکم ثابت می‌شود.
+\end{remark}
+
+\begin{example}
+    اگر $n\in\mathbb{N}$ و $n^2$ عددی فرد باشد،
+    آنگاه $n$ نیز عددی فرد است.
+\end{example}
+
+% متن اثبات در تصویر وجود ندارد؛ فضای خالی حفظ شده است.
+\noindent\textbf{اثبات:}\par
+\vspace{2.3cm}
+
+% --------------------------------------------------
+% عکس قضیه تالس
+% --------------------------------------------------
+
+\noindent
+\begin{minipage}[c]{0.47\textwidth}
+    \begin{remark}[عکس قضیۀ تالس]
+        \[
+            \frac{AD}{DB}
+            =
+            \frac{AE}{EC}
+            \quad\Longrightarrow\quad
+            DE\parallel BC
+        \]
+    \end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.46\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=1cm,
+        y=1cm,
+        line cap=round,
+        line join=round
+    ]
+
+        % Triangle ABC
+        \coordinate (A) at (0,4);
+        \coordinate (B) at (-2.2,0);
+        \coordinate (C) at (2.7,0);
+
+        % Points D and E on the sides
+        \coordinate (D) at (-0.88,2.4);
+        \coordinate (E) at (1.08,2.4);
+
+        % Triangle sides
+        \draw[line width=1.1pt]
+            (A) -- (B) -- (C) -- cycle;
+
+        % Parallel segment DE
+        \draw[line width=1.1pt]
+            (D) -- (E);
+
+        % Vertex and point labels
+        \node[above=2pt] at (A) {$A$};
+        \node[left=3pt] at (D) {$D$};
+        \node[right=3pt] at (E) {$E$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+
+    \end{tikzpicture}
+\end{minipage}
+
+% متن اثبات در تصویر وجود ندارد؛ فضای خالی حفظ شده است.
+\noindent\textbf{اثبات:}\par
+\vspace{2.8cm}
+
+% --------------------------------------------------
+% قضایای دو شرطی
+% --------------------------------------------------
+
+\begin{remark}
+    قضیۀ تالس و عکس آن هر دو درست‌اند. چنین قضیه‌هایی را
+    \underline{قضیه‌های دو شرطی} می‌نامیم. قضیه‌های دو شرطی را با نماد
+    $\Longleftrightarrow$ (اگر و تنها اگر) بیان می‌کنند.
+\end{remark}
+
+\begin{remark}[مثال‌هایی از قضایای دو شرطی]
+    \par
+    \begin{enumerate}
+        \item در یک مثلث دو ضلع برابرند اگر و تنها اگر
+        زاویه‌های روبه‌رو به آن‌ها با هم برابر باشند.
+
+        \item در یک مثلث متساوی‌الاضلاع، یک پاره‌خط نیم‌ساز
+        است اگر و تنها اگر میانه باشد.
+    \end{enumerate}
+\end{remark}
+
+\begin{remark}[مثال نقض]
+به مثالی که از آن برای رد یک حکم کلی استفاده می‌شود، مثال نقض می‌گوییم.
+«همه اعداد اول فردند» یک حکم کلی در مورد تمام اعداد اول است.
+\end{remark}
+
+\begin{example}
+اگر بخواهیم حکم «اگر $x$ عدد گنگ باشد، آنگاه $2x^2-4x+5$ همواره عددی گنگ است» را رد کنیم، از کدام عدد زیر به عنوان مثال نقض استفاده کنیم؟
+
+\begin{tasks}(2)
+    \task $2\sqrt{3}+2$
+    \task $3\sqrt{2}-2$
+    \task $5\sqrt{2}+1$
+    \task $4\sqrt{2}+5$
+\end{tasks}
+\end{example}
+
+
+\begin{minipage}[c]{0.25\textwidth}
+    \begin{remark}[نکته ۱]
+        در مثلث $ABC$، $M$ و $N$ وسط اضلاع باشند، آنگاه:
+    \end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.35\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        scale=0.72,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,3.8);
+        \coordinate (B) at (-1,0);
+        \coordinate (C) at (4,0.2);
+
+        \coordinate (M) at ($(A)!0.5!(B)$);
+        \coordinate (N) at ($(A)!0.5!(C)$);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt] (M)--(N);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[left=2pt] at (M) {$M$};
+        \node[right=2pt] at (N) {$N$};
+
+        \node[below=2pt] at ($(M)!0.5!(N)$) {$x$};
+        \node[below=3pt] at ($(B)!0.5!(C)$) {$2x$};
+    \end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.34\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        scale=0.60,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (TA) at (0,7);
+        \coordinate (TB) at (-3.5,0);
+        \coordinate (TC) at (3.5,0);
+
+        \draw[line width=1.1pt] (TA)--(TB)--(TC)--cycle;
+
+        \foreach \k in {1,...,6}{
+            \pgfmathsetmacro{\h}{7-\k}
+            \pgfmathsetmacro{\w}{\k/2}
+
+            \draw[line width=1pt] (-\w,\h)--(\w,\h);
+            \node[below=1pt,inner sep=1pt] at (0,\h) {$\k x$};
+        }
+
+        \node[below=2pt] at (0,0) {$7x$};
+
+        \foreach \i in {1,...,7}{
+            \pgfmathsetmacro{\t}{\i/7 - 0.07}
+
+            \coordinate (L\i) at ($(TA)!\t!(TB)$);
+            \coordinate (R\i) at ($(TA)!\t!(TC)$);
+
+            \draw[line width=0.8pt]
+                ($(L\i)+(-0.06,0.07)$)--($(L\i)+(0.06,-0.07)$);
+
+            \draw[line width=0.8pt]
+                ($(R\i)+(-0.07,-0.07)$)--($(R\i)+(0.05,0.05)$);
+
+            \draw[line width=0.8pt]
+                ($(R\i)+(-0.12,-0.02)$)--($(R\i)+(0,0.10)$);
+        }
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{0.53\textwidth}
+    \begin{remark}[نکته ۲]
+        اگر وسط‌های اضلاع $ABC$ را به هم وصل کنیم، چهار مثلث هم‌نهشت ایجاد می‌شود.
+    \end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.43\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        scale=0.75,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2,3.5);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.5,0.1);
+
+        \coordinate (M) at ($(A)!0.5!(B)$);
+        \coordinate (N) at ($(A)!0.5!(C)$);
+        \coordinate (P) at ($(B)!0.5!(C)$);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt] (M)--(N)--(P)--cycle;
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[left=2pt] at (M) {$M$};
+        \node[right=2pt] at (N) {$N$};
+        \node[below=2pt] at (P) {$P$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{remark}[نکته ۳]
+    \begin{minipage}[c]{0.65\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            scale=0.82,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0,4);
+            \coordinate (B) at (-2.2,0);
+            \coordinate (C) at (3.2,0);
+
+            \coordinate (D) at ($(A)!0.25!(B)$);
+            \coordinate (F) at ($(A)!0.5!(B)$);
+            \coordinate (E) at ($(A)!0.5!(C)$);
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+
+            \draw[line width=1.1pt] (D)--(E);
+            \draw[line width=1.1pt] (F)--(E);
+            \draw[line width=1.1pt] (F)--(C);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(F)!0.45!(E)$)--($(F)!0.58!(E)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(B)!0.48!(C)$)--($(B)!0.58!(C)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(D)!0.40!(E)$)--($(D)!0.50!(E)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(D)!0.55!(E)$)--($(D)!0.60!(E)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(F)!0.40!(C)$)--($(F)!0.50!(C)$);
+
+            \draw[-{Stealth[length=2mm]},line width=0.9pt]
+                ($(F)!0.50!(C)$)--($(F)!0.55!(C)$);
+
+            \node[above=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+
+            \draw[decorate,decoration={brace,amplitude=3pt,raise=1pt}]
+                (A)--(D);
+
+            \draw[decorate,decoration={brace,mirror,amplitude=6pt,raise=1pt}]
+                (A)--(F);
+
+            \draw[decorate,decoration={brace,mirror,amplitude=10pt,raise=4pt}]
+                (A)--(B);
+
+            \node[below right=0.5pt] at ($(A)!0.5!(D)$) {$x$};
+            \node[above left=5pt] at ($(A)!0.5!(F)$) {$y$};
+            \node[above left=7pt] at ($(A)!0.5!(B)$) {$z$};
+        \end{tikzpicture}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.22\textwidth}
+        \centering
+        $\displaystyle y^2=x\cdot z$
+    \end{minipage}
+\end{remark}
+
+\begin{example}
+در مثلث $ABC$، اضلاع $AB=4$، $AC=6$ و $BC=7$ است. از رأس $C$ خطی موازی میانهٔ $AM$ رسم شده و امتداد $BA$ را در نقطهٔ $D$ قطع کرده است. اندازۀ $BD$ کدام است؟
+\hfill 
+{\small\color{MPSecondary}(خارج 1398)}
+
+\begin{tasks}(2)
+    \task $7/5$
+    \task $8$
+    \task $8/5$
+    \task $9$
+\end{tasks}
+\end{example}
+
+\begin{minipage}[c]{0.56\textwidth}
+\begin{example}
+در شکل مقابل، $NA\parallel MB$ و $NB\parallel MC$ می‌باشد. اگر $OA=2x-8$، $OB=x$ و $OC=x+3$، اندازۀ پاره‌خط $AB$ چند است؟
+
+\begin{tasks}(2)
+    \task $1$
+    \task $2$
+    \task $3$
+    \task $4$
+\end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.72cm,
+        y=0.72cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (O) at (0,0);
+        \coordinate (A) at (3.6992,0);
+        \coordinate (B) at (5.44,0);
+        \coordinate (C) at (8,0);
+        \coordinate (M) at (2,4);
+        \coordinate (N) at (1.36,2.72);
+
+        \draw[line width=1.1pt] (O)--(M)--(C);
+        \draw[line width=1.1pt] (O)--(C);
+        \draw[line width=1.1pt] (N)--(A);
+        \draw[line width=1.1pt] (N)--(B);
+        \draw[line width=1.1pt] (M)--(B);
+
+        \fill (O) circle (1.6pt);
+        \fill (A) circle (1.6pt);
+        \fill (B) circle (1.6pt);
+        \fill (C) circle (1.6pt);
+        \fill (M) circle (1.6pt);
+        \fill (N) circle (1.6pt);
+
+        \node[below left=2pt] at (O) {$O$};
+        \node[below=4pt] at (A) {$A$};
+        \node[below=4pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[above left=2pt] at (M) {$M$};
+        \node[left=3pt] at (N) {$N$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{0.54\textwidth}
+\begin{example}
+در شکل مقابل حاصل $EF+MN+PQ$ کدام است؟
+
+\begin{tasks}(1)
+    \task $28$
+    \task $30$
+    \task $32$
+    \task $\dfrac{61}{2}$
+\end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.43\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.65cm,
+        y=0.65cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2,6);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (8,0);
+
+        \coordinate (E) at (1.5,4.5);
+        \coordinate (M) at (1.25,3.75);
+        \coordinate (P) at (0.25,0.75);
+
+        \coordinate (F) at (3.5,4.5);
+        \coordinate (N) at (4.25,3.75);
+        \coordinate (Q) at (7.25,0.75);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt] (E)--(F);
+        \draw[line width=1.1pt] (M)--(N);
+        \draw[line width=1.1pt] (P)--(Q);
+
+        \fill (A) circle (1.6pt);
+        \fill (B) circle (1.6pt);
+        \fill (C) circle (1.6pt);
+        \fill (E) circle (1.6pt);
+        \fill (F) circle (1.6pt);
+        \fill (M) circle (1.6pt);
+        \fill (N) circle (1.6pt);
+        \fill (P) circle (1.6pt);
+        \fill (Q) circle (1.6pt);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[left=2pt] at (E) {$E$};
+        \node[right=2pt] at (F) {$F$};
+        \node[left=2pt] at (M) {$M$};
+        \node[right=2pt] at (N) {$N$};
+        \node[above left=1pt] at (P) {$P$};
+        \node[above right=1pt] at (Q) {$Q$};
+        \node[below left=1pt] at (B) {$B$};
+        \node[below right=1pt] at (C) {$C$};
+
+        \node[left] at ($(A)!0.5!(E)$) {$2$};
+        \node[left] at ($(E)!0.5!(M)$) {$1$};
+        \node[left] at ($(M)!0.5!(P)$) {$4$};
+        \node[left] at ($(P)!0.5!(B)$) {$1$};
+        \node[below] at ($(B)!0.5!(C)$) {$20$};
+    \end{tikzpicture}
+\end{minipage}
+
+\subsection{نکاتی در ذوزنقه:}
+
+\begin{enumerate}
+    \setlength{\itemsep}{1.2\baselineskip}
+
+    \item
+    \begin{minipage}[c]{0.25\textwidth}
+        \centering
+        \[
+            \frac{x}{y}=\frac{z}{t}
+        \]
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.68\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.9cm,
+            y=0.9cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0,0);
+            \coordinate (B) at (0.9,3.4);
+            \coordinate (C) at (4.5,3.4);
+            \coordinate (D) at (5.4,0);
+            \coordinate (L) at (0.58235,2.2);
+            \coordinate (R) at (4.81765,2.2);
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+            \draw[densely dashed, line width=1.1pt] (A)--(C);
+            \draw[line width=1.1pt] (L)--(R);
+
+            \node[left=3pt] at ($(B)!0.48!(L)$) {$x$};
+            \node[left=3pt] at ($(A)!0.48!(L)$) {$y$};
+            \node[right=3pt] at ($(C)!0.48!(R)$) {$z$};
+            \node[right=3pt] at ($(D)!0.48!(R)$) {$t$};
+        \end{tikzpicture}
+    \end{minipage}
+
+    \begin{minipage}[c]{0.36\textwidth}
+    \item اگر از محل تلاقی دو قطر ذوزنقه، خطی موازی قاعده‌ها رسم شود. آن‌گاه:
+        \[
+            OM=ON
+        \]
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.60\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.9cm,
+            y=0.9cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (1,3);
+            \coordinate (B) at (4,3);
+            \coordinate (C) at (6,0);
+            \coordinate (D) at (0,0);
+            \coordinate (O) at (2.66667,2);
+            \coordinate (M) at (2/3,2);
+            \coordinate (N) at (4.66667,2);
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+            \draw[line width=1.1pt] (A)--(C);
+            \draw[line width=1.1pt] (D)--(B);
+            \draw[dashed, line width=1.1pt] (M)--(N);
+
+            \foreach \PointName in {A,B,C,D,M,N,O}
+                \fill (\PointName) circle (1.5pt);
+
+            \node[above left=2pt] at (A) {$A$};
+            \node[above right=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[below left=2pt] at (D) {$D$};
+            \node[left=3pt] at (M) {$M$};
+            \node[right=3pt] at (N) {$N$};
+            \node[below=2pt] at (O) {$O$};
+        \end{tikzpicture}
+    \end{minipage}
+
+    \begin{minipage}[c]{0.43\textwidth}
+        \item اگر وسط قطرهای ذوزنقه را به هم وصل کنیم و ادامه دهیم تا ساق‌های ذوزنقه را در $M$ و $N$ قطع کنند، در این صورت $MN$ با دو قاعده موازی بوده، و داریم:
+        \[
+            \begin{aligned}
+                MN&=\frac{b+a}{2} & S&=MN\times h\\[3pt]
+                PQ&=\frac{b-a}{2}
+            \end{aligned}
+        \]
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.52\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.9cm,
+            y=0.9cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (1,3);
+            \coordinate (B) at (4,3);
+            \coordinate (C) at (6,0);
+            \coordinate (D) at (0,0);
+            \coordinate (M) at (0.5,1.5);
+            \coordinate (N) at (5,1.5);
+            \coordinate (P) at (2,1.5);
+            \coordinate (Q) at (3.5,1.5);
+            \coordinate (O) at (2.66667,2);
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+            \draw[line width=1.1pt] (A)--(C);
+            \draw[line width=1.1pt] (D)--(B);
+            \draw[line width=1.1pt] (M)--(N);
+
+            \foreach \PointName in {A,B,C,D,M,N,P,Q,O}
+                \fill (\PointName) circle (1.5pt);
+
+            \node[above left=2pt] at (A) {$A$};
+            \node[above right=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[below left=2pt] at (D) {$D$};
+            \node[above left=2pt] at (M) {$M$};
+            \node[above right=2pt] at (N) {$N$};
+            \node[below=4pt] at (P) {$P$};
+            \node[below=4pt] at (Q) {$Q$};
+            \node[above=3pt] at (2.5,3) {$a$};
+            \node[below=4pt] at (3,0) {$b$};
+        \end{tikzpicture}
+    \end{minipage}
+
+    \item
+    \begin{minipage}[c]{0.25\textwidth}
+        \centering
+        \[
+            \begin{gathered}
+                S_2=S_3\\[5pt]
+                \frac{S_1}{S_2}=\frac{S_3}{S_4}
+            \end{gathered}
+        \]
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.68\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.9cm,
+            y=0.9cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (1,3);
+            \coordinate (B) at (4,3);
+            \coordinate (C) at (6,0);
+            \coordinate (D) at (0,0);
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+            \draw[line width=1.1pt] (A)--(C);
+            \draw[line width=1.1pt] (D)--(B);
+
+            \node at (2.55,2.62) {$S_1$};
+            \node at (1.05,1.68) {$S_2$};
+            \node at (4.35,1.68) {$S_3$};
+            \node at (2.9,0.58) {$S_4$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{enumerate}
+
+\begin{minipage}[c]{0.56\textwidth}
+\begin{example}
+        مطابق شکل زیر، از محل تقاطع قطرهای ذوزنقۀ قائم‌الزاویۀ $ABCD$
+        ($\widehat{B}=90^\circ$)، پاره‌خط‌های $OM$ و $ON$ به‌ترتیب موازی
+        $AD$ و $BC$ رسم شده‌اند. نسبت $\dfrac{AM}{BN}$ کدام است؟
+    
+        \hfill{\small\color{MPSecondary}(کنکور ریاضی 1399)}
+
+        \begin{tasks}(1)
+            \task $1$
+            \task $2$
+            \task کوچکتر از $1$
+            \task بزرگتر از $1$ و کوچکتر از $2$
+        \end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.50cm,
+        y=0.50cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,0);
+        \coordinate (B) at (8,0);
+        \coordinate (C) at (8,4.5);
+        \coordinate (D) at (1.8,4.5);
+        \coordinate (O) at (4.507,2.535);
+        \coordinate (M) at (3.493,0);
+        \coordinate (N) at (4.507,0);
+
+        \draw[line width=1.1pt]
+            (A)--(D)--(C)--(B)--cycle;
+        \draw[densely dashed,line width=1pt]
+            (A)--(C) (D)--(B);
+        \draw[line width=1.1pt]
+            (O)--(M) (O)--(N);
+        \draw[line width=0.8pt]
+            (7.72,0)--(7.72,0.28)--(8,0.28);
+
+        \fill (O) circle (1.5pt);
+
+        \node[below left=2pt] at (A) {$A$};
+        \node[above left=2pt] at (D) {$D$};
+        \node[above right=2pt] at (C) {$C$};
+        \node[below right=2pt] at (B) {$B$};
+        \node[above=2pt] at (O) {$O$};
+        \node[below=3pt] at (M) {$M$};
+        \node[below=3pt] at (N) {$N$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{0.56\textwidth}
+\begin{example}
+        در شکل زیر، نسبت مساحت مثلث $OBD$ به مساحت مثلث $OCE$ کدام است؟
+    
+        \begin{tasks}(1)
+            \task $\dfrac{2}{3}$
+            \task $\dfrac{4}{5}$
+            \task $\dfrac{5}{6}$
+            \task $1$
+        \end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.3cm,
+        y=0.4cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,7);
+        \coordinate (B) at (-5.657,0);
+        \coordinate (C) at (9.124,0);
+        \coordinate (D) at (-2.514,3.889);
+        \coordinate (E) at (3.174,4.565);
+        \coordinate (O) at (0.146,3);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--cycle;
+        \draw[line width=1pt]
+            (D)--(C) (B)--(E);
+
+        \fill (O) circle (1.5pt);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[left=2pt] at (D) {$D$};
+        \node[above right=2pt] at (E) {$E$};
+        \node[below=2pt] at (O) {$O$};
+
+        \node[left=4pt] at (-1.257,5.444) {$4$};
+        \node[left=4pt] at (-4.085,1.944) {$5$};
+        \node[right=4pt] at (1.587,5.783) {$6$};
+        \node[right=4pt] at (6.149,2.283) {$7/5$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{0.56\textwidth}
+\begin{example}
+        در شکل مقابل، $ABCD$ ذوزنقه و $M$ و $N$ وسط دو ساق آن است.
+        طول $EF$ کدام است؟
+    
+        \begin{tasks}(2)
+            \task $2$
+            \task $1/5$
+            \task $1$
+            \task $\dfrac{3}{4}$
+        \end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.4\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.3cm,
+        y=0.3cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (2,4);
+        \coordinate (B) at (10,4);
+        \coordinate (C) at (12,0);
+        \coordinate (D) at (0,0);
+        \coordinate (M) at (1,2);
+        \coordinate (N) at (11,2);
+        \coordinate (E) at (5,2);
+        \coordinate (F) at (7,2);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--(D)--cycle;
+        \draw[line width=1pt]
+            (A)--(C) (D)--(B) (M)--(N);
+
+        \node[above left=2pt] at (A) {$A$};
+        \node[above right=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below left=2pt] at (D) {$D$};
+        \node[left=3pt] at (M) {$M$};
+        \node[right=3pt] at (N) {$N$};
+        \node[below=3pt] at (E) {$E$};
+        \node[below=3pt] at (F) {$F$};
+
+        \node[above=3pt] at (6,4) {$8$};
+        \node[below=3pt] at (6,0) {$12$};
+    \end{tikzpicture}
+\end{minipage}
+
+\noindent
+\begin{minipage}[c]{0.56\textwidth}
+\begin{example}
+    ذوزنقۀ متساوی‌الساقین $ABCD$ مفروض است. طول پاره‌خط $EF$ که
+    موازی دو قاعده رسم می‌شود کدام است؟
+
+    \begin{tasks}(2)
+        \task $1/5$
+        \task $2/5$
+        \task $3$
+        \task $2$
+    \end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.80cm,
+        y=0.70cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (1,4);
+        \coordinate (B) at (3,4);
+        \coordinate (C) at (4,0);
+        \coordinate (D) at (0,0);
+        \coordinate (E) at (0.75,3);
+        \coordinate (F) at (3.25,3);
+
+        \draw[line width=1.1pt]
+            (A)--(B)--(C)--(D)--cycle;
+        \draw[line width=1.1pt]
+            (E)--(F);
+
+        \node[above left=2pt] at (A) {$A$};
+        \node[above right=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below left=2pt] at (D) {$D$};
+        \node[left=3pt] at (E) {$E$};
+        \node[right=3pt] at (F) {$F$};
+
+        \node[above=3pt] at (2,4) {$2$};
+        \node[below=3pt] at (2,0) {$4$};
+        \node[left=4pt] at (0.875,3.5) {$1$};
+        \node[left=4pt] at (0.375,1.5) {$3$};
+    \end{tikzpicture}
+\end{minipage}
+
+\section{تشابه مثلث‌ها}
+
+\noindent
+\begin{minipage}[c]{0.40\textwidth}
+    دو مثلث $\overset{\triangle}{ABC}$ و $\overset{\triangle}{A'B'C'}$ متشابه هستند، هرگاه زوایای متناظرشان برابر باشند و نسبت اضلاع متناظر در دو مثلث یکسان باشد.
+\end{minipage}\hfill
+\begin{minipage}[c]{0.57\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0.882,1.232);
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (2.8,-0.154);
+
+        \coordinate (Ap) at (4.592,1.134);
+        \coordinate (Bp) at (3.682,-0.896);
+        \coordinate (Cp) at (7.868,-0.308);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1.1pt] (Ap)--(Bp)--(Cp)--cycle;
+
+        \foreach \P in {A,B,C,Ap,Bp,Cp}
+            \fill (\P) circle (1.7pt);
+
+        \node[above=3pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+
+        \node[above=3pt] at (Ap) {$A'$};
+        \node[below left=2pt] at (Bp) {$B'$};
+        \node[right=3pt] at (Cp) {$C'$};
+    \end{tikzpicture}
+\end{minipage}
+
+\[
+\overset{\triangle}{ABC} \sim \overset{\triangle}{A'B'C'}
+\Longleftrightarrow
+\begin{cases}
+\hat A=\hat A',\quad
+\hat B=\hat B',\quad
+\hat C=\hat C',\\[6pt]
+\dfrac{AB}{A'B'}=
+\dfrac{AC}{A'C'}=
+\dfrac{BC}{B'C'}.
+\end{cases}
+\]
+
+\begin{remark}[نسبت تشابه(K)]
+    در این صورت نسبت اضلاع متناظر دو مثلث را \underline{نسبت تشابه} دو مثلث می‌نامیم.
+\end{remark}
+
+\begin{example}
+    مثلاً اگر
+    $\dfrac{AB}{A'B'}=\dfrac{2}{3}$
+    باشد، می‌گوییم مثلث $\overset{\triangle}{ABC}$ با مثلث $\overset{\triangle}{A'B'C'}$ به نسبت
+    $K=\dfrac{2}{3}$
+    متشابه است.
+\end{example}
+
+\begin{remark}[توجه]
+    \begin{enumerate}[label=\arabic*.]
+        \item هرگاه دو زاویه از مثلثی با دو زاویه از مثلث دیگر برابر باشند، دو مثلث متشابه‌اند. \textup{(ز.ز)}
+
+        \item هرگاه اندازه‌های دو ضلع از مثلثی با اندازه‌های دو ضلع از مثلث دیگر متناسب باشند و زاویۀ بین آن‌ها هم‌اندازه باشد، دو مثلث متشابه‌اند. \textup{(ض.ز.ض)}
+
+        \item هرگاه اندازه‌های سه ضلع از مثلثی با اندازه‌های سه ضلع از مثلث دیگر متناسب باشند، دو مثلث متشابه‌اند. \textup{(ض.ض.ض)}
+        
+        \item اگر دو مثلث $\overset{\triangle}{ABC}$ و $\overset{\triangle}{A'B'C'}$ متشابه باشند و نسبت تشابه (نسبت اضلاع) برابر $K$ باشد، در موارد زیر:
+    \end{enumerate}
+\end{remark}
+
+
+\begin{enumerate}
+    \begin{minipage}[c]{0.36\textwidth}
+        \item نسبت ارتفاع‌ها، نیمسازها و میانه‌های نظیر دو مثلث برابر $K$ است.
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.61\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (Ap) at (0.938,1.162);
+            \coordinate (Bp) at (0,0);
+            \coordinate (Cp) at (2.8,-0.168);
+            \coordinate (Hp) at (0.865,-0.052);
+
+            \coordinate (A) at (4.214,1.162);
+            \coordinate (B) at (3.57,-0.882);
+            \coordinate (C) at (7.658,0.126);
+            \coordinate (H) at (4.652,-0.615);
+
+            \draw[line width=1.1pt] (Ap)--(Bp)--(Cp)--cycle;
+            \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+
+            \draw[dashed,line width=1pt] (Ap)--(Hp);
+            \draw[dashed,line width=1pt] (A)--(H);
+
+            \draw[line width=0.8pt]
+                (Hp)--(0.975,-0.058)--(0.982,0.051)--(0.872,0.058);
+
+            \draw[line width=0.8pt]
+                (H)--(4.759,-0.589)--(4.733,-0.482)--(4.626,-0.508);
+
+            \foreach \P in {Ap,Bp,Cp,A,B,C}
+                \fill (\P) circle (1.7pt);
+
+            \node[above] at (Ap) {$A'$};
+            \node[below left] at (Bp) {$B'$};
+            \node[below right] at (Cp) {$C'$};
+
+            \node[above left] at (A) {$A$};
+            \node[below left] at (B) {$B$};
+            \node[right] at (C) {$C$};
+
+            \node[left] at (0.50,0.65) {$a'$};
+            \node[above right] at (2.03,0.55) {$b'$};
+            \node[below] at (1.42,-0.22) {$c'$};
+            \node[right] at (1.02,0.52) {$h'$};
+
+            \node[left] at (3.89,0.14) {$a$};
+            \node[above] at (6.0,0.76) {$b$};
+            \node[below] at (5.6,-0.46) {$c$};
+            \node[right] at (4.48,0.30) {$h$};
+        \end{tikzpicture}
+    \end{minipage}
+
+    \item نسبت محیط‌های دو مثلث برابر $K$ است.
+    \hfill
+    $ \displaystyle
+        \frac{a}{a'}=
+        \frac{b}{b'}=
+        \frac{c}{c'}=K
+        \Longrightarrow
+        \underline{\hspace{2.3cm}}=K
+    $
+
+    \item نسبت مساحت‌های دو مثلث برابر $K^2$ می‌باشد.
+    \hfill
+    $\displaystyle \frac{S}{S'}=\frac{\frac{1}{2}ch}{\frac{1}{2}c'h'}$
+\end{enumerate}
+
+\begin{example}
+به ازای کدام مقدار از $y$، دو مثلث شکل زیر متشابه‌اند؟
+($AB$ و $CD$ موازی نیستند.)
+
+\begin{minipage}[c]{0.30\textwidth}
+    \begin{tasks}(2)
+        \task $4$
+        \task $3$
+        \task $4/5$
+        \task $6$
+    \end{tasks}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.65\textwidth}
+\centering
+\begin{tikzpicture}[
+    x=0.8cm,
+    y=0.8cm,
+    line cap=round,
+    line join=round
+]
+    \coordinate (A) at (-1.8,1.5);
+    \coordinate (B) at (1.6,1.2);
+    \coordinate (C) at (-1.6,-1.2);
+    \coordinate (D) at (2,-5/3);
+
+    \draw[line width=1.1pt] (A)--(B);
+    \draw[line width=1.1pt] (C)--(D);
+    \draw[line width=1.1pt] (A)--(D);
+    \draw[line width=1.1pt] (C)--(B);
+
+    \node[above left] at (A) {$A$};
+    \node[above right] at (B) {$B$};
+    \node[below left] at (C) {$C$};
+    \node[below right] at (D) {$D$};
+
+    \node[above] at (-0.1,1.35) {$y$};
+    \node[below] at (0.2,-1.43) {$9$};
+
+    \path (A)--(D) node[pos=0.237, sloped, above=1pt, inner sep=1pt] {$x-1$};
+    \path (A)--(D) node[pos=0.737, sloped, above=1pt, inner sep=1pt] {$x+2$};
+    \path (C)--(B) node[pos=0.25,  sloped, above=1pt, inner sep=1pt] {$x+\frac{1}{2}$};
+    \path (C)--(B) node[pos=0.75,  sloped, above=1pt, inner sep=1pt] {$x$};
+\end{tikzpicture}
+\end{minipage}
+\end{example}
+
+\begin{example}
+    در شکل زیر مساحت مثلث $COD$ چند برابر مساحت مثلث $AOB$ است؟
+
+    \begin{minipage}[c]{0.30\textwidth}
+        \begin{tasks}(2)
+            \task $3$
+            \task $4$
+            \task $9$
+            \task $16$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.65\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.85cm,
+            y=0.85cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0.8,16/15);
+            \coordinate (O) at (0,0);
+            \coordinate (B) at (0.8,0);
+            \coordinate (C) at (-4,0);
+            \coordinate (D) at (-1.44,-1.92);
+
+            \draw[line width=1.1pt] (A)--(D);
+            \draw[line width=1.1pt] (C)--(B);
+            \draw[line width=1.1pt] (A)--(B);
+            \draw[line width=1.1pt] (C)--(D);
+
+            \draw[line width=0.9pt]
+                (0.8,0)--(0.68,0)--(0.68,0.12)--(0.8,0.12)--cycle;
+
+            \draw[line width=0.9pt]
+                (-1.44,-1.92)
+                -- (-1.536,-1.848)
+                -- (-1.464,-1.752)
+                -- (-1.368,-1.824)
+                -- cycle;
+
+            \node[above right] at (A) {$A$};
+            \node[below right] at (B) {$B$};
+            \node[above] at (O) {$O$};
+            \node[left] at (C) {$C$};
+            \node[below] at (D) {$D$};
+
+            \node[above left] at (0.4,8/15) {$5$};
+            \node[below] at (0.4,0) {$3$};
+            \node[below left] at (-2.72,-0.96) {$12$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    نسبت اضلاع دو مثلث متشابه برابر $\dfrac{2}{5}$ و محیط مثلث بزرگ‌تر
+    $15$ واحد بیشتر از محیط مثلث کوچک‌تر است. مجموع محیط‌های دو مثلث
+    چند واحد است؟
+
+    \begin{tasks}(4)
+        \task $20$
+        \task $25$
+        \task $27$
+        \task $35$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    نسبت مساحت دو مثلث متشابه $ABC$ و $A'B'C'$ به صورت
+    $\dfrac{S_{ABC}}{S_{A'B'C'}}=\dfrac{9}{16}$ است.
+    اگر بزرگ‌ترین ضلع مثلث $ABC$، $7$ واحد و نسبت کوچک‌ترین ضلع به
+    بزرگ‌ترین ضلع مثلث $A'B'C'$، $\dfrac{2}{3}$ باشد،
+    اندازهٔ کوچک‌ترین ضلع مثلث $A'B'C'$ چند واحد است؟
+
+    \begin{minipage}[t]{0.36\textwidth}
+        \begin{tasks}(2)
+            \task $\dfrac{7}{3}$
+            \task $\dfrac{14}{3}$
+            \task $\dfrac{56}{9}$
+            \task $\dfrac{28}{9}$
+        \end{tasks}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    در چهارضلعی $BCDE$، زاویه‌های روبه‌رو مکمل یکدیگرند.
+    اگر $BC=20$ و $DE=12$، آنگاه مساحت چهارضلعی چند برابر
+    مساحت مثلث $ABC$ است؟
+
+    \begin{minipage}[c]{0.25\textwidth}
+        \begin{tasks}(1)
+            \task $0/54$
+            \task $0/64$
+            \task $0/72$
+            \task $0/80$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.60\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.8cm,
+            y=0.65cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0,3.8);
+            \coordinate (B) at (-2.4,0);
+            \coordinate (C) at (2.4,0);
+            \coordinate (E) at ($(A)!0.6!(B)$);
+            \coordinate (D) at ($(A)!0.4!(C)$);
+
+            \draw[line width=1.1pt]
+                (A)--(B)--(C)--(A);
+
+            \draw[line width=1.1pt]
+                (E)--(D);
+
+            \node[above=2pt] at (A) {$A$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[left=2pt] at (E) {$E$};
+            \node[right=2pt] at (D) {$D$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{example}
+    مثلثی به اضلاع $3,a,b$ با مثلثی به طول اضلاع $3,4,5$ متشابه است.
+    دو مثلث قابل انطباق نیستند. بیشترین محیط از مثلث اول کدام است؟
+
+    \begin{tasks}(2)
+        \task $7/2$
+        \task $9$
+        \task $10$
+        \task $13/5$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+در شکل روبه‌رو، $3$ مربع به ضلع واحد، کنار هم قرار گرفته‌اند. فاصلۀ $MA$ چند برابر $\sqrt{10}$ است؟
+
+\begin{minipage}[c]{0.46\textwidth}
+    \begin{tasks}(2)
+        \task $\dfrac{1}{3}$
+        \task $\dfrac{1}{4}$
+        \task $\dfrac{2}{9}$
+        \task $\dfrac{1}{5}$
+    \end{tasks}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.50\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=1.25cm,
+        y=1.25cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,1);
+        \coordinate (B) at (3,0);
+        \coordinate (C) at (0,0);
+        \coordinate (D) at (1,1);
+        \coordinate (M) at (0.75,0.75);
+
+        \draw[line width=1.1pt] (0,0) rectangle (3,1);
+        \draw[line width=1.1pt] (1,0) -- (1,1);
+        \draw[line width=1.1pt] (2,0) -- (2,1);
+
+        \draw[line width=1.3pt] (A) -- (B);
+        \draw[line width=1.1pt] (C) -- (D);
+
+        \foreach \x/\y in {
+            0/0,0/1,
+            1/0,1/1,
+            2/0,2/1,
+            3/0,3/1,
+            0.75/0.75
+        } {
+            \fill (\x,\y) circle (1.7pt);
+        }
+
+        \node[above left] at (A) {$A$};
+        \node[above] at (D) {$D$};
+        \node[below left] at (C) {$C$};
+        \node[below right] at (B) {$B$};
+        \node[below] at (M) {$M$};
+    \end{tikzpicture}
+\end{minipage}
+\end{example}
+
+\begin{example}
+در مثلث قائم‌الزاویۀ $ABC$، زاویۀ $\widehat{A}=90^\circ$ است و ارتفاع $AH$ رسم شده است. اگر مساحت مثلث $ABC$، $1.8$ برابر مساحت $ABH$ باشد، نسبت فواصل پایۀ ارتفاع وارد بر وتر از دو ضلع قائم مثلث $ABC$ کدام است؟
+
+    \begin{tasks}(2)
+        \task $\dfrac{2}{3}$
+        \task $\dfrac{\sqrt{5}}{4}$
+        \task $\dfrac{\sqrt{5}}{2}$
+        \task $\dfrac{5}{4}$
+    \end{tasks}
+\end{example}
+
+\noindent
+\begin{minipage}[c]{0.42\textwidth}
+    \begin{remark}[نکته]
+        در هر ذوزنقه داریم:
+    \end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.50\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.9cm,
+        y=0.9cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (1,1.8);
+        \coordinate (B) at (3,1.8);
+        \coordinate (C) at (4,0);
+        \coordinate (D) at (0,0);
+        \coordinate (M) at (2,1.2);
+
+        \draw[line width=1.1pt]
+            (A) -- (B) -- (C) -- (D) -- cycle;
+
+        \draw[line width=1.1pt]
+            (A) -- (C);
+
+        \draw[line width=1.1pt]
+            (D) -- (B);
+
+        \foreach \p in {A,B,C,D} {
+            \fill (\p) circle (1.6pt);
+        }
+
+        \node[above=2pt] at (2,1.8) {$1$};
+        \node[below=2pt] at (2,0) {$k$};
+
+        \node[above=2pt] at (M) {$S$};
+        \node at (0.85,0.85) {$kS$};
+        \node at (3.15,0.85) {$kS$};
+        \node at (2,0.32) {$k^2S$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{0.48\textwidth}
+\begin{example}
+    در ذوزنقۀ زیر، مساحت قسمت رنگ‌زده چند کسری از مساحت کل ذوزنقه است؟
+\end{example}
+\end{minipage}
+\begin{minipage}[c]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=1cm,
+        y=0.9cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (1,2);
+        \coordinate (B) at (3,2);
+        \coordinate (C) at (4,0);
+        \coordinate (D) at (0,0);
+        \coordinate (M) at (2,1.333333);
+
+        \fill[
+            pattern=north east lines,
+            pattern color=MPSecondary
+        ]
+            (D) -- (A) -- (M) -- cycle;
+
+        \draw[line width=1.1pt]
+            (A) -- (B) -- (C) -- (D) -- cycle;
+
+        \draw[line width=1.1pt]
+            (A) -- (C);
+
+        \draw[line width=1.1pt]
+            (D) -- (B);
+
+        \foreach \p in {A,B,C,D,M} {
+            \fill (\p) circle (1.5pt);
+        }
+
+        \node[above=2pt] at (2,2) {$2$};
+        \node[below=2pt] at (2,0) {$6$};
+    \end{tikzpicture}
+\end{minipage}
+
+\section{روابط طولی در مثلث قائم‌الزاویه}
+
+\noindent
+\begin{minipage}[c]{0.49\textwidth}
+    در هر مثلث قائم‌الزاویه، ارتفاع وارد بر وتر، دو مثلث قائم‌الزاویه به وجود می‌آورد که با هم و با مثلث اصلی متشابه‌اند.
+    \[
+        \begin{aligned}
+            b\cdot c &= a\cdot h\\
+            h^2 &= x\cdot y\\
+            b^2 &= y\cdot a\\
+            c^2 &= x\cdot a
+        \end{aligned}
+    \]
+\end{minipage}\hfill
+\begin{minipage}[c]{0.47\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.78cm,
+        y=0.78cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (6,0);
+        \coordinate (A) at (2.16,2.88);
+        \coordinate (H) at (2.16,0);
+
+        \draw[line width=1.1pt] (B) -- (A) -- (C) -- cycle;
+        \draw[line width=1pt] (A) -- (H);
+
+        \draw[line width=0.8pt]
+            (2.052,2.736) -- (2.196,2.628) -- (2.304,2.772);
+        \draw[line width=0.8pt]
+            (1.98,0) -- (1.98,0.18) -- (2.16,0.18);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below=1pt] at (H) {$H$};
+
+        \node[left=3pt] at (1.05,1.48) {$c$};
+        \node[right=3pt] at (4.12,1.48) {$b$};
+        \node[left=3pt] at (2.16,1.48) {$h$};
+
+        \node at (1.08,-0.34) {$x$};
+        \node at (4.08,-0.34) {$y$};
+
+        \draw[<->,line width=0.75pt] (-0.05,-0.76) -- (6.05,-0.76);
+        \node[below=1pt] at (3,-0.76) {$a$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{remark}
+    در مثلث قائم‌الزاویه، \underline{میانه وارد بر وتر}، نصف وتر است.
+\end{remark}
+
+\begin{minipage}[c]{0.60\textwidth}
+    \[
+        AM=\frac{1}{2}BC
+    \]
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.78cm,
+        y=0.78cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (4.5,0);
+        \coordinate (A) at (1.62,2.16);
+        \coordinate (M) at (2.25,0);
+
+        \draw[line width=1.1pt] (B) -- (A) -- (C) -- cycle;
+        \draw[line width=1pt] (A) -- (M);
+        \draw[line width=0.8pt]
+            (1.53,2.04) -- (1.65,1.95) -- (1.74,2.07);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[below right=2pt] at (C) {$C$};
+        \node[below=1pt] at (M) {$M$};
+    \end{tikzpicture}
+\end{minipage}
+
+\vspace{0.5\baselineskip}
+
+\begin{example}
+    در مثلث قائم‌الزاویه $ABC$ ($\widehat{A}=90^\circ$)، اگر $AB=5$ و $AC=12$ باشد، اندازۀ ارتفاع $AH$ برابر است با:
+    \begin{tasks}(4)
+        \task $\dfrac{60}{13}$
+        \task $\dfrac{13}{60}$
+        \task $\dfrac{60}{17}$
+        \task $\dfrac{17}{60}$
+    \end{tasks}
+\end{example}
+
+
+\noindent
+\begin{minipage}[c]{0.58\textwidth}
+\begin{example}
+        در شکل زیر، $h_1$ و $h_2$ ارتفاع‌های دو مثلث قائم‌الزاویه هستند. نسبت $\dfrac{h_2}{h_1}$ کدام است؟
+        \hfill
+        {\small\color{MPSecondary}(کنکور سراسری 1398)}
+        
+        \begin{tasks}(2)
+            \task $\dfrac{3}{5}$
+            \task $\dfrac{4}{5}$
+            \task $\dfrac{2}{3}$
+            \task $\dfrac{3}{4}$
+        \end{tasks}
+\end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.39\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.72cm,
+        y=0.72cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (5,0);
+        \coordinate (A) at (1.8,2.4);
+        \coordinate (H) at (1.8,0);
+        \coordinate (Q) at (2.952,1.536);
+
+        \draw[line width=1.1pt] (B) -- (A) -- (C) -- cycle;
+        \draw[line width=1pt] (A) -- (H);
+        \draw[dashed,line width=0.95pt] (H) -- (Q);
+
+        \draw[line width=0.8pt]
+            (1.71,2.28) -- (1.83,2.16) -- (1.92,2.31);
+        \draw[line width=0.8pt]
+            (1.65,0) -- (1.65,0.15) -- (1.8,0.15);
+        \draw[line width=0.8pt]
+            (2.84,1.62) -- (2.756,1.508) -- (2.868,1.424);
+
+        \node[left=2pt] at (0.88,1.25) {$3$};
+        \node[right=2pt] at (3.48,1.2) {$4$};
+        \node[left=2pt] at (1.8,1.45) {$h_1$};
+        \node[right=3pt] at (2.55,0.9) {$h_2$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+    در مثلث قائم‌الزاویه $ABC$، اضلاع قائم $AB=3\sqrt{5}$ و $AC=6$، ارتفاع $AH$ و میانۀ $AM$ رسم شده است. مساحت مثلث $ABC$ چند برابر مساحت مثلث $AMH$ است؟
+    \hfill
+    {\small\color{MPSecondary}(کنکور سراسری 1398)}
+
+    \begin{tasks}(4)
+        \task $10$
+        \task $12$
+        \task $15$
+        \task $18$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+در شکل مقابل طول $BE$ کدام است؟ در صورتی که $BD=DC$ باشد.
+
+\begin{minipage}[c]{0.56\textwidth}
+    \begin{tasks}(2)
+        \task $4\sqrt{2}$
+        \task $6$
+        \task $5$
+        \task $2\sqrt{10}$
+    \end{tasks}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.35cm,
+        y=0.35cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (B) at (0,0);
+        \coordinate (C) at (12.806,0);
+        \coordinate (A) at (4.998,6.247);
+        \coordinate (D) at (6.403,0);
+        \coordinate (H) at (4.998,0);
+        \coordinate (E) at (4.998,2.650);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1pt] (A)--(H);
+        \draw[line width=1pt] (B)--(E);
+        \draw[line width=1pt] (E)--(D);
+
+        \coordinate (Aone) at ($(A)!0.05!(B)$);
+        \coordinate (Atwo) at ($(A)!0.04!(C)$);
+        \coordinate (Athr) at ($ (Aone)+(Atwo)-(A) $);
+        \draw[line width=0.8pt] (Aone)--(Athr)--(Atwo);
+
+        \coordinate (Hone) at ($(H)!0.05!(A)$);
+        \coordinate (Htwo) at ($(H)!0.06!(B)$);
+        \coordinate (Hthr) at ($ (Hone)+(Htwo)-(H) $);
+        \draw[line width=0.8pt] (Hone)--(Hthr)--(Htwo);
+
+        \coordinate (Eone) at ($(E)!0.06!(B)$);
+        \coordinate (Etwo) at ($(E)!0.08!(D)$);
+        \coordinate (Ethr) at ($ (Eone)+(Etwo)-(E) $);
+        \draw[line width=0.8pt] (Eone)--(Ethr)--(Etwo);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[left=3pt] at (B) {$B$};
+        \node[right=3pt] at (C) {$C$};
+        \node[below=2pt] at (D) {$D$};
+        \node[below=2pt] at (H) {$H$};
+        \node[above right=1pt] at (E) {$E$};
+        \node[left=2pt] at ($(A)!0.5!(B)$) {$8$};
+    \end{tikzpicture}
+\end{minipage}
+\end{example}
+
+\begin{example}
+    در مثلث قائم‌الزاویۀ $ABC$، طول اضلاع قائم $AB=\sqrt{3}$ و $AC=2$ است. نسبت مساحت‌های دو مثلث قائم‌الزاویۀ $HCD$ و $ABD$ کدام است؟
+    \hfill
+    {\small\color{MPSecondary}(کنکور سراسری 1398)}
+    
+    \begin{minipage}[c]{0.61\textwidth}
+        \begin{tasks}(2)
+            \task $\dfrac{2}{7}$
+            \task $\dfrac{4}{7}$
+            \task $\dfrac{16}{21}$
+            \task $\dfrac{8}{9}$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.35\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=1.2cm,
+            y=1.2cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (A) at (0,3);
+            \coordinate (B) at (-1.225,1.775);
+            \coordinate (C) at (1.414,1.586);
+            \coordinate (D) at (-0.094,1.694);
+            \coordinate (H) at (0.606,2.394);
+
+            \path[pattern=north east lines,pattern color=MPText]
+                (A)--(B)--(D)--cycle;
+            \path[pattern=north east lines,pattern color=MPText]
+                (H)--(C)--(D)--cycle;
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+            \draw[line width=1pt] (A)--(D);
+            \draw[densely dashed,line width=1pt] (D)--(H);
+
+            \coordinate (Aone) at ($(A)!0.07!(B)$);
+            \coordinate (Atwo) at ($(A)!0.06!(C)$);
+            \coordinate (Athr) at ($ (Aone)+(Atwo)-(A) $);
+            \draw[line width=0.8pt] (Aone)--(Athr)--(Atwo);
+
+            \coordinate (Done) at ($(D)!0.14!(A)$);
+            \coordinate (Dtwo) at ($(D)!0.14!(B)$);
+            \coordinate (Dthr) at ($ (Done)+(Dtwo)-(D) $);
+            \draw[line width=0.8pt] (Done)--(Dthr)--(Dtwo);
+
+            \coordinate (Hone) at ($(H)!0.14!(D)$);
+            \coordinate (Htwo) at ($(H)!0.14!(C)$);
+            \coordinate (Hthr) at ($ (Hone)+(Htwo)-(H) $);
+            \draw[line width=0.8pt] (Hone)--(Hthr)--(Htwo);
+
+            \node[above=2pt] at (A) {$A$};
+            \node[left=3pt] at (B) {$B$};
+            \node[below right=2pt] at (C) {$C$};
+            \node[below=2pt] at (D) {$D$};
+            \node[right=2pt] at (H) {$H$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{remark}[نکته]
+    محل تلاقی میانه‌های هر مثلث، یک میانه را به نسبت $2$ به $1$ قطع می‌کند.
+\end{remark}
+
+\begin{center}
+    \begin{tikzpicture}[
+        x=1.0cm,
+        y=0.85cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,3);
+        \coordinate (B) at (-2,0);
+        \coordinate (C) at (2.6,0.3);
+        \coordinate (M) at (0.3,0.15);
+        \coordinate (N) at (1.3,1.65);
+        \coordinate (P) at (-1,1.5);
+        \coordinate (G) at (0.2,1.1);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+        \draw[line width=1pt] (A)--(M);
+        \draw[line width=1pt] (B)--(N);
+        \draw[line width=1pt] (C)--(P);
+
+        \node[above=2pt] at (A) {$A$};
+        \node[below left=2pt] at (B) {$B$};
+        \node[right=2pt] at (C) {$C$};
+
+        \node[right] at ($(A)!0.5!(G)$) {$2x$};
+        \node[right] at ($(M)!0.5!(G)$)  {$x$};
+        \node[above] at ($(B)!0.5!(G)$)  {$2y$};
+        \node[above right] at ($(N)!0.5!(G)$)  {$y$};
+        \node[above] at ($(C)!0.5!(G)$)  {$2z$};
+        \node[above left] at ($(P)!0.5!(G)$)  {$z$};
+    \end{tikzpicture}
+\end{center}
+
+\begin{example}
+    در شکل زیر، مثلث $ABC$ در زاویۀ $C$ قائم بوده و میانه $CM$ بر میانه $BN$ عمود است و $BC=2$ می‌باشد. اندازۀ $BN$ کدام است؟
+
+    \begin{minipage}[c]{0.60\textwidth}
+        \begin{tasks}(1)
+            \task $\sqrt{6}$
+            \task $\sqrt{5}$
+            \task $4\sqrt{2}$
+            \task $2\sqrt{6}$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.36\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=1.1cm,
+            y=1.1cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (C) at (0,3);
+            \coordinate (B) at (-1.6,1.8);
+            \coordinate (A) at (1.697,0.737);
+            \coordinate (M) at (0.049,1.269);
+            \coordinate (N) at (0.849,1.869);
+            \coordinate (O) at (0.032,1.846);
+
+            \draw[line width=1.1pt] (A)--(B)--(C)--cycle;
+            \draw[line width=1pt] (C)--(M);
+            \draw[line width=1pt] (B)--(N);
+
+            \coordinate (Cone) at ($(C)!0.07!(B)$);
+            \coordinate (Ctwo) at ($(C)!0.06!(A)$);
+            \coordinate (Cthr) at ($ (Cone)+(Ctwo)-(C) $);
+            \draw[line width=0.8pt] (Cone)--(Cthr)--(Ctwo);
+
+            \coordinate (Oone) at ($(O)!0.07!(B)$);
+            \coordinate (Otwo) at ($(O)!0.08!(C)$);
+            \coordinate (Othr) at ($ (Oone)+(Otwo)-(O) $);
+            \draw[line width=0.8pt] (Oone)--(Othr)--(Otwo);
+
+            \node[above=2pt] at (C) {$C$};
+            \node[below left=2pt] at (B) {$B$};
+            \node[below right=2pt] at (A) {$A$};
+            \node[below=2pt] at (M) {$M$};
+            \node[right=3pt] at (N) {$N$};
+            \node[above right=1pt] at (O) {$O$};
+            \node[left=3pt] at (-0.8,2.4) {$2$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\begin{remark}[نکته]
+در یک ذوزنقۀ قائم‌الزاویه، اگر قطرها بر هم عمود باشند، در آن صورت طول ساق قائم برابر است با:
+\end{remark}
+\noindent
+\begin{minipage}[c]{0.38\textwidth}
+    \centering
+    $\displaystyle x^2=a\times b$
+\end{minipage}\hfill
+\begin{minipage}[c]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.5cm,
+        y=0.5cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,3.873);
+        \coordinate (B) at (3,3.873);
+        \coordinate (C) at (5,0);
+        \coordinate (D) at (0,0);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+        \draw[line width=1.0pt] (A)--(C);
+        \draw[line width=1.0pt] (D)--(B);
+
+        \draw[line width=0.8pt] (0.28,3.873)--(0.28,3.593)--(0,3.593);
+        \draw[line width=0.8pt] (0.28,0)--(0.28,0.28)--(0,0.28);
+        \draw[line width=0.8pt] (2.0173,2.3104)--(2.1275,2.4527)--(1.9852,2.5629);
+
+        \draw[dotted,line width=0.9pt] (-2.65,0)--(0,0);
+
+        \node[above=2pt] at (1.5,3.873) {$a$};
+        \node[left=3pt] at (0,1.9365) {$x$};
+        \node[below=2pt] at (2.5,0) {$b$};
+    \end{tikzpicture}
+\end{minipage}
+
+\noindent
+\begin{minipage}[c]{0.58\textwidth}
+    \begin{example}
+        در ذوزنقۀ قائم‌الزاویۀ زیر، اندازۀ ساق قائم کدام است؟
+        \begin{tasks}(2)
+            \task $5$
+            \task $6$
+            \task $7$
+            \task $8$
+        \end{tasks}
+    \end{example}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.40cm,
+        y=0.40cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,6);
+        \coordinate (B) at (4,6);
+        \coordinate (C) at (9,0);
+        \coordinate (D) at (0,0);
+
+        \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+        \draw[line width=1.0pt] (A)--(C);
+        \draw[line width=1.0pt] (D)--(B);
+
+        \draw[line width=0.8pt] (0.28,6)--(0.28,5.72)--(0,5.72);
+        \draw[line width=0.8pt] (0.28,0)--(0.28,0.28)--(0,0.28);
+        \draw[line width=0.8pt] (3.0022,3.9985)--(3.1575,4.2315)--(2.9245,4.3868);
+
+        \node[above=2pt] at (2,6) {$4$};
+        \node[below=2pt] at (4.5,0) {$9$};
+    \end{tikzpicture}
+\end{minipage}
+
+\noindent
+\begin{minipage}[c]{0.18\textwidth}
+    \begin{remark}[نکته]\end{remark}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.68\textwidth}
+    \centering
+    \begin{tikzpicture}[
+        x=0.82cm,
+        y=0.82cm,
+        line cap=round,
+        line join=round
+    ]
+        \coordinate (A) at (0,7);
+        \coordinate (L) at (-3.3,0);
+        \coordinate (R) at (3.3,0);
+
+        \draw[line width=1.15pt] (A)--(L)--(R)--cycle;
+
+        \draw[line width=1.0pt] (-0.55,5.8333)--(0.55,5.8333);
+        \draw[line width=1.0pt] (-1.1,4.6667)--(1.1,4.6667);
+        \draw[line width=1.0pt] (-1.65,3.5)--(1.65,3.5);
+        \draw[line width=1.0pt] (-2.2,2.3333)--(2.2,2.3333);
+        \draw[line width=1.0pt] (-2.75,1.1667)--(2.75,1.1667);
+
+        \draw[line width=0.9pt] (-0.336,6.5452)--(-0.137,6.4514);
+        \draw[line width=0.9pt] (-0.413,6.3819)--(-0.214,6.2881);
+        \draw[line width=0.9pt] (-0.886,5.3786)--(-0.687,5.2848);
+        \draw[line width=0.9pt] (-0.963,5.2152)--(-0.764,5.1214);
+        \draw[line width=0.9pt] (-1.436,4.2119)--(-1.237,4.1181);
+        \draw[line width=0.9pt] (-1.513,4.0486)--(-1.314,3.9548);
+        \draw[line width=0.9pt] (-1.986,3.0452)--(-1.787,2.9514);
+        \draw[line width=0.9pt] (-2.063,2.8819)--(-1.864,2.7881);
+        \draw[line width=0.9pt] (-2.536,1.8786)--(-2.337,1.7848);
+        \draw[line width=0.9pt] (-2.613,1.7152)--(-2.414,1.6214);
+        \draw[line width=0.9pt] (-3.086,0.7119)--(-2.887,0.6181);
+        \draw[line width=0.9pt] (-3.163,0.5486)--(-2.964,0.4548);
+
+        \draw[line width=0.9pt] (0.1755,6.3698)--(0.3745,6.4636);
+        \draw[line width=0.9pt] (0.7255,5.2031)--(0.9245,5.2969);
+        \draw[line width=0.9pt] (1.2755,4.0364)--(1.4745,4.1302);
+        \draw[line width=0.9pt] (1.8255,2.8698)--(2.0245,2.9636);
+        \draw[line width=0.9pt] (2.3755,1.7031)--(2.5745,1.7969);
+        \draw[line width=0.9pt] (2.9255,0.5364)--(3.1245,0.6302);
+
+        \node at (0,6.4167) {\footnotesize $S$};
+        \node at (0,5.25) {\small $3S$};
+        \node at (0,4.0833) {\small $5S$};
+        \node at (0,2.9167) {\small $7S$};
+        \node at (0,1.75) {\small $9S$};
+        \node at (0,0.5833) {\small $11S$};
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{samepage}
+\begin{example}
+    یک ساق ذوزنقه به سه قسمت مساوی تقسیم شده است. هر چهار پاره‌خط موازی یکدیگرند. نسبت مساحت دو ناحیۀ سایه‌زده، کدام است؟
+    \hfill {\small\color{MPTextMuted}(خارج ۹۸)}
+
+    \noindent
+    \begin{minipage}[c]{0.27\textwidth}
+        \begin{tasks}(2)
+            \task $\dfrac{1}{6}$
+            \task $\dfrac{1}{5}$
+            \task $\dfrac{2}{9}$
+            \task $\dfrac{1}{4}$
+        \end{tasks}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.68\textwidth}
+        \centering
+        \begin{tikzpicture}[
+            x=0.82cm,
+            y=0.82cm,
+            line cap=round,
+            line join=round
+        ]
+            \coordinate (TL) at (0,3);
+            \coordinate (TR) at (4,3);
+            \coordinate (BR) at (7,0);
+            \coordinate (BL) at (-1,0);
+            \coordinate (DB) at (2.4,0);
+
+            \coordinate (Lone) at (-0.3333,2);
+            \coordinate (Rone) at (5,2);
+            \coordinate (Done) at (3.4667,2);
+
+            \coordinate (Ltwo) at (-0.6667,1);
+            \coordinate (Rtwo) at (6,1);
+            \coordinate (Dtwo) at (2.9333,1);
+
+            \fill[pattern=north east lines,pattern color=MPText]
+                (TR)--(Done)--(Rone)--cycle;
+
+            \fill[pattern=north east lines,pattern color=MPText]
+                (Dtwo)--(Rtwo)--(BR)--(DB)--cycle;
+
+            \draw[line width=1.1pt] (TL)--(TR)--(BR)--(BL)--cycle;
+            \draw[line width=1.1pt] (TR)--(DB);
+
+            \draw[densely dashed,line width=0.9pt] (Lone)--(Done);
+            \draw[line width=0.9pt] (Done)--(Rone);
+
+            \draw[densely dashed,line width=0.9pt] (Ltwo)--(Dtwo);
+            \draw[line width=0.9pt] (Dtwo)--(Rtwo);
+        \end{tikzpicture}
+    \end{minipage}
+\end{example}
+\end{samepage}
