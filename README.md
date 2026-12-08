@@ -1,26 +1,48 @@
 # Instructions for LLMs
 
-When converting an image of textbook material into LaTeX for this project, follow these instructions.
+Convert the supplied textbook images into accurate, clean LaTeX that matches this Persian mathematics textbook. The image is the source of truth; a successful compile alone does not mean the work is finished.
 
-## 1. Inspect the project first
-- Read `main.tex` and the relevant files in `preamble/` before writing code.
-- Reuse existing macros, environments, colors, packages, and formatting conventions.
-- Do not redefine existing styles or add unnecessary packages.
+## Before editing
 
-## 2. Preserve the source faithfully
-- Transcribe the Persian text, mathematical expressions, equations, and numbers accurately.
-- Preserve the original RTL layout, content order, spacing, and visual arrangement as closely as possible.
-- Reproduce diagrams using TikZ. Use `graphicx` (e.g. `\resizebox`) when appropriate to control their size.
-- Do not solve, rewrite, or silently correct the source material. Never guess unreadable content; flag uncertainty instead.
+- **Never open or read Chapter 1.** Do not use it as a reference or include it in a test build.
+- Read **Chapter 2** (`chapters/02 - chapter 2/main.tex`) for the project's chapter layout and LaTeX style.
+- Inspect `main.tex` only as needed to identify the document setup and preamble order. Check relevant files in `preamble/`, especially `colors.tex`, before adding packages, commands, or styles.
+- Do not dump or study unrelated chapters or the whole repository.
 
-## 3. Follow project conventions
-- Use XeLaTeX and XePersian.
-- Use the existing `example` and `remark` environments.
-- Use `tasks` for multiple-choice questions, keeping its default labels.
-- Use ordinary `enumerate` for Persian-letter subquestions.
-- Reuse the existing monochrome color palette and mathematical macros.
+## Transcription and LaTeX
 
-## 4. Output
-- Return clean, ready-to-paste LaTeX code for the appropriate chapter file.
-- Do not reproduce the document preamble or create new environments unless genuinely necessary.
-- When a package or preamble change is required, specify exactly where it belongs.
+- Transcribe the image faithfully: preserve wording, order, symbols, indices, signs, numbers, and diagram labels. Do not paraphrase, solve, complete, or silently correct the source.
+- **Do not guess unclear handwriting.** Enlarge/crop it and compare with other occurrences on the page. If it is still uncertain, flag the exact part instead of guessing.
+- Take special care with Persian and Latin digits. A handwritten **۶** can resemble **4** or **۴**; distinguish them from the strokes in the image, not from what the formula is expected to say. Apply the same care to signs, exponents, roots, fractions, and punctuation.
+- Follow Chapter 2's conventions and reuse existing environments, macros, and packages. Use XeLaTeX and the project's Persian setup. Let LaTeX number examples and lists; never type automatic numbers manually.
+- Return a chapter fragment only—not a new document preamble. Keep the result simple, readable, and consistent with the textbook.
+
+## Diagrams and layout
+
+- Use TikZ for editable diagrams. Reuse the palette in `preamble/colors.tex` (for example, `MPPrimary` and `MPSecondary`); do not introduce arbitrary colors or redefine global styles.
+- Before finalizing TikZ coordinates or dimensions, **run Python calculations** for the relevant geometry, scale, aspect ratio, and placement. Use the calculated values in the diagram; do not invent measurements absent from the source.
+- Match the source's reading order and approximate layout. Check alignment, proportions, label positions, line weights, spacing, and clipping at the final printed size.
+
+## Required visual verification
+
+Do not deliver LaTeX that has only been inspected in the editor. **Compile it, render the PDF, open the rendered pages, inspect them, and refine the source.** Execute these steps with the available terminal and image-viewing tools:
+
+1. Create a temporary test wrapper using the same document class and preamble inputs as `main.tex`, but include **only the target chapter**. Do not include Chapter 1.
+2. Compile with XeLaTeX (twice, or use `latexmk -xelatex`):
+   ```bash
+   xelatex -interaction=nonstopmode -halt-on-error -file-line-error -jobname=chapter-qa chapter-qa.tex
+   xelatex -interaction=nonstopmode -halt-on-error -file-line-error -jobname=chapter-qa chapter-qa.tex
+   ```
+3. Read the log and resolve errors and relevant warnings. Render **every page** of the resulting PDF, for example:
+   ```bash
+   mkdir -p .qa-render
+   pdftoppm -png -r 180 chapter-qa.pdf .qa-render/page
+   ```
+4. Open and visually inspect every rendered page. Compare it with the source image. Check Persian shaping and RTL/LTR order; every digit and mathematical symbol; text and diagram placement; label collisions; clipping; spacing; page breaks; and readability.
+5. Fix problems and repeat the compile–render–inspect cycle. The final source edit must be followed by a fresh compile and visual inspection.
+
+Use the tools actually available in the environment: a terminal to execute XeLaTeX and Python, a PDF renderer to create page images, and an image viewer or vision capability to inspect those images. **Do not claim to have compiled, rendered, or visually checked anything unless you actually did so.** If a required tool is unavailable, state exactly which verification step could not be completed; do not present it as verified.
+
+## Deliver
+
+Provide clean, ready-to-paste LaTeX with no unnecessary comments. Separately identify any unreadable source details and state whether compilation, full-page rendering, and final visual inspection were completed.
