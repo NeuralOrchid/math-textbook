@@ -1,0 +1,200 @@
+\section{توابع هموگرافیک}
+
+\begin{example}
+نمودار $y=\dfrac{1}{x}$ و $y=-\dfrac{1}{x}$ را رسم کنید.
+
+\begin{minipage}{0.45\textwidth}
+\begin{tikzpicture}[
+    x=0.68cm,
+    y=0.68cm,
+    line cap=round,
+    line join=round,
+    >=stealth
+]
+    \draw[
+        step=1,
+        color=MPBorder,
+        line width=0.35pt
+    ] (-4,-4) grid (4,4);
+
+    \draw[
+        ->,
+        color=MPPrimary,
+        line width=0.9pt
+    ] (-4.4,0) -- (4.5,0)
+    node[below right] {$x$};
+
+    \draw[
+        ->,
+        color=MPPrimary,
+        line width=0.9pt
+    ] (0,-4.4) -- (0,4.5)
+    node[above left] {$y$};
+
+    \foreach \x in {-3,-2,-1,1,2,3} {
+        \node[
+            below=2pt,
+            fill=MPBackground,
+            inner sep=1pt,
+            text=MPTextMuted
+        ] at (\x,0) {\small $\x$};
+    }
+
+    \foreach \y in {-3,-2,-1,1,2,3} {
+        \node[
+            left=2pt,
+            fill=MPBackground,
+            inner sep=1pt,
+            text=MPTextMuted
+        ] at (0,\y) {\small $\y$};
+    }
+\end{tikzpicture}
+\end{minipage}\hfill\begin{minipage}{0.45\textwidth}
+\begin{tikzpicture}[
+    x=0.68cm,
+    y=0.68cm,
+    line cap=round,
+    line join=round,
+    >=stealth
+]
+    \draw[
+        step=1,
+        color=MPBorder,
+        line width=0.35pt
+    ] (-4,-4) grid (4,4);
+
+    \draw[
+        ->,
+        color=MPPrimary,
+        line width=0.9pt
+    ] (-4.4,0) -- (4.5,0)
+    node[below right] {$x$};
+
+    \draw[
+        ->,
+        color=MPPrimary,
+        line width=0.9pt
+    ] (0,-4.4) -- (0,4.5)
+    node[above left] {$y$};
+
+    \foreach \x in {-3,-2,-1,1,2,3} {
+        \node[
+            below=2pt,
+            fill=MPBackground,
+            inner sep=1pt,
+            text=MPTextMuted
+        ] at (\x,0) {\small $\x$};
+    }
+
+    \foreach \y in {-3,-2,-1,1,2,3} {
+        \node[
+            left=2pt,
+            fill=MPBackground,
+            inner sep=1pt,
+            text=MPTextMuted
+        ] at (0,\y) {\small $\y$};
+    }
+\end{tikzpicture}
+\end{minipage}
+\end{example}
+
+\begin{remark}
+    به تابع
+    $\displaystyle y=\frac{ax+b}{cx+d}$
+    که $c\neq0$ و $\dfrac{a}{c}\neq\dfrac{b}{d}$ باشد. تابع هموگرافیک گفته می‌شود.
+
+    دامنه: \hfil $x \neq \dfrac{-d}{c}$
+
+    برد: \hfil $y \neq \dfrac{a}{c}$
+\end{remark}
+
+\begin{example}
+نمودار تابع $y=\dfrac{2x+3}{x+1}$ را بکشید.
+
+\begin{center}
+\begin{tikzpicture}[
+    x=0.8cm,
+    y=0.8cm,
+    line cap=round,
+    line join=round,
+    >=stealth
+]
+    \draw[
+        step=0.5,
+        color=MPBorder,
+        line width=0.35pt
+    ] (-3,-2) grid (3,2);
+
+    \draw[
+        ->,
+        color=MPPrimary,
+        line width=0.9pt
+    ] (-3.4,0) -- (3.5,0)
+    node[below right] {$x$};
+
+    \draw[
+        ->,
+        color=MPPrimary,
+        line width=0.9pt
+    ] (0,-2.4) -- (0,2.5)
+    node[above left] {$y$};
+
+    \foreach \x in {-2,-1,1,2} {
+        \node[
+            below=2pt,
+            fill=MPBackground,
+            inner sep=1pt,
+            text=MPTextMuted
+        ] at (\x,0) {\small $\x$};
+    }
+
+    \foreach \y in {-1,1} {
+        \node[
+            left=2pt,
+            fill=MPBackground,
+            inner sep=1pt,
+            text=MPTextMuted
+        ] at (0,\y) {\small $\y$};
+    }
+\end{tikzpicture}
+\end{center}
+\end{example}
+
+\begin{example}
+    نمودار تابع $y=f(x)$ بصورت مقابل است، مطلوبست رسم:
+
+\begin{minipage}{0.55\textwidth}
+\begin{LTR}
+\begin{enumerate}
+\item $y=f(x-1)$
+\item $y=|f(x)|$
+\item $y=f(|x|)$
+\end{enumerate}
+\end{LTR}
+\end{minipage}\hfill\begin{minipage}{0.35\textwidth}
+\begin{tikzpicture}[
+    x=0.68cm,
+    y=0.68cm,
+    line cap=round,
+    line join=round,
+    >=stealth
+]
+    \draw[step=1,color=MPBorder,line width=0.35pt] (-2,-2) grid (4,3);
+    \draw[->, color=MPPrimary, line width=0.9pt] (-2.4,0) -- (4.5,0) node[below right] {$x$};
+    \draw[->, color=MPPrimary, line width=0.9pt] (0,-2.4) -- (0,3.5) node[above left] {$y$};
+
+    \foreach \x in {-1,1,2,3} {
+        \node[below=2pt, fill=MPBackground, inner sep=1pt, text=MPTextMuted ] at (\x,0) {\small $\x$};
+    }
+
+    \foreach \y in {-1,1,2} {
+        \node[left=2pt, fill=MPBackground, inner sep=1pt, text=MPTextMuted] at (0,\y) {\small $\y$};
+    }
+
+    \draw[line width=1.2pt] (-1,2) -- (0,2) -- (3,-1);
+
+    \fill (-1,2) circle (2.1pt);
+    \fill (3,-1) circle (2.1pt);
+\end{tikzpicture}
+\end{minipage}
+\end{example}

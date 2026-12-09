@@ -1,0 +1,199 @@
+\section{تابع یک به یک}
+
+\begin{enumerate}[label=\arabic*-\hspace{0.25em},leftmargin=*,itemsep=0.45\baselineskip,topsep=0.25\baselineskip,parsep=0pt]
+    \item اگر تابع به صورت مجموعه‌ای از زوج‌های مرتب باشد، در صورتی یک‌به‌یک است که هیچ دو زوج مرتب متمایز با مؤلفه‌های دوم برابر در آن یافت نشود.
+
+    \begin{example}
+        اگر تابع
+        \(f=\{(-2,2),(m,3),(-1,3),(2m,0)\}\)
+        یک‌به‌یک باشد، \(a\) کدام است؟
+        \begin{tasks}(4)
+            \task $-2$
+            \task $-1$
+            \task $1$
+            \task $2$
+        \end{tasks}
+    \end{example}
+
+    \begin{example}
+        برای کدام مقادیر \(a\)، رابطهٔ
+        \(R=\{(4,-3),(4,a^2-4a),(a+1,-3a)\}\)
+        یک تابع یک‌به‌یک است؟
+        \begin{tasks}(4)
+            \task $\{1,3\}$
+            \task $\{1\}$
+            \task $\{3\}$
+            \task $\varnothing$
+        \end{tasks}
+    \end{example}
+
+    \item تابع یک‌به‌یک از لحاظ نمودار ون: تابعی که بین دو مجموعه تعریف می‌شود، به صورتی که به هر عضو مجموعهٔ دوم فقط یک پیکان وارد شود.
+
+    \begin{flushleft}
+        \begin{tikzpicture}[
+            x=1cm,
+            y=1cm,
+            line cap=round,
+            line join=round,
+            >=Stealth,
+            every node/.style={inner sep=1pt}
+        ]
+            \draw[MPPrimary,line width=0.9pt] (1.0,0) ellipse (0.55 and 0.94);
+            \draw[MPPrimary,line width=0.9pt] (2.9,0) ellipse (0.55 and 0.94);
+            \node at (1.0,0.60) {$1$};
+            \node at (1.0,0) {$2$};
+            \node at (1.0,-0.60) {$3$};
+            \node at (2.9,0.34) {$4$};
+            \node at (2.9,-0.55) {$5$};
+            \draw[->,MPPrimary,line width=0.85pt] (1.28,0.60) -- (2.68,0.34);
+            \draw[->,MPPrimary,line width=0.85pt] (1.28,0) -- (2.68,0.34);
+            \draw[->,MPPrimary,line width=0.85pt] (1.28,-0.60) -- (2.68,-0.55);
+
+            \draw[MPPrimary,line width=0.9pt] (6.0,0) ellipse (0.55 and 0.94);
+            \draw[MPPrimary,line width=0.9pt] (7.9,0) ellipse (0.55 and 0.94);
+            \node at (6.0,0.48) {$a$};
+            \node at (6.0,-0.48) {$b$};
+            \node at (7.9,0.48) {$c$};
+            \node at (7.9,-0.48) {$d$};
+            \draw[->,MPPrimary,line width=0.85pt] (6.28,0.58) -- (7.68,0.58);
+            \draw[->,MPPrimary,line width=0.85pt] (6.28,0.38) -- (7.68,0.38);
+            \draw[->,MPPrimary,line width=0.85pt] (6.28,-0.48) -- (7.68,-0.48);
+        \end{tikzpicture}
+    \end{flushleft}
+
+    \item اگر نمودار تابع را داشته باشیم، در صورتی یک تابع یک‌به‌یک است که هر خط موازی با محور \(x\)ها نمودار را حداکثر در یک نقطه قطع کند.
+
+    \begin{flushleft}
+        \begin{tikzpicture}[
+            x=1cm,
+            y=1cm,
+            line cap=round,
+            line join=round,
+            >=Stealth
+        ]
+            \draw[->,MPPrimary,line width=0.9pt] (0.05,0.65) -- (3.25,0.65);
+            \draw[->,MPPrimary,line width=0.9pt] (1.55,-0.15) -- (1.55,2.55);
+            \draw[MPPrimary,line width=1.2pt] (0.45,-0.05) -- (2.75,2.15);
+
+            \begin{scope}[xshift=4.25cm]
+                \draw[->,MPPrimary,line width=0.9pt] (0.05,0.65) -- (3.25,0.65);
+                \draw[->,MPPrimary,line width=0.9pt] (1.55,-0.15) -- (1.55,2.55);
+                \draw[MPPrimary,line width=1.2pt,domain=-1.05:1.05,samples=80,smooth]
+                    plot (\x+1.55,{0.78*\x*\x+1.05});
+            \end{scope}
+        \end{tikzpicture}
+    \end{flushleft}
+
+    \item تابع \(f\) با ضابطهٔ \(y=f(x)\) را یک‌به‌یک گویند هرگاه برای \(x_1\) و \(x_2\) از دامنهٔ \(f\) داشته باشیم:
+    \[
+        f(x_1)=f(x_2)\quad\Longrightarrow\quad x_1=x_2
+    \]
+\end{enumerate}
+
+\begin{example}
+    ثابت کنید توابع زیر یک‌به‌یک هستند:
+
+    \begin{LTR}
+        \begin{enumerate}
+            \item $f(x)=\dfrac{2x+1}{x-1}$
+            \item $f(x)=8x^3-12x^2+6x$
+        \end{enumerate}
+    \end{LTR}
+\end{example}
+
+\begin{example}
+ثابت کنید توابع زیر یک به یک نیستند:
+\begin{LTR}
+\begin{enumerate}[
+    leftmargin=2.4em,
+    itemsep=1.0\baselineskip,
+    topsep=0.35\baselineskip
+]
+    \item
+    \(\left\{
+        \begin{aligned}
+            f&:\mathbb{R}\longrightarrow\mathbb{R}\\
+            f(x)&=|x|
+        \end{aligned}
+    \right.\)
+    \item
+    \(\left\{
+        \begin{aligned}
+            f&:\mathbb{R}^{+}\longrightarrow\mathbb{R}\\
+            f(x)&=x^{2}-2x
+        \end{aligned}
+    \right.\)
+\end{enumerate}
+\end{LTR}
+\end{example}
+
+\begin{example}
+از توابع زیر چندتای آن‌ها یک به یک است؟
+\begin{LTR}
+\begingroup
+\settasks{
+    label={(\arabic{task})},
+    after-item-skip=0.8\baselineskip
+}
+\begin{tasks}(3)
+    \task \(y=|x|+2\)
+    \task \(y=x^{2}\)
+    \task \(y=x^{3}\)
+    \task \(y=x-|x|\)
+    \task \(y=x-\sqrt[3]{x}\)
+    \task \(y=x+|x|\)
+    \task \(y=\dfrac{x^{2}-x}{x^{2}+1}\)
+    \task \(y=2x+|x|\)
+    \task \(y=\dfrac{|x|-2}{|x|+2}\)
+    \task \(y=3x+5\)
+\end{tasks}
+\endgroup
+\end{LTR}
+\end{example}
+
+\begin{remark}
+تابع \(f\) با ضابطه‌ی
+\(\displaystyle f(x)=\begin{cases}
+    g(x) & x\in D_{1}\\
+    h(x) & x\in D_{2}
+\end{cases}\)
+در صورتی یک به یک است که:
+\par
+\textbf{اولاً:} \(g\) در \(D_{1}\) و \(h\) در \(D_{2}\) یک به یک باشد.
+\par
+\textbf{ثانیاً:} برد \(g\) و \(h\) با هم اشتراک نداشته باشد.
+\end{remark}
+
+\begin{example}
+    ثابت کنید تابع حقیقی زیر یک‌به‌یک است.
+    $$f(x)=\begin{cases}
+        3x+1 & x<2 \\ 2x & x \ge 4
+    \end{cases}$$
+\end{example}
+
+\begin{example}
+    آیا تابع $f(x)=[x]$ یک به یک است؟
+\end{example}
+
+\begin{example}
+کدام تابع یک به یک است؟
+
+\begin{LTR}
+\begingroup
+\settasks{
+    label={(\arabic{task})},
+    after-item-skip=1.2\baselineskip
+}
+\begin{tasks}(1)
+    \task $\displaystyle f(x)=\begin{cases} x+1 & x>0 \\ 1+x^2 & x < 0 \end{cases}$
+    \task $\displaystyle f(x)=\begin{cases} x-2 & x \ge 0 \\ x+2 & x < 0 \end{cases}$
+    \task $\displaystyle f(x)=\begin{cases} -x & x \ge 0 \\ x^2+1 & x < 0 \end{cases}$
+    \task $\displaystyle f(x)=\begin{cases} x^3 & x \ge 0 \\ -x^3 & x < 0 \end{cases}$
+\end{tasks}
+\endgroup
+\end{LTR}
+\end{example}
+
+\begin{example}
+    حدود $a$ برای آن‌که $\displaystyle f(x)=\begin{cases}2x+3 & x \le 2 \\ x + 2a & x>2\end{cases}$ یک به یک باشد چقدر است؟
+\end{example}

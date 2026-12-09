@@ -1,0 +1,388 @@
+\section{تابع معکوس}
+
+\begin{remark}[تابع وارون پذیر]
+    اگر وارون (معکوس) تابعی مانند $f$، خود نیز تابع باشد، آن را «تابع وارون» $f$ می‌نامیم.
+    در این صورت $f$ را وارون پذیر (معکوس پذیر) می‌نامیم. تابع وارون $f$ را با $f^{-1}$ نمایش می‌دهیم.
+\end{remark}
+
+\begin{example}
+    کدام یک از توابع $f=\{(0,1), (1,2)\}$ و $g=\{(-1,1),(2,1)\}$ وارون پذیر هستند؟
+\end{example}
+
+\begin{remark}
+    تابع $f$ در صورتی معکوس پذیر است که \underline{یک به یک} باشد.
+\end{remark}
+
+\begin{example}
+    ثابت کنید تابع
+    $\displaystyle\begin{cases}
+        f:\mathbb{R}\longrightarrow\mathbb{R}\\
+        f(x)=3x+4
+    \end{cases}$
+    وارون پذیر است و ضابطۀ تابع وارون آن را بدست آورید.
+\end{example}
+
+\begin{remark}
+    برای پیدا کردن ضابطۀ تابع معکوس (در صورت معکوس پذیری)، ابتدا جای $x$  و $y$ را عوض می‌کنیم. سپس $y$ را بر حسب $x$ محاسبه می‌کنیم.
+    تابع جدید بدست آمده ، معکوس تابع قبل خواهد بود.
+\end{remark}
+
+\begin{example}
+    ضابطۀ تابع معکوس توابع زیر را بیابید.
+
+    \begin{LTR}
+        \begin{enumerate}
+            \item $y=x^2-3$
+            \item $y=x^3+5$
+            \item $y=\dfrac{3x-1}{2+x}$
+            \item $f(x)=x^3-6x^2+12x$
+        \end{enumerate}
+    \end{LTR}
+\end{example}
+
+\begin{remark}
+    برای تعیین ضابطۀ معکوس توابع چند ضابطه‌ای:
+
+    \textbf{اولاً:} باشد اشتراک بردها تهی باشد.
+
+    \textbf{ثانیاً:} هر یک از ضابطه‌ها باید یک‌به‌یک باشد.
+
+    با این شرایط در هر یک از ضابطه‌ها جای $x$ و $y$ را عوض کرد (جای دامنه و برد عوض می‌شود) به این ترتیب ضابطۀ تابع معکوس مشخص خواهد شد.
+\end{remark}
+
+\begin{example}
+    ضابطۀ تابع معکوس توابع زیر را بیابید.
+
+    \begin{LTR}
+        \begin{enumerate}
+            \item $\displaystyle f(x)=\begin{cases}3x & x \ge 2 \\ x+4 & x <2\end{cases}$
+            \item $\displaystyle f(x)=\begin{cases}x^2+1 & x \ge 0 \\ 3x-2 & x<0\end{cases}$
+        \end{enumerate}
+    \end{LTR}
+\end{example}
+
+\begin{remark}
+    اگر $\Point{A}{a}{b} \in f$ باشد، آنگاه $\Point{A'}{b}{a}\in f^{-1}$ است.
+\end{remark}
+
+\begin{example}
+    تابع معکوس $f(x)=x^3+x-1$ از کدام یک از نقاط زیر می‌گذرد؟
+
+    \begin{tasks}(2)
+        \task $(1,0)$
+        \task $(0,1)$
+        \task $(-1,0)$
+        \task $(-1,1)$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    نمودار وارون تابع $y=mx+2$ از نقطۀ $(-6,2)$ می‌گذرد. مقدار $m$ کدام است؟
+
+    \begin{tasks}(4)
+        \task $-4$
+        \task $-2$
+        \task $2$
+        \task $4$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+اگر تابع معکوس تابع
+\(f(x)=\dfrac{ax}{\sqrt{1+x^2}}\)
+از نقطۀ \(\left(\dfrac{\sqrt{3}}{2},\sqrt{3}\right)\)
+بگذرد، \(a\) کدام است؟
+
+\begin{tasks}(2)
+    \task \(1\)
+    \task \(2\)
+    \task \(3\)
+    \task \(4\)
+\end{tasks}
+\end{example}
+
+\begin{example}
+در تابع با ضابطۀ
+\(f(x)=-x+\sqrt{-2x}\)،
+مقدار \(f^{-1}(4)\) کدام است؟
+
+\begin{tasks}(2)
+    \task \(-8\)
+    \task \(-5\)
+    \task \(-2\)
+    \task تعریف نشده
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر تابع
+\(f(x)=\begin{cases}2x-1 & x\leq 0,\\ x-1 & x>0\end{cases}\)
+داده شده باشد، مقدار \(f^{-1}(2)+f^{-1}(-2)\) کدام است؟
+
+\begin{tasks}(2)
+    \task \(\dfrac{5}{2}\)
+    \task \(1\)
+    \task \(2\)
+    \task \(\dfrac{3}{2}\)
+\end{tasks}
+\end{example}
+
+\begin{example}
+ضابطۀ وارون تابع
+\(y=\dfrac{x}{1+|x|}\)
+کدام است؟
+
+\begin{tasks}(2)
+    \task \(y=\dfrac{x}{1-|x|};\quad |x|<1\)
+    \task \(y=\dfrac{1-|x|}{1+|x|};\quad |x|>1\)
+    \task \(y=\dfrac{x}{|x|-1};\quad |x|>1\)
+    \task \(y=\dfrac{|x|-1}{x};\quad |x|<1\)
+\end{tasks}
+\end{example}
+
+\begin{example}
+ضابطۀ معکوس تابع
+\(y=2-\sqrt{x-1}\)
+به کدام صورت است؟
+
+\begin{tasks}(2)
+    \task \(y=x^2-4x+5;\quad x\leq 2\)
+    \task \(y=-x^2-4x+5;\quad x\leq 2\)
+    \task \(y=x^2-4x+5;\quad x\geq 1\)
+    \task \(y=-x^2+4x-5;\quad x\geq 1\)
+\end{tasks}
+\end{example}
+
+
+
+
+
+
+
+
+\begin{example}
+ضابطۀ وارون تابع زیر کدام است؟
+\[
+y=\begin{cases}
+\sqrt{x} & x\geq 0,\\
+-\sqrt{-x} & x<0.
+\end{cases}
+\]
+\begin{tasks}(1)
+\task $y=x|x|,\qquad x\in\mathbb{R}$
+\task $y=-x^2,\qquad x<0$
+\task $y=\pm x^2,\qquad x\in\mathbb{R}$
+\task $y=\pm x|x|,\qquad x\in\mathbb{R}$
+\end{tasks}
+\end{example}
+
+\begin{remark}
+نمودار $f$ و $f^{-1}$ نسبت به خط $y=x$ (نیمساز ناحیۀ اول و سوم) قرینۀ یکدیگرند.
+\end{remark}
+
+\begin{example}
+در کدام گزینه، وارون تابع وارون پذیر $f$ به‌درستی رسم شده است؟
+
+\begin{tasks}(2)
+  \task
+  \centering
+    \begin{tikzpicture}[
+      x=0.8cm,y=0.8cm,
+      baseline={(0,0)},
+      line cap=round,line join=round
+    ]
+      \draw[MPPrimary,line width=0.9pt,->] (-2.35,0) -- (1.85,0);
+      \draw[MPPrimary,line width=0.9pt,->] (0,-1.85) -- (0,2.35);
+      \draw[MPSecondary,line width=0.75pt,densely dashed] (-1.45,1.45) -- (1.45,-1.45);
+      \draw[MPPrimary,line width=1.25pt]
+        (-1.30,2.05) .. controls (-0.80,1.80) and (0.35,1.30) .. (1.40,0.95);
+      \begin{scope}[cm={0,-1,-1,0,(0,0)}]
+        \draw[MPPrimary,line width=1.25pt]
+          (-1.30,2.05) .. controls (-0.80,1.80) and (0.35,1.30) .. (1.40,0.95);
+      \end{scope}
+      \node[MPPrimary] at (1.08,1.36) {$f$};
+      \node[MPPrimary] at (-1.48,-1.02) {$f^{-1}$};
+    \end{tikzpicture}
+  \task
+  \centering
+    \begin{tikzpicture}[
+      x=1.10cm,y=1.10cm,
+      baseline={(0,0)},
+      line cap=round,line join=round,
+      >=Stealth
+    ]
+      \draw[MPPrimary,line width=0.9pt,->] (-1.55,0) -- (1.65,0);
+      \draw[MPPrimary,line width=0.9pt,->] (0,-1.25) -- (0,1.55);
+      \draw[MPSecondary,line width=0.75pt,densely dashed] (-1.18,-1.18) -- (1.18,1.18);
+      \draw[MPPrimary,line width=1.25pt]
+        (0,0) .. controls (0.28,0.26) and (0.58,0.62) .. (0.94,0.53)
+        .. controls (1.12,0.48) and (1.22,0.22) .. (1.30,0.03);
+      \draw[MPPrimary,line width=1.25pt]
+        (0,0) .. controls (0.26,0.28) and (0.62,0.58) .. (0.53,0.94)
+        .. controls (0.48,1.12) and (0.22,1.22) .. (0.03,1.30);
+      \node[MPPrimary] at (1.33,0.48) {$f$};
+      \node[MPPrimary] at (0.45,1.42) {$f^{-1}$};
+    \end{tikzpicture}
+  \task
+  \centering
+    \begin{tikzpicture}[
+      x=1.10cm,y=1.10cm,
+      baseline={(0,0)},
+      line cap=round,line join=round,
+      >=Stealth
+    ]
+      \draw[MPPrimary,line width=0.9pt,->] (-1.55,0) -- (1.65,0);
+      \draw[MPPrimary,line width=0.9pt,->] (0,-1.25) -- (0,1.55);
+      \draw[MPSecondary,line width=0.75pt,densely dashed] (-1.18,-1.18) -- (1.18,1.18);
+      \draw[MPPrimary,line width=1.25pt]
+        (0,0.64) .. controls (0.18,0.72) and (0.66,1.28) .. (1.38,1.52);
+      \draw[MPPrimary,line width=1.25pt]
+        (0.64,0) .. controls (0.72,0.18) and (1.28,0.66) .. (1.52,1.38);
+      \node[MPPrimary] at (0.54,1.18) {$f^{-1}$};
+      \node[MPPrimary] at (1.24,0.88) {$f$};
+    \end{tikzpicture}
+  \task
+  \centering
+    \begin{tikzpicture}[
+      x=1.10cm,y=1.10cm,
+      baseline={(0,0)},
+      line cap=round,line join=round
+    ]
+      \draw[MPPrimary,line width=0.9pt,->] (-1.55,0) -- (1.80,0);
+      \draw[MPPrimary,line width=0.9pt,->] (0,-1.55) -- (0,1.80);
+      \draw[MPSecondary,line width=0.75pt,densely dashed] (-1.40,-1.40) -- (1.40,1.40);
+      \draw[MPPrimary,line width=1.25pt,samples=100,domain=-0.45:0.45,smooth,variable=\t]
+        plot ({\t},{6*\t*\t + 0.5});
+      \draw[MPPrimary,line width=1.25pt,samples=100,domain=-0.45:0.45,smooth,variable=\t]
+        plot ({6*\t*\t + 0.5},{\t});
+      \node[MPPrimary] at (0.50,1.43) {$f$};
+      \node[MPPrimary] at (1.43,0.50) {$f^{-1}$};
+    \end{tikzpicture}
+\end{tasks}
+\end{example}
+
+\begin{LTR}
+\begin{minipage}[t]{0.50\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[
+  x=0.55cm,
+  y=0.50cm,
+  line cap=round,
+  line join=round,
+  >=Stealth
+]
+  \draw[-{Stealth[length=2mm]},line width=0.9pt] (-1.4,0)--(10.4,0);
+  \draw[-{Stealth[length=2mm]},line width=0.9pt] (0,-2.0)--(0,9.0);
+  \draw[densely dashed,color=MPSecondary,line width=0.85pt] (-1.0,-1.0)--(8.9,8.9);
+  \draw[MPPrimary,line width=1.4pt]
+    (2,-1.0)
+    .. controls (2.22,-0.35) and (2.55,1.65)..(3,3)
+    .. controls (3.75,5.30) and (5.40,7.75)..(8,8)
+    .. controls (8.75,8.12) and (9.45,8.15)..(10,8.2);
+  \draw[densely dotted,color=MPSecondary,line width=0.85pt]
+    (3,0)--(3,3)--(0,3)
+    (8,0)--(8,8);
+  \foreach \x in {3,8} {
+    \draw[line width=0.8pt] (\x,-0.11)--(\x,0.11);
+  }
+  \node[below left=2pt] at (2,0) {$2$};
+  \node[below right=2pt] at (3,0) {$3$};
+  \node[below=2pt] at (8,0) {$8$};
+  \fill[MPPrimary] (3,3) circle (1.4pt);
+  \fill[MPPrimary] (8,8) circle (1.4pt);
+  \fill[MPPrimary] (2.25,0) circle (1.4pt);
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.46\textwidth}
+\vspace{0pt}
+\begin{RTL}
+\begin{example}
+شکل زیر نمودار تابع $y=f(x)$ و نیمساز ناحیۀ اول و سوم است. دامنه تابع با ضابطۀ
+$\displaystyle y=\sqrt{x-f^{-1}(x)}$
+کدام است؟
+\hfill
+{\small\color{MPSecondary}(کنکور سراسری 1394)}
+\begin{tasks}(1)
+\task $(0,2]$
+\task $[2,3]$
+\task $[2,8]$
+\task $[3,8]$
+\end{tasks}
+\end{example}
+\end{RTL}
+\end{minipage}
+\end{LTR}
+
+\begin{remark}
+اگر نقطۀ $A(\alpha,\beta)$ نقطۀ تلاقی $f$ و $f^{-1}$ باشد، نقطۀ $A'(\beta,\alpha)$ نیز نقطۀ تلاقی $f$ و $f^{-1}$ است. همچنین نقاط برخورد $f$ و خط $y=x$، نقاط برخورد $f^{-1}$ و خط $y=x$ نیز هستند.
+\end{remark}
+
+\begin{example}
+اگر نمودار تابع $f(x)=x^7+x+1$ و وارونۀ آن $f^{-1}$ فقط در یک نقطه مانند $A$ همدیگر را قطع کنند، فاصلۀ $A$ از مبدأ مختصات چقدر است؟
+
+\begin{tasks}(4)
+\task $2$
+\task $2$
+\task $\sqrt{2}$
+\task $\sqrt{3}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر نمودار تابع خطی $f$، نمودار وارون خود را فقط در نقطه‌ای به طول $3$ قطع کند و $f(1)=2$ باشد، نمودار $f^{-1}$ محور $x$ها را در کدام طول قطع می‌کند؟
+
+\begin{tasks}(2)
+\task $\dfrac{1}{2}$
+\task $2$
+\task $\dfrac{3}{2}$
+\task $\dfrac{5}{3}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر $g(x)=f(3x-4)$ و $f^{-1}(x)=x+\sqrt{x}$ باشند، حاصل $g^{-1}(16)$ کدام است؟
+
+\begin{tasks}(4)
+\task $5$
+\task $6$
+\task $7$
+\task $8$
+\end{tasks}
+\end{example}
+
+\begin{remark}
+نمودار تابع $y=ax^2+bx+c$ به‌صورت
+\tikz[baseline=-0.55ex,x=0.55cm,y=0.70cm,line cap=round,line join=round]{
+  \draw[MPPrimary,line width=0.85pt,domain=-1.05:1.05,samples=80] plot (\x,{1.12-0.78*\x*\x-0.61});
+  \draw[MPDivider,densely dotted,line width=0.8pt] (0,-0.71)--(0,0.71);
+}
+ یا
+\tikz[baseline=-0.55ex,x=0.55cm,y=0.70cm,line cap=round,line join=round]{
+  \draw[MPPrimary,line width=0.85pt,domain=-1.05:1.05,samples=80] plot (\x,{-1.12+0.78*\x*\x+0.61});
+  \draw[MPDivider,densely dotted,line width=0.8pt] (0,-0.71)--(0,0.71);
+}
+می‌باشد. در بازه‌های $( -\infty,-\dfrac{b}{2a} ]$ و $[ -\dfrac{b}{2a},+\infty )$، زیرمجموعه‌های آن یک‌به‌یک و معکوس‌پذیر است.
+\end{remark}
+
+\begin{example}
+دامنۀ تابع $f(x)=2x^2-7x+3$ به‌صورت $D_f=(a,b)$ طوری تعریف شده که وارون $f$ یک تابع است. کدام‌یک از بازه‌های زیر می‌تواند $(a,b)$ باشد؟
+
+\begin{tasks}(2)
+\task $(0,3)$
+\task $(-1,2)$
+\task $(-2,1)$
+\task $(1,4)$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر دامنۀ تابع $f(x)=x^2+2x$ را به بازۀ $(-\infty,a]$ محدود کرده باشیم تا تابع وارون‌پذیر شود، حداکثر مقدار $a$ کدام است؟
+
+\begin{tasks}(2)
+\task $1$
+\task $0$
+\task $-1$
+\task $-2$
+\end{tasks}
+\end{example}
