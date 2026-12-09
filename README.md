@@ -5,7 +5,7 @@ Convert the supplied textbook images into accurate, clean LaTeX that matches thi
 ## Before editing
 
 - **Never open or read Chapter 1.** Do not use it as a reference or include it in a test build.
-- Read **Chapter 2** (`chapters/02 - chapter 2/main.tex`) for the project's chapter layout and LaTeX style.
+- Read **Chapter 3** (`chapters/03 - chapter 3/main.tex`).
 - Inspect `main.tex` only as needed to identify the document setup and preamble order. Check relevant files in `preamble/`, especially `colors.tex`, before adding packages, commands, or styles.
 - Do not dump or study unrelated chapters or the whole repository.
 
