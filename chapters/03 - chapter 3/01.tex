@@ -1,0 +1,120 @@
+
+تابع مجموعه‌ای از زوج‌های مرتب می‌باشد که هیچ دو زوجی از آن دارای مؤلفه‌های اول مساوی نیستند.
+
+\begin{remark}
+اگر $f$ تابع باشد، آنگاه
+\[
+\left\{
+\begin{gathered}
+(x,y)\in f\\
+(x,z)\in f
+\end{gathered}
+\right.
+\quad\Longrightarrow\quad y=z.
+\]
+\end{remark}
+
+\begin{example}
+مجموعۀ $F=\left\{(3,m^2),(2,1),(-2,m),(3,m+2),(m,4)\right\}$ به ازای کدام مقدار $m$ یک تابع است؟
+\end{example}
+
+\vspace{1.2cm}
+
+\begin{remark}
+یک نمودار وقتی تابع است که هر خط موازی محور $y$ها آن را \underline{حداکثر در یک نقطه قطع کند}.
+\end{remark}
+
+\begin{example}
+کدامیک از نمودارهای زیر نمودار یک تابع نمی‌باشد؟
+
+\begin{tasks}(4)
+    \task
+    \begin{tikzpicture}[scale=0.65, line cap=round]
+        \draw[->,thick] (-1.5,0) -- (1.5,0);
+        \draw[->,thick] (0,-0.35) -- (0,2.1);
+        \draw[thick,domain=-1.4:1.4,samples=80]
+            plot (\x,{0.85*\x*\x});
+    \end{tikzpicture}
+
+    \task
+    \begin{tikzpicture}[scale=0.65, line cap=round]
+        \draw[->,thick] (-1.5,0) -- (1.5,0);
+        \draw[->,thick] (0,-0.35) -- (0,2.4);
+        \draw[thick,domain=-1.2:0.8,samples=100]
+            plot (\x,{exp(\x)});
+    \end{tikzpicture}
+
+    \task
+    \begin{tikzpicture}[scale=0.65, line cap=round]
+        \draw[->,thick] (-2.5,0) -- (1.5,0);
+        \draw[->,thick] (-1,-0.35) -- (-1,1.7);
+
+        \draw[thick] (-2.3,0.45) -- (-0.22,0.45);
+        \fill (-0.22,0.45) circle (2pt);
+        \draw[thick,fill=white] (-2.3,0.45) circle (2pt);
+
+        \draw[thick] (-0.2,1.1) -- (0.8,1.1);
+        \fill (-0.2,1.1) circle (2pt);
+        \draw[thick,fill=white] (0.8,1.1) circle (2pt);
+
+        \draw[thick] (0.8,0.45) -- (1.35,0.45);
+        \fill (0.8,0.45) circle (2pt);
+        \draw[thick,fill=white] (1.35,0.45) circle (2pt);
+    \end{tikzpicture}
+
+    \task
+    \begin{tikzpicture}[scale=0.65, line cap=round]
+        \draw[->,thick] (-1.5,-1.2) -- (1.5,-1.2);
+        \draw[->,thick] (0,-2.5) -- (0,0);
+
+        \draw[thick,domain=-1.3:-0.1,samples=80,smooth]
+            plot (\x,{-1/abs(4*\x)});
+
+        \draw[thick,domain=0.1:1.3,samples=80,smooth]
+            plot (\x,{-1/abs(4*\x)});
+    \end{tikzpicture}
+\end{tasks}
+\end{example}
+
+\begin{remark}
+رابطۀ $y=f(x)$ زمانی ضابطۀ یک تابع است که به ازای هر عددی که به $x$ نسبت دهیم، حداکثر یک جواب برای $y$ بدست آید.
+\end{remark}
+
+\begin{example}
+مشخص کنید کدامیک از رابطه‌های زیر می‌تواند ضابطۀ یک تابع باشد؟
+
+\begin{LTR}
+\begin{enumerate}[label=(\arabic*)]
+    \item $x+y=1$
+    \item $y=|x|+5$
+    \item $|x|+|y|=1$
+    \item $|x-1|+|y-5|=0$
+    \item $x^2+y^2-2x=-1$
+    \item $xy=5$
+    \item $x(x+y)=0$
+    \item $x=\sin y$
+    \item $y^3 + y - xy^2-x=0$
+    \item $x^2-2x+1=0$
+    \item $y^2-2y+1=0$
+    \begin{RTL}
+        \begin{remark}
+            یک رابطۀ چند ضابطه‌ای در صورتی تابع است که دامنه‌های آن عضو مشترک نداشته باشند. یا اینکه درصورت \underline{وجود عضو مشترک}، $y$ آن‌ها نیز برابر باشند.
+        \end{remark}
+    \end{RTL}
+    \item $y=\left\{\begin{aligned}
+        2x&+1 &\quad x &\ge 0 \\
+        |x|&-1 &\quad x&> 0
+    \end{aligned}\right.$
+    \item $y=\left\{\begin{aligned}
+        2x&+1 &\quad x &> 2 \\
+        5x&+1 &\quad x &< 3
+    \end{aligned}\right.$
+    \item $y=\left\{\begin{aligned}
+        11x&+2 &\quad x &\ge 0 \\
+        |3x|&+2 &\quad x &\le 0
+    \end{aligned}\right.$
+    \item $y=\sqrt{x}\pm\sqrt{x+1}$
+    \item $y=\sqrt{x-1}\pm\sqrt{1-x}$
+\end{enumerate}
+\end{LTR}
+\end{example}

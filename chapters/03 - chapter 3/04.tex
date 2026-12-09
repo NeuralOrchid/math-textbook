@@ -1,0 +1,427 @@
+\begin{LTR}
+\noindent
+\begin{minipage}[t]{0.38\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[
+  x=1.70cm,
+  y=1.50cm,
+  line cap=round,
+  line join=round,
+  >=Stealth
+]
+\draw[line width=1.05pt]
+  (0,4.00)
+  .. controls (0.28,4.16) and (0.62,4.16) .. (0.90,4.00)
+  -- (0.90,-0.82)
+  .. controls (0.68,-1.08) and (0.22,-1.08) .. (0,-0.82)
+  -- cycle;
+\draw[line width=1.05pt]
+  (2.65,4.00)
+  .. controls (2.95,4.16) and (3.35,4.16) .. (3.65,4.00)
+  -- (3.65,-0.82)
+  .. controls (3.42,-1.08) and (2.88,-1.08) .. (2.65,-0.82)
+  -- cycle;
+\node at (0.45,4.43) {$\mathbb{R}$};
+\node at (3.15,4.43) {$\mathbb{Z}$};
+\draw[->,line width=1.0pt] (1.03,4.02) -- (2.60,4.02)
+  node[midway,above=2pt] {$f$};
+\foreach \yy/\nn in {3.33/3,2.67/2,2.01/1,1.45/0,0.89/-1,0.23/-2,-0.43/-3} {
+  \node at (0.45,\yy) {$\nn$};
+  \node at (3.15,\yy) {$\nn$};
+}
+\node at (0.45,-0.8) {$\vdots$};
+\node at (3.15,-0.8) {$\vdots$};
+\node at (0.45,3.8) {$\vdots$};
+\node at (3.15,3.8) {$\vdots$};
+\node at (1.82,-1.62) {$f(x)=\left[x\right]$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.60\textwidth}
+\section{\rl{تابع جزء صحیح}}
+\vspace{1.2\baselineskip}
+\centering
+\begin{tikzpicture}[
+  x=1.28cm,
+  y=1.08cm,
+  line cap=round,
+  line join=round,
+  >=Stealth
+]
+\draw[->,line width=1.0pt] (-3.55,0) -- (4.38,0);
+\foreach \xx in {-3,-2,-1,0,1,2,3,4} {
+  \draw[line width=0.8pt] (\xx,-0.09) -- (\xx,0.09);
+  \node[below=3pt] at (\xx,0) {$\xx$};
+}
+\foreach \xx/\lab in {-2.59/k,-1.52/t,0.77/z,2.07/x,3.56/y} {
+  \fill (\xx,0) circle (1.65pt);
+  \node[above=3pt] at (\xx,0) {$\lab$};
+}
+\end{tikzpicture}
+\begin{RTL}
+\noindent
+\vspace{0.6\baselineskip}
+\(\left[x\right]\): بزرگ‌ترین عدد صحیح کوچک‌تر یا مساوی \(x\).
+\end{RTL}
+\end{minipage}
+\end{LTR}
+
+\begin{example}
+طرف دوم تساوی‌های زیر را بنویسید:
+
+\begin{LTR}
+\begin{minipage}[t]{0.47\textwidth}
+\vspace{0pt}
+\begin{LTR}
+\begin{enumerate}
+\setlength{\itemsep}{3.0\baselineskip}
+\item $\left[\sqrt{\pi}\right]=$
+\setcounter{enumi}{2}
+\item $\left[\sin 80^\circ\right]=$
+\setcounter{enumi}{4}
+\item $\left[\dfrac{a^2}{1+a^2}\right]=$
+\end{enumerate}
+\end{LTR}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\textwidth}
+\vspace{0pt}
+\begin{LTR}
+\begin{enumerate}
+\setlength{\itemsep}{3.0\baselineskip}
+\setcounter{enumi}{1}
+\item $\left[1-\sqrt{3}\right]=$
+\setcounter{enumi}{3}
+\item $\left[\left(\sqrt{2}-\sqrt{3}\right)^{100}\right]=$
+\end{enumerate}
+\end{LTR}
+\end{minipage}
+\end{LTR}
+\end{example}
+
+\vspace{1cm}
+
+\begin{remark}
+\hfil \(\displaystyle x=\overset{\text{قسمت صحیح}}{\left[x\right]}+\overset{\text{قسمت اعشاری}}{p}\) که \(0\leq p<1\).
+\end{remark}
+
+\begin{remark}[مثال]
+\hfil $\displaystyle \begin{cases}
+7/25=7+0/25,\\[2pt]
+-7/25=-8+0/75.
+\end{cases}$
+\end{remark}
+
+\begin{remark}[لذا]
+\hfil $\displaystyle \left[x\right]=n\quad\Longrightarrow\quad n\leq x<n+1$
+\end{remark}
+
+\begin{remark}
+\hfil $\displaystyle \left[x+k\right]=\left[x\right]+k\qquad (k\in\mathbb{Z})$
+\end{remark}
+
+\begin{example}
+    معادلات زیر را حل کنید.
+
+    \begin{LTR}
+        \begin{enumerate}[itemsep=0.15\baselineskip,topsep=0.2\baselineskip]
+            \item $\left[x\right]+\left[x+\dfrac{1}{2}\right]=\dfrac{5}{3}$
+            \item $\left[x+1\right]=5$
+            \item $\left[2(x+3)\right]=-1$
+        \end{enumerate}
+    \end{LTR}
+\end{example}
+
+\begin{example}
+    اگر دامنهٔ تعریف تابع $f(x)=\sqrt{2x+1}$ به‌صورت $D_f=[a,+\infty)$ و
+    $g(x)=\left[-\dfrac{3x}{2}\right]$ باشد، حاصل $g(2a)$ کدام است؟
+    \begin{tasks}(4)
+        \task $-1$
+        \task $-2$
+        \task $1$
+        \task $2$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    برد تابع $y=\left[x-2\right]$ در بازهٔ $[-1,4]$ دارای چند مقدار مثبت است؟
+    \begin{tasks}(2)
+        \task $1$
+        \task $2$
+        \task $3$
+        \task $4$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    اگر $\left[\dfrac{x-3}{3}\right]=1$ باشد، حاصل
+    $\left[\dfrac{x+1}{2}\right]$ کدام است؟
+    \begin{tasks}(2)
+        \task $1$
+        \task $2$
+        \task $3$
+        \task $4$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    حاصل
+    $\left[x\right]+\left[x^2\right]+\left[x^3\right]
+    +\cdots+\left[x^{50}\right]$
+    برای $x=-\dfrac{1}{2}$ چه مقدار است؟
+\end{example}
+
+\begin{example}
+    نمودار تابع $y=\left[x\right]$ را در بازهٔ $[-2,2)$ بکشید.
+
+    \begin{center}
+    \begin{tikzpicture}[
+        x=0.68cm,
+        y=0.68cm,
+        line cap=round,
+        >=stealth
+    ]
+
+        % Grid
+        \draw[
+            step=1,
+            color=MPBorder,
+            line width=0.35pt
+        ] (-3,-3) grid (3,3);
+
+        % X axis
+        \draw[
+            ->,
+            color=MPPrimary,
+            line width=0.9pt
+        ] (-3.4,0) -- (3.4,0)
+        node[below right] {$x$};
+
+        % Y axis
+        \draw[
+            ->,
+            color=MPPrimary,
+            line width=0.9pt
+        ] (0,-3.4) -- (0,3.5)
+        node[above left] {$y$};
+
+        % X-axis labels
+        \foreach \x in {,-2,-1,1,2} {
+            \node[
+                below=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (\x,0) {\small $\x$};
+        }
+
+        % Y-axis labels
+        \foreach \y in {-2,-1,1,2} {
+            \node[
+                left=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (0,\y) {\small $\y$};
+        }
+
+    \end{tikzpicture}
+    \end{center}
+\end{example}
+
+\begin{example}
+    \par
+    \begin{minipage}[t]{0.48\textwidth}
+        \begin{enumerate}
+            \setcounter{enumi}{1}
+            \item $y=\left[-\dfrac{x}{2}\right]$
+        \end{enumerate}
+        \centering
+    \begin{tikzpicture}[
+        x=0.68cm,
+        y=0.68cm,
+        line cap=round,
+        >=stealth
+    ]
+
+        % Grid
+        \draw[step=1, color=MPBorder, line width=0.35pt]
+        (-4,-2) grid (4,2);
+
+        % X axis
+        \draw[->, color=MPPrimary, line width=0.9pt ]
+        (-4.4,0) -- (4.5,0)
+        node[below right] {$x$};
+
+        % Y axis
+        \draw[->, color=MPPrimary, line width=0.9pt]
+        (0,-2.4) -- (0,2.5)
+        node[above left] {$y$};
+
+        % X-axis labels
+        \foreach \x in {-4,-3,-2,-1,1,2,3,4} {
+            \node[
+                below=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (\x,0) {\small $\x$};
+        }
+
+        % Y-axis labels
+        \foreach \y in {-2,-1,1,2} {
+            \node[
+                left=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (0,\y) {\small $\y$};
+        }
+
+    \end{tikzpicture}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \begin{enumerate}
+            \item $y=[3x]$
+        \end{enumerate}
+        \centering
+    \begin{tikzpicture}[
+        x=0.8cm,
+        y=0.8cm,
+        line cap=round,
+        >=stealth
+    ]
+
+        % Grid
+        \draw[step=0.333, color=MPBorder, line width=0.35pt]
+        (-2,-2) grid (2,3);
+
+        % X axis
+        \draw[->, color=MPPrimary, line width=0.9pt ]
+        (-2.4,0) -- (2.5,0)
+        node[below right] {$x$};
+
+        % Y axis
+        \draw[->, color=MPPrimary, line width=0.9pt]
+        (0,-2.4) -- (0,3.5)
+        node[above left] {$y$};
+
+        % X-axis labels
+        \foreach \x in {-2,-1,1,2} {
+            \node[
+                below=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (\x,0) {\small $\x$};
+        }
+
+        % Y-axis labels
+        \foreach \y in {-2,-1,1,2,3} {
+            \node[
+                left=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (0,\y) {\small $\y$};
+        }
+
+    \end{tikzpicture}
+    \end{minipage}
+\end{example}
+
+\vspace{0.25\baselineskip}
+
+\noindent\textbf{توجه:}
+نمودار تابع $y=[nx]$ یک نمودار پلکانی‌شکل است. اگر $n>0$ باشد، پله‌ها صعودی
+\tikz[baseline=-0.5ex,line cap=round,line join=round]{\draw[line width=1pt] (0,0)--(0,0.22)--(0.22,0.22)--(0.22,0.44)--(0.44,0.44)--(0.44,0.66)--(0.66,0.66);}
+و اگر $n<0$ باشد، پله‌ها نزولی
+\tikz[baseline=-0.5ex,line cap=round,line join=round]{\draw[line width=1pt] (0,0.66)--(0,0.44)--(0.22,0.44)--(0.22,0.22)--(0.44,0.22)--(0.44,0)--(0.66,0);}
+است. طول پله‌ها $\left|\dfrac{1}{n}\right|$ واحد و ارتفاع پله‌ها $1$ واحد است.
+
+\vspace{0.35\baselineskip}
+
+\begin{example}
+    نمودار تابع $y=2\left[\dfrac{x}{2}\right]+1 ; x\in[-2,6)$ از چند پاره‌خط مساوی تشکیل شده است؟
+    \begin{tasks}[label-width=2em](2)
+        \task $3$
+        \task $4$
+        \task $5$
+        \task $6$
+    \end{tasks}
+\end{example}
+
+\noindent\textbf{سؤال:}
+تابع بالا در $[-3,5)$ از چند پاره‌خط تشکیل شده؟
+
+\vspace{0.35\baselineskip}
+
+\begin{example}
+    نمودار توابع زیر را در $[-1,1)$ رسم کنید.
+    \begin{center}
+        \begin{minipage}[t]{0.48\textwidth}
+            \begin{enumerate}
+                \setcounter{enumi}{1}
+                \item $y=x-[x]$
+            \end{enumerate}
+            \centering
+            \begin{tikzpicture}[
+                x=1.65cm,
+                y=1.65cm,
+                line cap=round,
+                line join=round
+            ]
+                \draw[-{Stealth[length=2mm]},line width=1.05pt]
+                    (-1.45,0)--(1.45,0);
+                \draw[-{Stealth[length=2mm]},line width=1.05pt]
+                    (0,-1.45)--(0,1.55);
+                \foreach \x in {-1,1} {
+                    \draw[line width=0.75pt]
+                        (\x,-0.055)--(\x,0.055);
+                    \node[below=2pt] at (\x,0) {$\x$};
+                }
+                \foreach \y in {-1,1} {
+                    \draw[line width=0.75pt]
+                        (-0.055,\y)--(0.055,\y);
+                    \node[left=3pt] at (0,\y) {$\y$};
+                }
+            \end{tikzpicture}
+        \end{minipage}\hfill
+        \begin{minipage}[t]{0.48\textwidth}
+            \begin{enumerate}
+                \item $y=x+[x]$
+            \end{enumerate}
+            \centering
+            \begin{tikzpicture}[
+                x=1.75cm,
+                y=1.35cm,
+                line cap=round,
+                line join=round
+            ]
+                \draw[-{Stealth[length=2mm]},line width=1.05pt]
+                    (-1.65,0)--(1.65,0);
+                \draw[-{Stealth[length=2mm]},line width=1.05pt]
+                    (0,-1.25)--(0,2.35);
+                \foreach \x in {-1,1} {
+                    \draw[line width=0.75pt]
+                        (\x,-0.055)--(\x,0.055);
+                    \node[below=2pt] at (\x,0) {$\x$};
+                }
+                \foreach \y in {-1,1,2} {
+                    \draw[line width=0.75pt]
+                        (-0.055,\y)--(0.055,\y);
+                    \node[left=3pt] at (0,\y) {$\y$};
+                }
+            \end{tikzpicture}
+        \end{minipage}
+    \end{center}
+\end{example}
+
+\begin{example}
+    نمودار تابع $y=x-[x] ; x\in[-2,3)$ از $n$ پاره‌خط مساوی به اندازۀ $L$ تشکیل شده است. دوتایی مرتب $(n,L)$ کدام است؟
+    \begin{tasks}[label-width=2em](2)
+        \task $(4,1)$
+        \task $(4,\sqrt{2})$
+        \task $(5,2)$
+        \task $(5,\sqrt{2})$
+    \end{tasks}
+\end{example}

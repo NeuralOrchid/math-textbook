@@ -1,0 +1,170 @@
+
+\subsection{رسم نمودار $y=[f(x)]$ به روش دوم:}
+
+ابتدا نمودار $y=f(x)$ را رسم می‌کنیم. سپس خط‌های افقی $y=k$، \lr{$(k\in\mathbb{Z})$} را یک واحد ـ یک واحد رسم کرده و محل تقاطع آن‌ها را با تابع $f$، توپر می‌نماییم. بعد از آن قسمت‌هایی از منحنی $f$ که بین دو خط افقی $y=k$ و $y=k+1$ قرار دارند را روی خط پایینی \lr{$(y=k)$} منتقل می‌کنیم.
+
+\vspace{0.25\baselineskip}
+
+\noindent
+\begin{minipage}[c]{0.57\textwidth}
+    \centering
+    {\large $y=[x^2]$}\par
+    \vspace{0.2\baselineskip}
+    \begin{tikzpicture}[
+        x=0.68cm,
+        y=0.68cm,
+        line cap=round,
+        line join=round,
+        >=stealth
+    ]
+        \draw[
+            step=1,
+            color=MPBorder,
+            line width=0.35pt
+        ] (-3,-3) grid (3,4);
+
+        \draw[
+            ->,
+            color=MPPrimary,
+            line width=0.9pt
+        ] (-3.4,0) -- (3.4,0)
+        node[below right] {$x$};
+
+        \draw[
+            ->,
+            color=MPPrimary,
+            line width=0.9pt
+        ] (0,-3.4) -- (0,4.45)
+        node[above left] {$y$};
+
+        \foreach \x in {-2,-1,1,2} {
+            \node[
+                below=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (\x,0) {\small $\x$};
+        }
+
+        \foreach \y in {1,2,3} {
+            \node[
+                left=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (0,\y) {\small $\y$};
+        }
+
+        \coordinate (V) at (0,0);
+        \coordinate (Pone) at ($(V)+(1,1)$);
+        \coordinate (Ptwo) at ($(V)+(2,4)$);
+        \coordinate (Mone) at ($(V)+(-1,1)$);
+        \coordinate (Mtwo) at ($(V)+(-2,4)$);
+
+        \draw[
+            densely dotted,
+            color=MPSecondary,
+            line width=0.8pt
+        ] (Mtwo) -- (-2,0)
+          (Mone) -- (-1,0)
+          (Pone) -- (1,0)
+          (Ptwo) -- (2,0);
+
+        \draw[
+            color=MPPrimary,
+            line width=1.2pt,
+            smooth,
+            samples=121,
+            domain=-2:2,
+            variable=\x
+        ] plot ({\x},{\x*\x});
+
+    \end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\textwidth}
+    \centering
+    {\large $y=[-x]$}\par
+    \vspace{0.2\baselineskip}
+    \begin{tikzpicture}[
+        x=0.68cm,
+        y=0.68cm,
+        line cap=round,
+        line join=round,
+        >=stealth
+    ]
+        \draw[
+            step=1,
+            color=MPBorder,
+            line width=0.35pt
+        ] (-3,-3) grid (3,3);
+
+        \draw[
+            ->,
+            color=MPPrimary,
+            line width=0.9pt
+        ] (-3.4,0) -- (3.4,0)
+        node[below right] {$x$};
+
+        \draw[
+            ->,
+            color=MPPrimary,
+            line width=0.9pt
+        ] (0,-3.4) -- (0,3.5)
+        node[above left] {$y$};
+
+        \foreach \x in {-2,-1,1,2} {
+            \node[
+                below=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (\x,0) {\small $\x$};
+        }
+
+        \foreach \y in {-2,-1,1,2} {
+            \node[
+                left=2pt,
+                fill=MPBackground,
+                inner sep=1pt,
+                text=MPTextMuted
+            ] at (0,\y) {\small $\y$};
+        }
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+تابع $y=[x^2]$ روی بازۀ $x\in(-2,2)$ از چند پاره‌خط تشکیل شده است؟
+\end{example}
+
+\begin{example}
+نامعادلات زیر را حل کنید:
+
+\begin{LTR}
+\begin{minipage}[t]{0.47\textwidth}
+    \begin{enumerate}
+        \item $[x]\leq 2 \;\longrightarrow$
+        \setcounter{enumi}{2}
+        \item $[x]<2 \;\longrightarrow$
+    \end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\textwidth}
+    \begin{enumerate}
+        \setcounter{enumi}{1}
+        \item $[x]\geq 2 \;\longrightarrow$
+        \setcounter{enumi}{3}
+        \item $[x]>2 \;\longrightarrow$
+    \end{enumerate}
+\end{minipage}
+\end{LTR}
+\end{example}
+
+\begin{example}
+اگر $\left[\,|x-1|\,\right]\leq 1$، حدود مقادیر $x$ کدام است؟
+
+\begin{tasks}(1)
+    \task $-1<x<3$
+    \task $0\leq x\leq 2$
+    \task $-1\leq x<1$
+    \task $-1\leq x<2$
+\end{tasks}
+\end{example}
