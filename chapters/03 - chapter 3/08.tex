@@ -1,0 +1,605 @@
+\section{اعمال جبری روی توابع}
+
+دو تابع $f$ و $g$ با ضابطه‌های $y=f(x)$ و $y=g(x)$ مفروض هستند. اعمال جبری روی این توابع
+به صورت زیر می‌باشد:
+
+\begin{LTR}
+\begin{enumerate}
+    \item $\displaystyle \qquad (f\pm g)(x)=f(x)\pm g(x) \quad \Longrightarrow \quad D_{f\pm g}=D_f\cap D_g$
+    \item $\displaystyle \qquad (f\times g)(x)=f(x)\times g(x) \quad \Longrightarrow \quad D_{f\cdot g}=D_f\cap D_g$
+    \item $\displaystyle \qquad \left(\frac{f}{g}\right)(x)=\frac{f(x)}{g(x)} \quad \Longrightarrow \quad D_{\frac{f}{g}}=D_f\cap D_g-\{x\mid g(x)=0\}$
+    \item $\displaystyle \qquad (\alpha f)(x)=\alpha f(x),\quad \alpha\in\mathbb{R} \quad \Longrightarrow \quad D_{\alpha f}=D_f$
+\end{enumerate}
+\end{LTR}
+
+\begin{example}
+اگر $f(x)=\sqrt{x-1}$ و $g(x)=\sqrt{4-x^2}$ باشند،
+مطلوب است تشکیل توابع $f-2g$ و $\dfrac{f}{g}$ و دامنۀ آن‌ها.
+\end{example}
+
+\begin{example}
+اگر $f=\{(-1,0),(3,5),(4,8)\}$ و $g=\{(3,10),(-1,7),(9,11)\}$ باشند، مطلوب است
+تشکیل $f+g$، $f-g$، $f\cdot g$، $\dfrac{g}{f}$ و $5f$.
+\end{example}
+
+\begin{example}
+اگر $f(x)=\sqrt{x+1}$ و $g(x)=\dfrac{x+1}{x-2}$ باشد، مقدار $(2f-g)(3)$ کدام است؟
+\begin{tasks}(4)
+\task $-1$
+\task صفر
+\task $1$
+\task $2$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر $f(x)=\dfrac{1}{x}$ و $g(x)=\dfrac{x+1}{x-1}$ باشد، دامنۀ تابع $\dfrac{f}{g}$ کدام است؟
+\begin{tasks}(2)
+\task $\mathbb{R} - \{0,1,-1\}$
+\task $\mathbb{R} - \{0,1\}$
+\task $\mathbb{R} - \{-1\}$
+\task $\mathbb{R} - \{0,1,-1,2\}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر $f(x)=\dfrac{1}{\sqrt{x^2-4x+4}}$ و $g=\{(0,1),(4,0),(1,-1),(2,3)\}$ باشند، تابع $\dfrac{f}{g}$ چند عضو دارد؟
+\begin{tasks}(4)
+\task $4$
+\task $3$
+\task $2$
+\task $1$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر
+$f(x)=\begin{cases}
+x+1 & x>0\\
+x-1 & x\leq 0
+\end{cases}$
+و
+$g(x)=\begin{cases}
+x & x\geq -2\\
+x-1 & x<-2
+\end{cases}$،
+حاصل $f+2g$ برای $x=f(0)$ چقدر است؟
+\begin{tasks}(4)
+\task $2$
+\task $-6$
+\task $-4$
+\task $3$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر $f(x)=\sqrt{1-x^2}$ و $g=\{(-3,5),(-1,4),(0,7)\}$ باشد، بیشترین مقدار تابع $(g-f)\times 2g$ کدام است؟
+\begin{tasks}(2)
+\task $32$
+\task $84$
+\task $64$
+\task $42$
+\end{tasks}
+\end{example}
+
+\begin{example}
+با توجه به نمودار توابع $f$ و $g$، دامنۀ تابع $\left(\dfrac{g}{f}\right)(x)$ شامل چند عدد صحیح است؟
+
+\begin{minipage}{0.45\textwidth}
+    \begin{tasks}(2)
+    \task صفر
+    \task $1$
+    \task $2$
+    \task بی‌شمار
+    \end{tasks}
+\end{minipage}\hfill\begin{minipage}{0.45\textwidth}
+    \begin{center}
+\begin{tikzpicture}[
+  x=1cm,
+  y=0.89cm,
+  line cap=round,
+  line join=round,
+  >=Stealth
+]
+  \draw[MPPrimary,line width=1.05pt,->] (-3.8,0)--(3.2,0);
+  \draw[MPPrimary,line width=1.05pt,->] (0,-2.05)--(0,2.1);
+  \foreach \x in {-1,1,2} {
+    \draw[MPPrimary,line width=0.75pt] (\x,-0.055)--(\x,0.055);
+    \node[below=2pt,text=MPText] at (\x,0) {$\x$};
+  }
+  \draw[MPPrimary,line width=0.75pt] (-0.055,-1)--(0.055,-1);
+  \node[left=3pt,text=MPText] at (0,-1) {$-1$};
+  \draw[MPTextMuted,densely dotted,line width=0.7pt] (1,0)--(1,-1);
+  \draw[MPTextMuted,densely dotted,line width=0.7pt] (2,0)--(2,1);
+
+  \draw[MPPrimary,line width=1.1pt] (-1,0)--(0,1)--(1,0)--(2,1);
+  \fill[MPPrimary] (-1,0) circle (2.1pt);
+  \fill[MPPrimary] (1,0) circle (2.1pt);
+  \fill[white,draw=MPPrimary,line width=1.0pt] (0,1) circle (2.2pt);
+  \fill[white,draw=MPPrimary,line width=1.0pt] (2,1) circle (2.2pt);
+  \node[above right=1pt] at (2,1) {$f$};
+
+  \draw[MPPrimary,line width=1.1pt, -{Stealth[length=2mm]}]
+    (1,-1)
+    .. controls (0.55,-1.05) and (0.0,-1.68) .. (-0.65,-1.60)
+    .. controls (-1.50,-1.52) and (-2.25,-0.45) .. (-2.55,0.55);
+  \fill[MPPrimary] (1,-1) circle (2.1pt);
+  \node[below left=2pt] at (-1.75,-1.48) {$g$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+\end{example}
+
+\begin{example}
+اگر
+\[
+ f(x)=\begin{cases}
+ x & x<-3,\\
+ 2x^2 & x>1,
+ \end{cases}
+ \qquad
+ g(x)=\begin{cases}
+ x & |x|<2,\\
+ \dfrac{1}{x} & x<-5,
+ \end{cases}
+\]
+باشد، تابع \(f\times g\) کدام است؟
+
+\begin{tasks}(2)
+    \task $\displaystyle\begin{cases}
+        1 & 1<x<2,\\
+        2x^3 & x<-5
+    \end{cases}$
+    \task $\displaystyle\begin{cases}
+        x^2 & -2<x<2,\\
+        2x & x<-5
+    \end{cases}$
+    \task $\displaystyle\begin{cases}
+        2x^3 & 1<x<2,\\
+        1 & x<-5
+    \end{cases}$
+    \task $\displaystyle\begin{cases}
+        2x^3 & 1<x<2,\\
+        1 & x<-3
+    \end{cases}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+با توجه به نمودارهای \(f\) و \(g\)، دامنۀ تابع \(\displaystyle\frac{2f^2}{g}\) کدام است؟
+
+\begin{LTR}
+\noindent
+\begin{minipage}[c]{0.47\textwidth}
+\centering
+\begin{tikzpicture}[
+    x=0.52cm,
+    y=0.52cm,
+    line cap=round,
+    line join=round,
+    >=Stealth
+]
+    \draw[->,MPSecondary,line width=0.9pt] (-3.8,0) -- (2.8,0)
+        node[below right] {$x$};
+    \draw[->,MPSecondary,line width=0.9pt] (0,-1.5) -- (0,1.9)
+        node[above left] {$y$};
+    \draw[densely dotted,MPSecondary,line width=0.8pt]
+        (-3,0) -- (-3,-1)
+        (2,0) -- (2,1);
+    \draw[MPPrimary,line width=1.25pt]
+        (-3,-1) -- (1,1) -- (2,1);
+    \fill[MPPrimary] (-3,-1) circle (1.7pt);
+    \fill[MPPrimary] (2,1) circle (1.7pt);
+    \node[above] at (-3,0) {$-3$};
+    \node[below] at (2,0) {$2$};
+    \node[above right] at (1.0,1.05) {$f$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.47\textwidth}
+\centering
+\begin{tikzpicture}[
+    x=0.52cm,
+    y=0.52cm,
+    line cap=round,
+    line join=round,
+    >=Stealth
+]
+    \draw[->,MPSecondary,line width=0.9pt] (-3.6,0) -- (3.6,0)
+        node[below right] {$x$};
+    \draw[->,MPSecondary,line width=0.9pt] (0,-1.4) -- (0,2.0)
+        node[above left] {$y$};
+    \draw[MPPrimary,line width=1.25pt]
+        (-3,0) -- (-1,-1) -- (0,0) -- (1.5,1.5) -- (3,0);
+    \node[above] at (-3,0) {$-3$};
+    \node[below] at (3,0) {$3$};
+    \node[above right] at (2.0,1.0) {$g$};
+\end{tikzpicture}
+\end{minipage}
+\end{LTR}
+\begin{tasks}(4)
+    \task $\left(0,3\right)$
+    \task $\left[0,3\right)$
+    \task $\left[-3,2\right]$
+    \task $\left(-3,0\right)\cup\left(0,2\right]$
+\end{tasks}
+\end{example}
+
+\begin{example}
+نمودارهای \(f\) و \(g\) به صورت زیر است. در دامنۀ تابع
+\(\displaystyle\frac{(f+g)(x)}{(f-g)(x)}\) چند مقدار صحیح وجود دارد؟
+
+
+\begin{minipage}{0.45\textwidth}
+    \begin{tasks}(2)
+        \task بی‌شمار
+        \task $5$
+        \task $3$
+        \task $4$
+    \end{tasks}
+\end{minipage}\hfill\begin{minipage}{0.45\textwidth}
+    \begin{center}
+\begin{tikzpicture}[
+    x=0.72cm,
+    y=0.72cm,
+    line cap=round,
+    line join=round,
+    >=Stealth
+]
+    \draw[->,MPSecondary,line width=0.9pt] (-2.6,0) -- (2.6,0)
+        node[below right] {$x$};
+    \draw[->,MPSecondary,line width=0.9pt] (0,-0.45) -- (0,1.75)
+        node[above left] {$y$};
+    \foreach \x in {-2,-1,1,2} {
+        \draw[MPSecondary,line width=0.65pt] (\x,-0.055) -- (\x,0.055);
+        \node[below=3pt] at (\x,0) {$\x$};
+    }
+    \draw[MPPrimary,line width=1.25pt]
+        plot[smooth,tension=0.78] coordinates {
+            (-2,0) (-1,0.58) (0,1) (1,1.17) (2,1.22)
+        };
+    \draw[MPPrimary,line width=1.25pt]
+        plot[smooth,tension=0.78] coordinates {
+            (-2,1.22) (-1,1.13) (0,1) (1,0.56) (2,0)
+        };
+    \fill[MPPrimary] (-2,0) circle (1.5pt);
+    \fill[MPPrimary] (2,0) circle (1.5pt);
+    \fill[MPPrimary] (0,1) circle (1.8pt);
+    \node[above right] at (1.55,1.17) {$f$};
+    \node[above left] at (-1.95,1.2) {$g$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+\end{example}
+
+\begin{example}
+نمودارهای \(y_1=f(x)\) و \(y_2=g(x+1)\) به شکل زیر است. اگر
+\(h(x)=(f+g)(x)\) باشد، مقدار \(h(0)\) کدام است؟
+
+\begin{LTR}
+\noindent
+\begin{minipage}[c]{0.54\textwidth}
+\centering
+\begin{tikzpicture}[
+    x=0.72cm,
+    y=0.72cm,
+    line cap=round,
+    line join=round,
+    >=Stealth
+]
+    \draw[->,MPSecondary,line width=0.9pt] (-3.15,0) -- (2.7,0)
+        node[below right] {$x$};
+    \draw[->,MPSecondary,line width=0.9pt] (0,-1.15) -- (0,2.0)
+        node[above left] {$y$};
+    \foreach \x in {-2,-1,1} {
+        \draw[MPSecondary,line width=0.65pt] (\x,-0.055) -- (\x,0.055);
+        \node[below=3pt] at (\x,0) {$\x$};
+    }
+    \node[left=3pt] at (0,1) {$1$};
+    \draw[MPPrimary,line width=1.25pt]
+        plot[smooth,tension=0.76] coordinates {
+            (-2,1.25) (-1,0.5) (0,0) (1,0.5) (2,1.5)
+        };
+    \draw[MPPrimary,line width=1.25pt]
+        (-3,-0.5) -- (0,1) -- (2,-1);
+    \draw[densely dotted,MPSecondary,line width=0.8pt]
+        (-1,0) -- (-1,0.5);
+    \fill[MPPrimary] (-1,0.5) circle (1.5pt);
+    \node[above right] at (1.45,1.2) {$f$};
+    \node[below right] at (1.3,-0.55) {$g(x+1)$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.38\textwidth}
+\begin{RTL}
+\begin{tasks}(2)
+    \task $1$
+    \task $\dfrac{1}{2}$
+    \task $\dfrac{3}{2}$
+    \task $2$
+\end{tasks}
+\end{RTL}
+\end{minipage}
+\end{LTR}
+\end{example}
+
+\begin{example}
+اگر نمودار تابع‌های $f$ و $g$ به صورت روبه‌رو باشند، نمودار تابع $f-g$ کدام است؟
+
+\begin{center}
+\begin{minipage}[c]{0.67\linewidth}
+\begin{tasks}(2)
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt] (-4,4)--(4,-4);
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \coordinate (X) at (-1,0);
+        \coordinate (Y) at (0,-2);
+        \draw[color=MPSecondary,line width=1.15pt] ($(X)!2!(Y)$)--($(Y)!2!(X)$);
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \coordinate (X) at (-2,0);
+        \coordinate (Y) at (0,-1);
+        \draw[color=MPSecondary,line width=1.15pt] ($(X)!2!(Y)$)--($(Y)!2!(X)$);
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \coordinate (X) at (-1,0);
+        \coordinate (Y) at (0,-1);
+        \draw[color=MPSecondary,line width=1.15pt] ($(X)!4!(Y)$)--($(Y)!4!(X)$);
+    \end{tikzpicture}
+\end{tasks}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.30\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.54,line cap=round,line join=round,font=\scriptsize]
+    \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+    \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+    \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+    \draw[color=MPSecondary,line width=1.15pt] (-4,-2)--(4,2)
+        node[pos=0.88,above left] {$f$};
+    \draw[color=MPSecondary,line width=1.15pt] (-4,-3)--(3,4)
+        node[pos=0.91,above left] {$g$};
+\end{tikzpicture}
+\end{minipage}\end{center}
+\end{example}
+
+\begin{example}
+اگر شکل روبه‌رو نمودار تابع‌های $f$ و $g$ باشد، نمودار تابع $f\cdot g$ برابر کدام است؟
+
+\begin{center}
+\begin{minipage}[c]{0.67\linewidth}
+\begin{tasks}(2)
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-3:1,samples=100,smooth]
+            plot (\x,{-\x*\x-2*\x});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-3:1,samples=100,smooth]
+            plot (\x,{\x*\x+2*\x});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-1:3,samples=100,smooth]
+            plot (\x,{-\x*\x+2*\x});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-1:3,samples=100,smooth]
+            plot (\x,{\x*\x-2*\x});
+    \end{tikzpicture}
+\end{tasks}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.30\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.54,line cap=round,line join=round,font=\scriptsize]
+    \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+    \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+    \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+    \draw[color=MPSecondary,line width=1.15pt] (-2,-4)--(4,2)
+        node[pos=0.88,above left] {$f$};
+    \draw[color=MPSecondary,line width=1.15pt] (-4,-4)--(4,4)
+        node[pos=0.88,above left] {$g$};
+\end{tikzpicture}
+\end{minipage}\end{center}
+\end{example}
+
+\begin{example}
+اگر نمودار تابع‌های $f$ و $g$ به صورت مقابل باشند، نمودار تابع $\dfrac{f}{g}$ کدام است؟
+
+\begin{center}
+\begin{minipage}[c]{0.67\linewidth}
+\begin{tasks}(2)
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-4:-1.35,samples=100,smooth]
+            plot (\x,{\x/(\x+1)});
+        \draw[color=MPSecondary,line width=1.15pt,domain=-0.65:4,samples=100,smooth]
+            plot (\x,{\x/(\x+1)});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-4:-0.2,samples=100,smooth]
+            plot (\x,{1+1/\x});
+        \draw[color=MPSecondary,line width=1.15pt,domain=0.34:4,samples=100,smooth]
+            plot (\x,{1+1/\x});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt] (-4,3)--(3,-4);
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt] (-4,-3)--(3,4);
+    \end{tikzpicture}
+\end{tasks}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.30\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.54,line cap=round,line join=round,font=\scriptsize]
+    \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+    \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+    \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+    \draw[color=MPSecondary,line width=1.15pt] (-4,-3)--(3,4)
+        node[pos=0.91,above left] {$f$};
+    \draw[color=MPSecondary,line width=1.15pt] (-4,-4)--(4,4)
+        node[pos=0.91,above left] {$g$};
+\end{tikzpicture}
+\end{minipage}\end{center}
+\end{example}
+
+\begin{example}
+اگر نمودار تابع $f$ به صورت روبه‌رو باشد، نمودار تابع $f^2-f$ کدام است؟
+
+\begin{center}
+\begin{minipage}[c]{0.67\linewidth}
+\begin{tasks}(2)
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-3:1,samples=100,smooth]
+            plot (\x,{(\x+1)^2});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-1:3,samples=100,smooth]
+            plot (\x,{(\x-1)^2});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-1:2,samples=100,smooth]
+            plot (\x,{\x*\x-\x});
+    \end{tikzpicture}
+    \task
+    \begin{tikzpicture}[scale=0.40,line cap=round,line join=round,font=\scriptsize]
+        \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+        \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+        \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+        \draw[color=MPSecondary,line width=1.15pt,domain=-2:1,samples=100,smooth]
+            plot (\x,{\x*\x+\x});
+    \end{tikzpicture}
+\end{tasks}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.30\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.54,line cap=round,line join=round,font=\scriptsize]
+    \draw[step=1,color=MPBorder,line width=0.35pt] (-4,-4) grid (4,4);
+    \draw[->,color=MPPrimary,line width=0.9pt] (-4.4,0)--(4.5,0) node[below right] {$x$};
+    \draw[->,color=MPPrimary,line width=0.9pt] (0,-4.4)--(0,4.5) node[above left] {$y$};
+    \draw[color=MPSecondary,line width=1.15pt] (-4,-3)--(3,4)
+        node[pos=0.91,above left] {$f$};
+\end{tikzpicture}
+\end{minipage}\end{center}
+\end{example}
+
+\begin{example}
+اگر $f(x)=\sqrt{2x-x^2}$ باشد، دامنهٔ تابع $f(3-x)$ کدام است؟
+\begin{tasks}(4)
+    \task $[0,2]$
+    \task $[0,3]$
+    \task $[1,3]$
+    \task $[1,2]$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر $f(x)=x+\sqrt{x}$، $g=\{(1,2),(5,4),(6,5),(2,3)\}$ و $g(f(a))=5$ باشد، عدد $a$ کدام است؟
+\begin{tasks}(4)
+    \task $1$
+    \task $2$
+    \task $3$
+    \task $4$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر $f(x)=\dfrac{1}{x+a}$ و نمودار $f+g$ به صورت زیر باشد، $g(a+3)$ کدام است؟
+
+\begin{minipage}{0.45\textwidth}
+\begin{tasks}(2)
+    \task $0$
+    \task $1$
+    \task $2$
+    \task $3$
+\end{tasks}
+\end{minipage}\hfill
+\begin{minipage}{0.45\textwidth}
+\centering
+\begin{tikzpicture}[
+    x=0.86cm,
+    y=0.86cm,
+    line cap=round,
+    line join=round
+]
+    \draw[MPPrimary,line width=0.9pt] (-1.62,1) -- (2.34,1);
+    \draw[->,MPPrimary,line width=0.9pt] (-1.81,0) -- (2.59,0);
+    \draw[->,MPPrimary,line width=0.9pt] (0,-1.2) -- (0,2.20);
+    \draw[dotted,MPSecondary,line width=0.9pt] (1,0) -- (1,0.88);
+    \draw[MPPrimary,fill=MPBackground,line width=0.9pt] (1,1) circle (2.2pt);
+    \node[above left] at (0,1) {$1$};
+    \node[below] at (1,0) {$1$};
+    \node[above] at (1.75,1) {$f+g$};
+\end{tikzpicture}
+\end{minipage}
+\end{example}
+
+\begin{example}
+اگر $f(x)=\sqrt{x+a}$ و $g(x)=\sqrt{b-x}$ باشد و $f+g=\{(2,c)\}$، آن‌گاه مقدار $ab+c$ کدام است؟
+\begin{tasks}(1)
+    \task $4$
+    \task $-4$
+    \task $2$
+    \task $-2$
+\end{tasks}
+\end{example}
