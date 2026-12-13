@@ -1,0 +1,135 @@
+\section{واحدهای اندازه‌گیری زاویه}
+
+\begin{enumerate}[label=\arabic*-]
+    \item \textbf{درجه:} اگر محیط یک دایره را به 360 قسمت مساوی تقسیم کنیم و 360 زاویۀ مرکزی تشکیل دهیم، اندازهٔ هر یک از این زاویه‌های مرکزی 1 درجه است.
+    \item \textbf{رادیان:} یک رادیان برابر با اندازهٔ زاویۀ مرکزی است که طول کمان روبروی آن با شعاع دایره برابر است.
+\end{enumerate}
+
+\begin{minipage}[c]{.67\textwidth}
+    \begin{remark}
+        اگر گفته شود اندازهٔ زاویه‌ای 1 رادیان است، تقریباً برابر با 57/3 درجه است.
+    \end{remark}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.29\textwidth}
+    \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,
+        baseline={(current bounding box.north)}]
+        \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=1.2cm];
+        \fill[MPPrimary] (0,0) circle[radius=1.2pt];
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{.67\textwidth}
+    \begin{remark}[سؤال]
+        یک دایره چند رادیان است؟
+    \end{remark}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.29\textwidth}
+    \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,
+        baseline={(current bounding box.north)}]
+        \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=1.2cm];
+        \fill[MPPrimary] (0,0) circle[radius=1.2pt];
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{remark}
+    اگر اندازهٔ یک زاویه $\theta$ برحسب رادیان و طول کمان روبروی آن $L$ و شعاع دایره $R$ باشد، آنگاه:
+
+    \begin{minipage}{.67\textwidth}
+        $$
+            \theta_{\text{رادیان}}=\frac{\overset{\text{\rl{طول کمان}}}{L}}{R}
+            \qquad\Longrightarrow\qquad
+            L=R\cdot\theta
+        $$
+    \end{minipage}%
+    \hfill
+    \begin{minipage}{.29\textwidth}
+        \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,
+            baseline={(current bounding box.north)}]
+            \draw[MPPrimary,line width=1.1pt] (0,0) circle[radius=1.5cm];
+            \fill[MPPrimary] (0,0) circle[radius=1.2pt];
+        \end{tikzpicture}
+    \end{minipage}
+\end{remark}
+
+\begin{remark}
+    رابطهٔ بین درجه و رادیان:
+    \hfil
+    \boxed{\dfrac{R}{\pi}=\dfrac{D}{180^\circ}}
+\end{remark}
+
+\begin{example}
+    $30^\circ$ چند رادیان است؟
+\end{example}
+
+\begin{example}
+    $\dfrac{2\pi}{3}$ رادیان چند درجه است؟
+\end{example}
+
+\begin{remark}
+    برای تبدیل رادیان به درجه کافی است به جای $\pi$، $180^\circ$ بگذاریم.
+\end{remark}
+
+\begin{example}
+    طول کمانی که از زاویۀ مرکزی به اندازۀ $45^\circ$ در دایره‌ای به شعاع 3 پدید می‌آید، چقدر است؟
+\end{example}
+
+\begin{example}
+    عقربۀ ساعت شمار یک ساعت دیواری پس از 8 ساعت چه زاویه‌ای را برحسب رادیان طی کرده است؟
+\end{example}
+
+\begin{example}
+    از یک پیتزای دایره‌ای با محیط $3\pi$، قطاعی با محیط $\dfrac{\pi}{4}+3$ از مرکز آن جدا کرده‌ایم. زاویه‌ای که این قطاع می‌سازد چند رادیان است؟
+\end{example}
+
+\begin{example}
+    اگر زاویۀ $160^\circ$ در دایره‌ای کمان 24 سانتی‌متر ببرد، شعاع دایره چند سانتی‌متر است؟
+\end{example}
+
+\begin{minipage}[c]{.67\textwidth}
+    \begin{example}
+        11 رادیان در کدام ناحیه مثلثاتی است؟
+    \end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.29\textwidth}
+    \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,
+        baseline={(current bounding box.north)}]
+        \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=1];
+        \draw[MPPrimary,line width=.9pt] (-1,0) -- (1,0);
+        \draw[MPPrimary,line width=.9pt] (0,-1) -- (0,1);
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[c]{.67\textwidth}
+    \begin{example}
+        زاویه $-9$ رادیان در کدام ناحیه قرار می‌گیرد.
+    \end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.29\textwidth}
+    \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,
+        baseline={(current bounding box.north)}]
+        \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=1];
+        \draw[MPPrimary,line width=.9] (-1,0) -- (1,0);
+        \draw[MPPrimary,line width=.9] (0,-1) -- (0,1);
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+    در ساعت \(5{:}40\)، زاویۀ بین عقربه‌های ساعت شمار و دقیقه شمار کدام است؟
+
+    \begin{tasks}(4)
+        \task $\dfrac{5\pi}{8}$
+        \task $\dfrac{\pi}{3}$
+        \task $\dfrac{7\pi}{18}$
+        \task $\dfrac{4\pi}{9}$
+    \end{tasks}
+\end{example}
+
+\begin{remark}
+    در ساعت \(h{:}m\) زاویۀ بین عقربه‌های ساعت شمار و دقیقه شمار برحسب درجه برابر است با:
+    \hfill
+    $\left|5/5m-30h\right|$
+\end{remark}

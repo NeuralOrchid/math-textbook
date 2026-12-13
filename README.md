@@ -5,9 +5,34 @@ Convert the supplied textbook images into accurate, clean LaTeX that matches thi
 ## Before editing
 
 - **Never open or read Chapter 1.** Do not use it as a reference or include it in a test build.
-- Read **Chapter 3** (`chapters/03 - chapter 3/main.tex`).
-- Inspect `main.tex` only as needed to identify the document setup and preamble order. Check relevant files in `preamble/`, especially `colors.tex`, before adding packages, commands, or styles.
+- Read **Chapter 4** (`chapters/04 - chapter 4/main.tex`).
+   This file is an aggregator, so inspect relevant section files when you need to understand a particular convention.
 - Do not dump or study unrelated chapters or the whole repository.
+- The global first-level enumerate label is Persian alphabetical.
+  When the source requires numerical labels, override the label locally
+  using `enumitem`. For example:
+  `label=\arabic*-`.
+  Never type automatically generated numbers manually.
+- Use the existing `remark` environment for notes and explanations.
+  It accepts an optional heading, such as `[سؤال]`, `[نکته]`, or
+  `[توجه]`. Use the default heading when appropriate.
+- Use the existing `example` environment for examples.
+  Let its counter generate example numbers automatically.
+  - When a diagram illustrates a particular explanation, formula, or
+  question, keep them together as a visual unit.
+- Prefer separate TikZ pictures for independent diagrams.
+  Do not combine unrelated illustrations into one TikZ picture merely
+  because they appear on the same source page.
+- Use adjacent minipages when text and diagrams should appear side
+  by side. Choose their widths according to the content and leave
+  sufficient room for `\hfill`.
+- In Persian RTL layouts, write minipages in their natural reading order. Typically, place the explanatory text first and its diagram second. Do not introduce an `LTR` environment unless the intended visual arrangement actually requires it. Do not introduce an `RTL` environment unless the intended visual arrangement is inside an `LTR` environment.
+- Choose minipage vertical alignment deliberately:
+  use `[c]` for vertically centered content and `[t]` for top alignment.
+- Use `\centering` inside minipages containing diagrams.
+- Preserve the association between each diagram and its corresponding
+  text or formula. Do not omit labels, annotations, or mathematical
+  details from the source.
 
 ## Transcription and LaTeX
 

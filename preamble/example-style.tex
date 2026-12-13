@@ -8,19 +8,13 @@
 \renewcommand*{\thempexample}{\arabic{mpexample}}
 
 \newenvironment{example}{%
-
-    \par
-    \noindent
-
-    \refstepcounter{mpexample}%
-
-    % Inline example heading
-    \mbox{{%
-        \persiansffamily
-        \bfseries
-        \color{MPSecondary}%
-        مثال~\thempexample)%
-    }}\nobreak\hspace{0.5em}\ignorespaces}{
-        \addvspace{0.4\baselineskip}
-        \ignorespacesafterend
-    }
+  \par
+  \noindent
+  \refstepcounter{mpexample}%
+  \mbox{{\persiansffamily\bfseries\color{MPSecondary}%
+    مثال~\thempexample)}}%
+  \nobreak\hspace{0.5em}\ignorespaces
+}{%
+  \par\addvspace{0.4\baselineskip}
+  \ignorespacesafterend
+}
