@@ -133,3 +133,109 @@
     \hfill
     $\left|5/5m-30h\right|$
 \end{remark}
+
+\begin{minipage}[t]{.74\textwidth}
+\begin{example}
+    چرخ و فلکی دارای 20 کابین با فاصله‌های مساوی است که به ترتیب با شماره‌های 1 تا 20 در خلاف جهت عقربه‌های ساعت، شماره گذاری شده‌اند. اگر این چرخ و فلک به اندازهٔ $\dfrac{13\pi}{10}$ رادیان در خلاف جهت عقربه‌های ساعت بچرخد، کابین 5 به مکان کدام کابین منتقل می‌شود؟
+
+    \begin{tasks}(2)
+        \task $17$
+        \task $18$
+        \task $19$
+        \task $20$
+    \end{tasks}
+\end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.23\textwidth}
+\begin{tikzpicture}[
+    x=.5cm, y=.5cm,
+    >=stealth,
+    line cap=round,
+    line join=round,
+    baseline={(current bounding box.north)},
+    cabin/.style={
+        draw=MPSecondary,
+        fill=white,
+        rounded corners=1pt,
+        minimum width=4mm,
+        minimum height=3mm,
+        inner sep=0pt,
+        font=\scriptsize
+    },
+    spoke/.style={draw=MPPrimary, line width=0.45pt},
+]
+
+\pgfmathsetmacro{\R}{3.8}
+
+\draw[line width=1.35pt] (0,0) circle (\R);
+
+\foreach \i in {0,...,19} {
+  \pgfmathsetmacro{\a}{18*\i}
+  \pgfmathtruncatemacro{\cabinNo}{\i+1}
+  \pgfmathsetmacro{\cx}{\R*cos(\a)}
+  \pgfmathsetmacro{\cy}{\R*sin(\a)}
+  
+  \draw[spoke] (0,0) -- ({\R*cos(\a)},{\R*sin(\a)});
+  \node[MPSecondary, cabin, anchor=north] at (\cx,\cy) {\cabinNo};
+}
+
+\filldraw[fill=white, draw=black, line width=0.9pt] (0,0) circle (2.1pt);
+\draw[->, line width=1pt] (132:4.35) arc (132:158:4.35);
+
+\end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[t]{.65\textwidth}
+\begin{example}
+    مطابق شکل ماهواره‌ای در شعاع 36000 کیلومتری از مرکز زمین در حال گردش روی یک مسیر دایره‌ای است. این ماهواره چه مسافتی باید طی کند تا از نقطۀ A به نقطۀ B برسد؟
+
+    \begin{tasks}(2)
+        \task $200\pi$
+        \task $2400\pi$
+        \task $400\pi$
+        \task $4800\pi$
+    \end{tasks}
+\end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.3\textwidth}
+\begin{tikzpicture}[x=1.6cm,y=1.6cm,line cap=round,
+    baseline={(current bounding box.north)}]
+    \coordinate (A) at (1.532,1.286);
+    \coordinate (B) at (1,1.732);
+    \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=1.2];
+    \draw[MPSecondary,line width=.9pt] (0,0) -- (A);
+    \draw[MPSecondary,line width=.9pt] (0,0) -- (B);
+    \fill[MPPrimary] (A) circle (1.2pt);
+    \fill[MPPrimary] (B) circle (1.2pt);
+    \fill[MPPrimary] (0,0) circle (1.2pt);
+    \draw[dotted] (A) arc (40:60:2);
+    \draw (0.3064,0.2572) arc (40:60:0.4);
+    \node[right] at (A) {A};
+    \node[above] at (B) {B};
+    \node[font=\scriptsize, rotate=40] at (0.4,0.444) {$20^\circ$};
+    \node[below=3pt] at (0,0) {\rl{کره زمین}};
+\end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+بر روی دایره‌ای به قطر 6 واحد از نقطه‌ای دو متحرک در خلاف جهت هم حرکت می‌کنند، اولی در جهت چرخش عقربۀ ساعت $\dfrac{19\pi}{6}$ رادیان و دومی در خلاف جهت آن به اندازۀ $\dfrac{10\pi}{3}$ رادیان طی کرده و متوقف می‌شوند. فاصلۀ این دو متحرک کدام است؟
+
+\begin{minipage}{.45\textwidth}
+    \begin{tasks}
+        \task $1/57$
+        \task $3/14$
+        \task $4/71$
+        \task $6/28$
+    \end{tasks}
+\end{minipage}%
+\hfill
+\begin{minipage}{.45\textwidth}
+    \begin{tikzpicture}[x=1.5cm,y=1.5cm,line cap=round]
+        \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=1];
+        \draw[MPPrimary,line width=.9pt] (-1,0) -- (1,0);
+        \draw[MPPrimary,line width=.9pt] (0,-1) -- (0,1);
+    \end{tikzpicture}
+\end{minipage}
+\end{example}
