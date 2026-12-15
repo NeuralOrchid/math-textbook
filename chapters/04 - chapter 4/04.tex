@@ -1,0 +1,220 @@
+\section{یادآوری برخی از اتحادهای مثلثاتی}
+
+\begin{LTR}
+    \begin{enumerate}[label=(\arabic*]
+        \item $\sin^2\alpha+\cos^2\alpha=1$
+        \item $\displaystyle \boxed{\tan \alpha = \frac{\sin\alpha}{\cos\alpha}}\, ,\quad \boxed{\cot\alpha=\frac{\cos\alpha}{\sin\alpha}} \qquad \Longrightarrow \qquad \cot\alpha=\frac{1}{\tan\alpha} \quad \text{یا} \quad \boxed{\tan\alpha \cdot \cot\alpha}$
+        \item $1+\tan^2\alpha=\dfrac{1}{\cos^2\alpha}$
+        \item $1+\cot^2\alpha=\dfrac{1}{\sin^2\alpha}$
+        \item $\sin^4\alpha+\cos^4\alpha=1-2\sin^2\alpha\cos^2\alpha \qquad , \qquad \sin^6\alpha+\cos^6\alpha=1-3\sin^2\alpha\cos^2\alpha$
+        \item $\tan\alpha+\cot\alpha=\dfrac{1}{\sin\alpha\cos\alpha}$
+        \item $1\le\sin\alpha\le1\qquad , \qquad 1\le\cos\alpha\le1$
+    \end{enumerate}
+\end{LTR}
+
+\begin{example}
+    اگر $\sin x + \cos x=-\sqrt{2}$ باشد، حاصل $\sin^4x+\cos^4x$ چقدر است؟
+
+    \begin{tasks}(4)
+    \task $1$
+    \task $\dfrac{1}{2}$
+    \task $\dfrac{1}{4}$
+    \task $\dfrac{1}{8}$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    با فرض $\cot\theta+\tan\theta=9$، حاصل $\sin^4x+\cos^4x$ کدام است
+
+    \begin{tasks}(4)
+    \task $\dfrac{80}{81}$
+    \task $\dfrac{81}{80}$
+    \task $\dfrac{82}{81}$
+    \task $\dfrac{81}{82}$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    اگر $2\sin x + 5\cos y  = 7$ باشد، مقدار $\cos x \sin y$ کدام است؟
+
+    \begin{tasks}(4)
+    \task صفر
+    \task 1
+    \task $\dfrac{1}{4}$
+    \task $-\dfrac{\sqrt{2}}{4}$
+    \end{tasks}
+\end{example}
+
+\begin{remark}
+ناحیه کمان‌های زیر:($\alpha$ حاده)
+
+\begin{LTR}
+\begin{minipage}{.29\textwidth}
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round]
+  \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=2cm];
+  \draw[MPPrimary,line width=.9pt] (-2,0) -- (2,0);
+  \draw[MPPrimary,line width=.9pt] (0,-2) -- (0,2);
+  \draw[line width=.4pt] (0,0) -- (1.732,1);
+  \draw[line width=.4pt] (0,0) -- (1.732,-1);
+  \draw[dotted,line width=.6pt] (1.732,1) -- (1.732,-1);
+  \draw (0.3,0) arc (0:30:0.3);
+  \draw (0.4,0) arc (0:-30:0.4);
+  \node[rotate=14] at (0.5,0.15) {$\alpha$};
+  \node[rotate=-14] at (0.73,-0.174) {$-\alpha$};
+  \fill[MPPrimary] (0,0) circle[radius=1.2pt];
+  \fill[MPPrimary] (1.732,1) circle[radius=1.2pt];
+  \fill[MPPrimary] (1.732,-1) circle[radius=1.2pt];
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}{.31\textwidth}
+  $\displaystyle \sin(-\alpha)=$\\[2mm]
+  $\displaystyle \cos(-\alpha)=$\\[2mm]
+  $\displaystyle \tan(-\alpha)=$\\[2mm]
+  $\displaystyle \cot(-\alpha)=$
+\end{minipage}%
+\hfill
+\begin{minipage}{.31\textwidth}
+  $$\dfrac{\pi}{2}-\alpha \longrightarrow$$
+  $$\dfrac{\pi}{2}+\alpha \longrightarrow$$
+  $$\pi-\alpha \longrightarrow$$
+  $$\pi+\alpha \longrightarrow$$
+  $$\dfrac{3\pi}{2}-\alpha \longrightarrow$$
+  $$\dfrac{3\pi}{2}+\alpha \longrightarrow$$
+\end{minipage}%
+\end{LTR}
+
+\begin{LTR}
+\begin{minipage}{.29\textwidth}
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round]
+  \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=2cm];
+  \draw[MPPrimary,line width=.9pt] (-2,0) -- (2,0);
+  \draw[MPPrimary,line width=.9pt] (0,-2) -- (0,2);
+  \draw[line width=.4pt] (0,0) -- (1.732,1);
+  \draw[line width=.4pt] (0,0) -- (1,1.732);
+  \draw[dotted,line width=.6pt] (1.732,1) -- (1.732,0);
+  \draw[dotted,line width=.6pt] (1,1.732) -- (0,1.732);
+  \draw (0.3,0) arc (0:30:0.3);
+  \draw (0,0.3) arc (90:60:0.3);
+  \draw[->] (1,0) arc (0:60:1);
+  \node[rotate=14] at (0.5,0.15) {$\alpha$};
+  \node[rotate=72] at (0.11,0.5) {$\alpha$};
+  \fill[MPPrimary] (0,0) circle[radius=1.2pt];
+  \fill[MPPrimary] (1.732,1) circle[radius=1.2pt];
+  \fill[MPPrimary] (1,1.732) circle[radius=1.2pt];
+  \draw (1.732,0) rectangle (1.632,0.1);
+  \draw (0,1.732) rectangle (0.1,1.632);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}{.62\textwidth}
+  $\displaystyle \sin(\dfrac{\pi}{2}-\alpha)=$\\[2mm]
+  $\displaystyle \cos(\dfrac{\pi}{2}-\alpha)=$\\[2mm]
+  $\displaystyle \tan(\dfrac{\pi}{2}-\alpha)=$\\[2mm]
+  $\displaystyle \cot(\dfrac{\pi}{2}-\alpha)=$
+\end{minipage}%
+\end{LTR}
+\end{remark}
+
+\begin{remark}[نتیجه]
+  برای عوض کردن اسم یک نسبت مثلثاتی، کافی است زاویۀ آن را از $\dfrac{\pi}{2}$ کم کنیم.
+
+  \hfill $\sin 10^\circ = \cos\dots \qquad \tan 15^\circ = \cot \dots$
+\end{remark}
+
+\begin{LTR}
+\begin{minipage}{.29\textwidth}
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round]
+  \draw[MPPrimary,line width=1.05pt] (0,0) circle[radius=2cm];
+  \draw[MPPrimary,line width=.9pt] (-2,0) -- (2,0);
+  \draw[MPPrimary,line width=.9pt] (0,-2) -- (0,2);
+  \draw[line width=.4pt] (0,0) -- (1.732,1);
+  \draw[line width=.4pt] (0,0) -- (-1.732,1);
+  \draw[dotted,line width=.6pt] (1.732,1) -- (1.732,0);
+  \draw[dotted,line width=.6pt] (-1.732,0) -- (-1.732,1);
+  \draw (0.3,0) arc (0:30:0.3);
+  \draw (-0.3,0) arc (180:150:0.3);
+  \draw[->] (1,0) arc (0:150:1);
+  \node[rotate=14] at (0.5,0.15) {$\alpha$};
+  \node[rotate=-16] at (-0.5,0.146) {$\alpha$};
+  \fill[MPPrimary] (0,0) circle[radius=1.2pt];
+  \fill[MPPrimary] (1.732,1) circle[radius=1.2pt];
+  \fill[MPPrimary] (-1.732,1) circle[radius=1.2pt];
+  \draw (1.732,0) rectangle (1.632,0.1);
+  \draw (-1.732,0.1) rectangle (-1.632,0);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}{.62\textwidth}
+  $\displaystyle \sin(\pi-\alpha)=$\\[2mm]
+  $\displaystyle \cos(\pi-\alpha)=$\\[2mm]
+  $\displaystyle \tan(\pi-\alpha)=$\\[2mm]
+  $\displaystyle \cot(\pi-\alpha)=$
+\end{minipage}%
+\end{LTR}
+
+\begin{remark}
+  در زاویه‌های نسبت‌های مثلثاتی
+
+  \begin{enumerate}
+    \item در سینوس و کسینوس ابتدا ضرایب $2\pi$ یا $360^\circ$ را حذف کنید. \hfill $\sin(10\pi+\dfrac{\pi}{6})=$
+    \item در تانژانت و کتانژانت ابتدا ضرایب $\pi$ یا $180^\circ$ را حذف کنید. \hfill $\tan(\pi+\dfrac{\pi}{4})=$
+  \end{enumerate}
+
+  بعد از حذف، اگر کمان(زاویه) شامل $\dfrac{\pi}{2}$ و $\dfrac{3\pi}{2}$ باشد اسم نسبت مثلثاتی عوض می‌شود و درصورت اینکه کمان شامل $\pi$، اسم نسبت مثلثاتی تغییر نمی‌کند.
+
+  دقت می‌کنیم که برای تعیین علامت، $\alpha$ را یک زاویۀ حاده در نظر می‌گیریم و ناحیه‌ای که کمان در آن قرار می‌گیرد را مشخص می‌کنیم و به این صورت تعیین می‌شود که علامتِ نسبت مثلثاتی در آن ناحیه مثبت است یا منفی؟
+\end{remark}
+
+\begin{example}
+  طرف دوم تساوی‌های زیر را بنویسید.
+
+  \begin{LTR}
+    \begin{enumerate}[label=(\alph*]
+      \item $\sin(\dfrac{\pi}{2}+\theta)=$
+      \item $\cos(\pi+\theta)=$
+      \item $\tan(\dfrac{3\pi}{2}-\theta)=$
+      \item $\cot(2\pi-\theta)=$
+      \item $\sin(\dfrac{3\pi}{2}+\theta)=$
+      \item $\cos(-\dfrac{9\pi}{2}-\theta)=$
+      \item $\tan(\dfrac{25\pi}{2}+\theta)=$
+    \end{enumerate}
+  \end{LTR}
+\end{example}
+
+\begin{example}
+  حاصل عبارت‌های زیر را بیابید
+
+  \begin{LTR}
+    \begin{enumerate}[label=(\alph*]
+      \item $\tan(20\pi-\dfrac{\pi}{4})=$
+      \item $\sin(\dfrac{125\pi}{2}+\dfrac{\pi}{6})=$
+      \item $\sin(\dfrac{\pi}{3}-113\pi)=$
+      \item $\cot(\dfrac{\pi}{6}-\dfrac{\pi}{2})=$
+      \item $\cos(\dfrac{\pi}{6}-\pi)=$
+      \item $\cot(\dfrac{179\pi}{2}+\dfrac{\pi}{3})=$
+    \end{enumerate}
+  \end{LTR}
+\end{example}
+
+\begin{example}
+  مقدار $\displaystyle \frac{-\sin^240^\circ-\sin^250\circ+1-\sin 70^\circ}{\cot 40^\circ \cdot \cot 50^\circ -1 -2 \cos 20^\circ}$ چقدر است؟
+
+  \begin{tasks}
+    \task $-1$
+    \task $-\dfrac{1}{2}$
+    \task $\dfrac{1}{2}$
+    \task $1$
+  \end{tasks}
+\end{example}
+
+\begin{example}
+  با فرض $\tan22^\circ=\dfrac{2}{5}$ حاصل عبارت $\dfrac{\sin(-120^\circ)+\sin(158^\circ)}{\cos(202^\circ)}$ برابر کدام است؟
+
+  \begin{tasks}
+    \task $\dfrac{3}{5}$
+    \task $\dfrac{3}{2}$
+    \task $\dfrac{1}{2}$
+    \task $\dfrac{2}{5}$
+  \end{tasks}
+\end{example}
