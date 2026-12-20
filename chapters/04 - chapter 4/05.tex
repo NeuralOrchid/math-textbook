@@ -91,14 +91,14 @@ baseline={(current bounding box.north)}]
 \begin{remark}
   در تابع $y=a\cos bx$
   $\displaystyle\left.\begin{aligned}
-    \text{است.} a>0 \, &\text{\rl{باشد،}} \quad \tikz[x=0.3cm,y=0.3cm,line cap=round,line join=round,>=stealth,
+    \text{است.} \, a>0 \, &\text{\rl{باشد،}} \quad \tikz[x=0.3cm,y=0.3cm,line cap=round,line join=round,>=stealth,
     baseline=(current bounding box.center)]{
 \draw[->,color=MPPrimary,line width=0.9pt] (-1.2,0) -- (7,0);
 \draw[->,color=MPPrimary,line width=0.9pt] (0,-1.6) -- (0,1.7);
 \draw[color=MPSecondary,thick,domain=0:2*pi,samples=80]plot (\x,{cos(\x r)});
 } &\text{\rl{اگر نمودار به صورت}}
     \\
-    \text{است.} a<0 \, &\text{\rl{باشد،}} \quad \tikz[x=0.3cm,y=0.3cm,line cap=round,line join=round,>=stealth,
+    \text{است.} \, a<0 \, &\text{\rl{باشد،}} \quad \tikz[x=0.3cm,y=0.3cm,line cap=round,line join=round,>=stealth,
     baseline=(current bounding box.center)]{
 \draw[->,color=MPPrimary,line width=0.9pt] (-1.2,0) -- (7,0);
 \draw[->,color=MPPrimary,line width=0.9pt] (0,-1.6) -- (0,1.7);
@@ -244,10 +244,154 @@ baseline={(current bounding box.north)}]
   $y=2\cos x +1$
   در بازۀ $[-4\pi,4\pi]$ جند بار محور $x$ها را قطع می‌کند؟
 
-  \begin{tasks}(4)
+  \begin{tasks}(2)
     \task 2
     \task 4
     \task 6
     \task 8
   \end{tasks}
 \end{example}
+
+\begin{example}
+  نمودار تابع $y=\sin(2x-\dfrac{\pi}{4})$ روی بازۀ $[-\pi,\dfrac{3\pi}{2}]$ در چند نقطه محور $x$ها را قطع می‌کند؟
+
+  \begin{tasks}(2)
+    \task 2
+    \task 3
+    \task 4
+    \task 5
+  \end{tasks}
+\end{example}
+
+\begin{minipage}[t]{.66\textwidth}
+  \begin{example}
+    قسمتی از نمودار تابع $f(x)=a+b\sin x$ را در شکل می‌بینید. $a\times b$ کدام است؟
+
+    \begin{tasks}(2)
+      \task $2$
+      \task $-2$
+      \task $1$
+      \task $-1$
+    \end{tasks}
+  \end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.29\textwidth}
+\centering
+\begin{tikzpicture}[x=0.4cm,y=1cm,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+\draw[->,line width=0.9pt] (-1.1,0) -- (8,0) node[below] {$x$};
+\draw[->,line width=0.9pt] (0,-1.36) -- (0,0.94) node[above] {$y$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (6.25,-0.5) -- (0,-0.5) node[left] {$-1$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (1.72,0.5) -- (0,0.5) node[left] {$1$};
+\draw[color=MPSecondary,thick,domain=0:2*pi,samples=80]plot (\x,{sin(\x r)-0.5});
+\end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+  اگر $x=\dfrac{2\pi}{3}$، طول اولین نقطۀ ماکسیمم تابع $y=\sin(x-a)$ در سمت راست محور $y$ها باشد، $a$ را بیابید.
+
+  \addvspace{2\baselineskip}
+\end{example}
+
+\begin{example}
+  نمودار توابع
+  $y=1-\sin x$ و $y=2\cos x$ در بازۀ $[0,2\pi]$
+  چندبار یکدیگر را قطع می‌کنند؟
+
+  \begin{tasks}(2)
+    \task صفر
+    \task 1
+    \task 2
+    \task 3
+  \end{tasks}
+\end{example}
+
+\begin{example}
+  فاصلۀ بین نقاط ماکسیمم و مینیموم تابع $f(x)=2\cos x$ در بازۀ $[0,2\pi]$ کدام است؟
+
+  \addvspace{2\baselineskip}
+\end{example}
+
+\begin{minipage}[t]{.66\textwidth}
+  \begin{example}
+    اگر نمودار زیر بیانگر یک دورۀ تناوب تابع $y=a\cos b \pi x + c$ $(b>0)$ باشد، حاصل $a+b+c$ کدام است
+
+    \begin{tasks}(2)
+      \task $-4$
+      \task $-1$
+      \task $0$
+      \task $3$
+    \end{tasks}
+  \end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.29\textwidth}
+\centering
+\begin{tikzpicture}[x=0.4cm,y=1cm,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+\draw[->,line width=0.9pt] (-1.1,0) -- (8,0) node[below] {$x$};
+\draw[->,line width=0.9pt] (0,-2.28) -- (0,2.18) node[above] {$y$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (2*pi,-2) -- (0,-2) node[left] {$-2$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (pi,2) -- (0,2) node[left] {$2$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (pi,2) -- (pi,0) node[below] {$1$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (2*pi,-2) -- (2*pi,0) node[above] {$2$};
+\draw[color=MPSecondary,thick,domain=0:2*pi,samples=80]plot (\x,{-2*cos(\x r)});
+\end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[t]{.66\textwidth}
+  \begin{example}
+    شکل زیر قسمتی از نمودار تابع $f(x)=a\cos bx$ است. مقدار $\dfrac{b}{a}$ کدام می‌تواند باشد؟
+  \end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.29\textwidth}
+\centering
+\begin{tikzpicture}[x=0.4cm,y=1cm,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+\draw[->,line width=0.9pt] (-1.1,0) -- (14,0) node[below] {$x$};
+\draw[->,line width=0.9pt] (0,-2.28) -- (0,2.18) node[above] {$y$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (4*pi,-2) -- (0,-2) node[left] {$-12$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (3*pi,2) -- (0,2) node[left] {$12$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (pi,2) -- (pi,0) node[below] {$\dfrac{\pi}{2}$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (3*pi,2) -- (3*pi,0) node[below] {$\dfrac{3\pi}{2}$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (2*pi,-2) -- (2*pi,0) node[above] {$\pi$};
+\draw[dotted,color=MPPrimary,line width=0.9pt] (4*pi,-2) -- (4*pi,0) node[above] {$2\pi$};
+\draw[color=MPSecondary,thick,domain=0:4*pi,samples=80]plot (\x,{-2*cos(\x r)});
+\end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+  خط $y=x$ نمودار تابع $y=|\cos x|$ را در چند نقطه قطع می‌کند؟
+
+  \begin{tasks}(2)
+    \task صفر
+    \task 1
+    \task 2
+    \task 3
+  \end{tasks}
+\end{example}
+
+\begin{example}
+  مقدار تابع $y=|\sin x| + 2\sin x$ در بازۀ $[0,2\pi]$ در چند نقطه برابر یک می‌شود؟
+
+  \begin{tasks}(2)
+    \task 1
+    \task 2
+    \task 3
+    \task صفر
+  \end{tasks}
+\end{example}
+
+\begin{example}
+  دامنۀ تابع $f(x)=\dfrac{\sqrt{\sin x}}{\sqrt{\pi^2-x^2}}$ شامل چند عدد صحیح است؟
+
+  \begin{tasks}(2)
+    \task 2
+    \task 3
+    \task 4
+    \task 179
+  \end{tasks}
+\end{example}
+

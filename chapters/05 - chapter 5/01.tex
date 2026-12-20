@@ -1,0 +1,178 @@
+\section{توابع نمایی}
+
+تابع $y=a^x$ که $a>0$ و $a\neq1$ و $x\in \mathbb{R}$ باشد را تابع نمایی می‌گویند.
+
+\begin{minipage}{.29\textwidth}
+\centering
+\begin{tikzpicture}[x=0.68cm,y=0.3cm,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+\draw[->,line width=0.9pt] (-3.5,0) -- (4,0) node[below] {$x$};
+\draw[->,line width=0.9pt] (0,-1.1) -- (0,8.5) node[above] {$y$};
+\foreach \x in {-3,-2,-1,1,2,3} {
+  \node[below=2pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (\x,0) {\tiny $\x$};
+}
+\foreach \x/\y in {-3/.125, -2/.25, -1/.5, 0/1, 1/2, 2/4, 3/8} {
+  \fill[MPPrimary] (\x,\y) circle[radius=1.2pt];
+}
+\draw[dotted,color=MPSecondary,thick,domain=-3:3,samples=80]plot (\x,{2^\x});
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}{.39\textwidth}
+\centering
+\begin{tikzpicture}[x=0.8cm,y=0.68cm,line cap=round,line join=round,
+baseline={(current bounding box.north)}]
+\draw (-1,0) -- (8,0);
+\draw (0,-1) -- (0,1);
+\node[below left=4pt] at (0,0) {\small $y$};
+\node[above left=4pt] at (0,0) {\small $x$};
+\node[above=4pt] at (1,0) {\small $\dots$};
+\node[above=4pt] at (2,0) {\small $-2$};
+\node[above=4pt] at (3,0) {\small $-1$};
+\node[above=4pt] at (4,0) {\small $0$};
+\node[above=4pt] at (5,0) {\small $1$};
+\node[above=4pt] at (6,0) {\small $2$};
+\node[above=4pt] at (7,0) {\small $\dots$};
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}{.08\textwidth}
+$$y=2^x$$
+\end{minipage}
+
+\begin{minipage}{.29\textwidth}
+\centering
+\begin{tikzpicture}[x=0.68cm,y=0.3cm,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+\draw[->,line width=0.9pt] (-3.5,0) -- (4,0) node[below] {$x$};
+\draw[->,line width=0.9pt] (0,-1.1) -- (0,8.5) node[above] {$y$};
+\foreach \x in {-3,-2,-1,1,2,3} {
+  \node[below=2pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (\x,0) {\tiny $\x$};
+}
+\foreach \x/\y in {3/.125, 2/.25, 1/.5, 0/1, -1/2, -2/4, -3/8} {
+  \fill[MPPrimary] (\x,\y) circle[radius=1.2pt];
+}
+\draw[dotted,color=MPSecondary,thick,domain=-3:3,samples=80]plot (\x,{0.5^\x});
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}{.39\textwidth}
+\centering
+\begin{tikzpicture}[x=0.8cm,y=0.68cm,line cap=round,line join=round,
+baseline={(current bounding box.north)}]
+\draw (-1,0) -- (8,0);
+\draw (0,-1) -- (0,1);
+\node[below left=4pt] at (0,0) {\small $y$};
+\node[above left=4pt] at (0,0) {\small $x$};
+\node[above=4pt] at (1,0) {\small $\dots$};
+\node[above=4pt] at (2,0) {\small $-2$};
+\node[above=4pt] at (3,0) {\small $-1$};
+\node[above=4pt] at (4,0) {\small $0$};
+\node[above=4pt] at (5,0) {\small $1$};
+\node[above=4pt] at (6,0) {\small $2$};
+\node[above=4pt] at (7,0) {\small $\dots$};
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}{.08\textwidth}
+$$y=(\dfrac{1}{2})^x$$
+\end{minipage}
+
+\begin{remark}[نتیجه]
+  \begin{LTR}
+    \begin{minipage}{.45\textwidth}
+      \begin{enumerate}
+        \setcounter{enumi}{0}
+        \item $y=a^x$ \\ $(0<a<1)$
+      \end{enumerate}
+      \begin{tikzpicture}[x=1.5cm,y=0.5cm,line cap=round,line join=round,>=stealth,
+      baseline={(current bounding box.north)}]
+      \draw[->,line width=0.9pt] (-1.8,0) -- (2,0);
+      \draw[->,line width=0.9pt] (0,-0.2) -- (0,{exp(1.5)});
+
+      \draw[color=MPSecondary,thick,domain=-1.5:1.5,samples=80]plot (-\x,{exp(\x)});
+      \end{tikzpicture}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}{.45\textwidth}
+      \begin{enumerate}
+        \setcounter{enumi}{1}
+        \item $y=a^x$ \\ $(1<a)$
+      \end{enumerate}
+      \begin{tikzpicture}[x=1.5cm,y=0.5cm,line cap=round,line join=round,>=stealth,
+      baseline={(current bounding box.north)}]
+      \draw[->,line width=0.9pt] (-1.8,0) -- (2,0);
+      \draw[->,line width=0.9pt] (0,-0.2) -- (0,{exp(1.5)});
+
+      \draw[color=MPSecondary,thick,domain=-1.5:1.5,samples=80]plot (\x,{exp(\x)});
+      \end{tikzpicture}
+    \end{minipage}%
+  \end{LTR}
+\end{remark}
+
+\begin{remark}
+  \hfil $\begin{aligned}
+    \text{دامنه}:
+    \\
+    \text{برد}:
+  \end{aligned}$
+
+  \begin{enumerate}
+    \item تابع نمایی $y=a^x$ تابع یک به یک و در نتیجه معکوس پذیر است.
+    \item در توابع نمایی $y=ka^x$ $(k\neq0)$ وقتی به $x$، مقدار ثابتی اضافه می‌شود در آن صورت $y$های حاصل در عدد ثابت و مثبت غیر یک ضرب می‌شوند.
+  \end{enumerate}
+\end{remark}
+
+\begin{example}
+  کدام یک از جدول‌های زیر، تغییرات یک تابع نمایی با ضابطۀ $y=ka^x$ را نشان می‌دهد؟
+  \begin{tasks}(3)
+    \task \tikz[x=0.8cm,y=0.6cm,line cap=round,line join=round]{
+      \draw[line width=0.9pt] (-1,0) -- (3,0);
+      \draw[line width=0.9pt] (0,-1) -- (0,1);
+      \node at (-0.5,0.5) {$x$};
+      \foreach \x/\n in {0/1,1/2,2/3} {\node at (\x+0.5,0.5) {$\n$};}
+      \node at (-0.5,-0.5) {$y$};
+      \foreach \x/\n in {0/4,1/8,2/12} {\node at (\x+0.5,-0.5) {$\n$};}
+    }
+    \task \tikz[x=0.8cm,y=0.6cm,line cap=round,line join=round]{
+      \draw[line width=0.9pt] (-1,0) -- (3,0);
+      \draw[line width=0.9pt] (0,-1) -- (0,1);
+      \node at (-0.5,0.5) {$x$};
+      \foreach \x/\n in {0/1,1/2,2/3} {\node at (\x+0.5,0.5) {$\n$};}
+      \node at (-0.5,-0.5) {$y$};
+      \foreach \x/\n in {0/-2,1/8,2/32} {\node at (\x+0.5,-0.5) {$\n$};}
+    }
+    \task \tikz[x=0.8cm,y=0.6cm,line cap=round,line join=round]{
+      \draw[line width=0.9pt] (-1,0) -- (3,0);
+      \draw[line width=0.9pt] (0,-1) -- (0,1);
+      \node at (-0.5,0.5) {$x$};
+      \foreach \x/\n in {0/2,1/4,2/6} {\node at (\x+0.5,0.5) {$\n$};}
+      \node at (-0.5,-0.5) {$y$};
+      \foreach \x/\n in {0/3,1/12,2/48} {\node at (\x+0.5,-0.5) {$\n$};}
+    }
+    \task \tikz[x=0.8cm,y=0.6cm,line cap=round,line join=round]{
+      \draw[line width=0.9pt] (-1,0) -- (4,0);
+      \draw[line width=0.9pt] (0,-1) -- (0,1);
+      \node at (-0.5,0.5) {$x$};
+      \foreach \x/\n in {0/1,1/2,2/4,3/5} {\node at (\x+0.5,0.5) {$\n$};}
+      \node at (-0.5,-0.5) {$y$};
+      \foreach \x/\n in {0/2,1/6,2/18,3/54} {\node at (\x+0.5,-0.5) {$\n$};}
+    }
+    \task \tikz[x=0.8cm,y=0.6cm,line cap=round,line join=round]{
+      \draw[line width=0.9pt] (-1,0) -- (3,0);
+      \draw[line width=0.9pt] (0,-1) -- (0,1);
+      \node at (-0.5,0.5) {$x$};
+      \foreach \x/\n in {0/1,1/3,2/5} {\node at (\x+0.5,0.5) {$\n$};}
+      \node at (-0.5,-0.5) {$y$};
+      \foreach \x/\n in {0/-192,1/-24,2/-3} {\node at (\x+0.5,-0.5) {$\n$};}
+    }
+    \task \tikz[x=0.8cm,y=0.6cm,line cap=round,line join=round]{
+      \draw[line width=0.9pt] (-1,0) -- (4,0);
+      \draw[line width=0.9pt] (0,-1) -- (0,1);
+      \node at (-0.5,0.5) {$x$};
+      \foreach \x/\n in {0/0,1/10,2/20,3/30} {\node at (\x+0.5,0.5) {$\n$};}
+      \node at (-0.5,-0.5) {$y$};
+      \foreach \x/\n in {0/10,1/5,2/2.5,3/1.25} {\node at (\x+0.5,-0.5) {$\n$};}
+    }
+  \end{tasks}
+\end{example}
