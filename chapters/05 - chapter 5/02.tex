@@ -1,0 +1,196 @@
+\section{لگاریتم}
+
+می‌دانیم تابع \(y=a^x\)، تابعی یک‌به‌یک است؛ پس این تابع معکوس‌پذیر خواهد بود.
+
+جای \(x\) و \(y\) را عوض می‌کنیم، می‌شود:
+$\quad x=a^y \quad$ این تابع را به صورت زیر نمایش می‌دهند:
+
+$$y=\log^x_a \qquad \text{یا} \qquad y=\log_a\!x$$
+
+
+$$\fbox{$\displaystyle\log_N^M=K\Longleftrightarrow M=N^K$}$$
+
+\begin{example}
+جاهای خالی را پر کنید.
+\begin{LTR}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+\begin{enumerate}[label=(\alph*]
+\setlength{\itemsep}{1.8\baselineskip}
+\item \(\log_3^9=\Box\)
+\item \(\log_{10}^\frac{1}{100}=\Box\)
+\item $\log_a^{\sqrt{a}}=\Box$
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\begin{enumerate}[label=(\alph*]
+\setcounter{enumi}{3}
+\setlength{\itemsep}{1.8\baselineskip}
+\item \(\log_2^\Box=\dfrac{1}{2}\)
+\item \(\log_{\Box}^1=0\)
+\item \(\log_2^2=\Box\)
+\end{enumerate}
+\end{minipage}
+\end{LTR}
+\end{example}
+
+\begin{remark}
+\hfil {\Large $y=\log_{a \, \longrightarrow \, {\text{مبنا}}}^{x \, \longrightarrow \, {\text{\rl{جملۀ لگاریتم}}}}$}
+
+اگر مبنا نوشته نشده باشد، مبنا را ده در نظر می‌گیریم.
+\hfill
+$
+\log_a^1=0
+\qquad\qquad
+\log_a^a=1
+\qquad\qquad
+\log^{10}=1
+$
+\end{remark}
+
+\begin{remark}[توجه]
+    \hfil
+    $\displaystyle
+        y=\log_a^u\qquad
+        \left\{
+        \begin{gathered}
+            u>0\\[2pt]
+            a>0,\quad a\neq1
+        \end{gathered}
+        \right.
+    $
+\end{remark}
+
+\begin{example}
+    \begin{LTR}
+        \begin{minipage}[t]{0.54\textwidth}
+            \begin{enumerate}[topsep=0pt,itemsep=1.4\baselineskip,label=(\alph*]
+                \item $y=\log_5^{(x-1)}$
+                \item $y=\log_{10}\!(\frac{x-2}{2+x})$
+                \item $y=\log_{x-1}^{(2-x)}$
+                \item $y=\log_{\frac{1}{x}}^{(x^2+1)}$
+            \end{enumerate}
+        \end{minipage}\hfill
+        \begin{minipage}[t]{0.32\textwidth}
+            \begin{RTL}
+                دامنه توابع زیر را به‌دست آورید.
+            \end{RTL}
+        \end{minipage}
+    \end{LTR}
+\end{example}
+
+\section{نمودار توابع لگاریتمی}
+
+\begin{LTR}
+    \noindent
+    \begin{minipage}[t]{0.48\textwidth}
+        \begin{enumerate}[topsep=0pt,itemsep=0pt,label=(\alph*]
+            \item $y=\log_a\!x\qquad(a>1)$
+        \end{enumerate}
+        \centering
+        \begin{tikzpicture}[
+            x=1cm,
+            y=1cm,
+            line cap=round,
+            line join=round
+        ]
+            \draw[-{Stealth[length=2.1mm]},line width=0.95pt] (-2.1,0) -- (3.3,0);
+            \draw[-{Stealth[length=2.1mm]},line width=0.95pt] (0,-2.6) -- (0,2.2);
+            \draw[densely dotted,color=MPDivider,line width=0.65pt] (-1.9,-1.9) -- (1.9,1.9);
+            \draw[color=MPPrimary,line width=1.2pt,smooth,domain=0.18:3.15,samples=120]
+                plot (\x,{ln(\x)/ln(2)});
+        \end{tikzpicture}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \begin{enumerate}[topsep=0pt,itemsep=0pt,label=(\alph*]
+            \setcounter{enumi}{1}
+            \item $y=\log_a\!x\qquad(0<a<1)$
+        \end{enumerate}
+        \centering
+        \begin{tikzpicture}[
+            x=1cm,
+            y=1cm,
+            line cap=round,
+            line join=round
+        ]
+            \draw[-{Stealth[length=2.1mm]},line width=0.95pt] (-2.1,0) -- (3.3,0);
+            \draw[-{Stealth[length=2.1mm]},line width=0.95pt] (0,-2.6) -- (0,2.2);
+            \draw[densely dotted,color=MPDivider,line width=0.65pt] (-1.9,-1.9) -- (1.9,1.9);
+            \draw[color=MPPrimary,line width=1.2pt,smooth,domain=0.18:3.15,samples=120]
+                plot (\x,{-ln(\x)/ln(2)});
+            \draw[line width=0.75pt] (1,0) -- (1,0.15);
+            \node[above right=0pt] at (1,0.15) {$1$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{LTR}
+
+\begin{example}
+    نمودار توابع زیر را رسم کنید.
+    \begin{LTR}
+        \noindent
+        \begin{minipage}[t]{0.47\textwidth}
+            \begin{enumerate}[topsep=0pt,itemsep=1.8cm,label=(\alph*]
+                \item $y=\log_2^{(x+1)}$
+                \setcounter{enumi}{2}
+                \item $y=\log_3^{\lvert x\rvert}$
+            \end{enumerate}
+        \end{minipage}\hfill
+        \begin{minipage}[t]{0.47\textwidth}
+            \begin{enumerate}[topsep=0pt,itemsep=1.8cm,label=(\alph*]
+                \setcounter{enumi}{1}
+                \item $y=\left\lvert\log_2^{x}\right\rvert$
+                \setcounter{enumi}{3}
+                \item $y=\log_{\frac{1}{2}}^{\lvert x\rvert}$
+            \end{enumerate}
+        \end{minipage}
+        \\[1.8cm]
+    \end{LTR}
+\end{example}
+
+\begin{example}
+  شکل زیر نمودار تابع $y=\log_{0/5}^{(x+a)}$ می‌باشد. اگر معادلۀ خط چین عمودی به صورت $x=k$ باشد، $k+a$ کدام است؟
+
+  \begin{minipage}[t]{.56\textwidth}
+    \begin{tasks}(2)
+      \task صفر
+      \task $-1$
+      \task $1$
+      \task $0/5$
+    \end{tasks}
+  \end{minipage}%
+  \hfill
+  \begin{minipage}[t]{.39\textwidth}
+    \centering
+    \begin{tikzpicture}[x=0.48cm,y=0.48cm,line cap=round,line join=round,>=stealth,
+    baseline={(current bounding box.north)}]
+    \draw[MPSecondary,->,line width=0.9pt] (-3.5,0) -- (4,0) node[below] {$x$};
+    \draw[MPSecondary,->,line width=0.9pt] (0,-1.5) -- (0,3.5) node[above] {$y$};
+    \draw[dotted] (-2,-1.8) -- (-2,3.8);
+    \draw[<->,color=MPPrimary,thick,domain=0.03:4,samples=50]plot (\x-2,{-ln(\x)});
+    \foreach \x in {-3,-2,-1,1,2,3} {
+      \node[below=2pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (\x,0) {\tiny $\x$};
+    }
+    \end{tikzpicture}
+  \end{minipage}
+\end{example}
+
+\begin{example}
+  معادلۀ $\log_3^x=3^x$ چند ریشه دارد؟
+  \begin{tasks}(2)
+    \task صفر
+    \task 1
+    \task 2
+    \task بی‌شمار
+  \end{tasks}
+\end{example}
+
+\begin{example}
+  معادلۀ $\log_{0/4}^{x}=(\frac{2}{5})^x$ چند ریشه دارد؟
+  \begin{tasks}(2)
+    \task صفر
+    \task 1
+    \task 2
+    \task بی‌شمار
+  \end{tasks}
+\end{example}
+
