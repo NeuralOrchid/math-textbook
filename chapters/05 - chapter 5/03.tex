@@ -168,3 +168,93 @@ $\begin{gathered}
         \end{enumerate}
     \end{LTR}
 \end{example}
+
+\begin{example}
+از دو معادلۀ $\log_{10}^{y+2}=1$ و $\log_{10}^{y-x}+\log_{10}^{4x+y}=2$، مقدار $x$ کدام است؟
+\begin{tasks}(2)
+  \task $1$
+  \task $2$
+  \task $3$
+  \task $4$
+\end{tasks}
+\end{example}
+
+\section{نامساوی‌ها و نامعادلات لگاریتمی}
+
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{tikzpicture}[
+    x=0.95cm,
+    y=0.75cm,
+    line cap=round,
+    line join=round
+  ]
+    \draw[-{Stealth[length=2.1mm]},MPPrimary,line width=0.95pt] (-0.55,0) -- (3.25,0);
+    \draw[-{Stealth[length=2.1mm]},MPPrimary,line width=0.95pt] (0,-2.7) -- (0,2.25);
+    \draw[MPPrimary,line width=1.15pt,smooth,domain=0.18:3.0,samples=120]
+      plot (\x,{ln(\x)/ln(2)});
+    \draw[densely dotted,MPDivider,line width=0.75pt] (1.45,0) -- (1.45,0.536);
+    \draw[densely dotted,MPDivider,line width=0.75pt] (2.15,0) -- (2.15,1.104);
+    \draw[MPPrimary,line width=0.75pt] (1,0) -- (1,0.14);
+    \node[below=0pt] at (1,0.14) {$1$};
+    \node[anchor=west] at (1.35,1.95) {$y=\log_a^x$};
+  \end{tikzpicture}
+
+  \vspace{0.25\baselineskip}
+  $a>1$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{tikzpicture}[
+    x=0.95cm,
+    y=0.75cm,
+    line cap=round,
+    line join=round
+  ]
+    \draw[-{Stealth[length=2.1mm]},MPPrimary,line width=0.95pt] (-0.55,0) -- (3.25,0);
+    \draw[-{Stealth[length=2.1mm]},MPPrimary,line width=0.95pt] (0,-2.25) -- (0,2.75);
+    \draw[MPPrimary,line width=1.15pt,smooth,domain=0.18:3.0,samples=120]
+      plot (\x,{ln(\x)/ln(0.5)});
+    \draw[densely dotted,MPDivider,line width=0.75pt] (1.45,0) -- (1.45,-0.536);
+    \draw[densely dotted,MPDivider,line width=0.75pt] (2.15,0) -- (2.15,-1.104);
+    \draw[MPPrimary,line width=0.75pt] (1,0) -- (1,0.14);
+    \node[above=0pt] at (1,0.14) {$1$};
+    \node[anchor=west] at (1.35,2.25) {$y=\log_a^x$};
+  \end{tikzpicture}
+
+  \vspace{0.25\baselineskip}
+  $0<a<1$
+\end{minipage}
+
+\vspace{0.5\baselineskip}
+
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  $\displaystyle
+  \begin{gathered}
+    \log_a^x>k\quad\Longrightarrow\quad x>a^k\\[1.0em]
+    \log_a^x<k\quad\Longrightarrow\quad 0<x<a^k\\[1.0em]
+    \log_a^{x_1}>\log_a^{x_2}\quad\Longrightarrow\quad x_1>x_2
+  \end{gathered}$
+
+  \vspace{0.2\baselineskip}
+  (جهت عوض نمی‌شود)
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  $\displaystyle
+  \begin{gathered}
+    \log_a^x>k\quad\Longrightarrow\quad 0<x<a^k\\[1.0em]
+    \log_a^x<k\quad\Longrightarrow\quad x>a^k\\[1.0em]
+    \log_a^{x_1}>\log_a^{x_2}\quad\Longrightarrow\quad 0<x_1<x_2
+  \end{gathered}$
+
+  \vspace{0.2\baselineskip}
+  (جهت عوض می‌شود)
+\end{minipage}
+
+\begin{remark}
+  قبل از شروع حل، \underline{دامنه} را به‌دست آورید و با جواب به‌دست‌آمده اشتراک بگیرید.
+\end{remark}
