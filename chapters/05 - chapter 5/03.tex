@@ -61,3 +61,72 @@ $\text{اثبات}:\quad\log_{b^m}^a = x \longrightarrow a = (b^m)^x \longrighta
 
   \hfill $\displaystyle\log_{\sqrt[5]{5}}^{\sqrt{5}}-\log_{\sqrt[3]{5}}^{5\sqrt{5}}+\log_{(\sqrt{3}+1)}^{(4+2\sqrt{3})}$
 \end{example}
+
+\begin{LTR}
+\begin{enumerate}[label=\protect\circled{\arabic*},leftmargin=2.2em,itemsep=1.45em]
+    \setcounter{enumi}{4}
+    \item $\log_{b}^{a}=\frac{1}{\log_{a}^{b}}$ \hfil \rl{اثبات} : \quad $\log_{b}^{a}=x\Longrightarrow$
+    \item $\log_{b}^{a}=\frac{\log_{c}^{a}}{\log_{c}^{b}}$
+    \hfil \rl{اثبات}: \quad
+$\begin{gathered}
+\log_{c}^{a}=x\Longrightarrow\\[0.35em]
+\log_{c}^{b}=y\Longrightarrow \end{gathered}$
+\end{enumerate}
+\end{LTR}
+
+\begin{remark}[نتیجه]
+  \qquad $\log_{b}^{a}\times\log_{c}^{b}\times\log_{d}^{c}=\log_{d}^{a}$
+\end{remark}
+
+\begin{LTR}
+\begin{enumerate}[label=\protect\circled{\arabic*},leftmargin=2.2em,itemsep=1.1em]
+    \setcounter{enumi}{6}
+    \item
+    \begin{minipage}[c]{.53\linewidth}
+        \vspace{0pt}
+        \[
+            \begin{tikzpicture}[baseline=-0.65ex,x=1cm,y=1cm]
+                \node[draw=MPSecondary,dotted,circle,line width=0.7pt,inner sep=1.2pt] (a) at (0,0) {$a$};
+                \node[inner sep=0pt] at (0.46,0.30) {$\log_{c}$};
+                \node[draw=MPSecondary,dotted,circle,line width=0.7pt,inner sep=1.2pt] (b) at (0.98,0.62) {$b$};
+                \draw[->,MPSecondary,line width=0.75pt] (a.north east) to[out=67,in=190,looseness=1.08] (b.west);
+            \end{tikzpicture}
+            =b^{\textstyle \log_{c}^{a}}
+        \]
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[c]{.40\linewidth}
+        \vspace{0pt}
+        \rl{:اثبات}
+    \end{minipage}
+
+    \item $a^{\log_{a}^{x}}=x$
+\end{enumerate}
+\end{LTR}
+
+\vspace{1.2em}
+\begin{example}
+    اگر $\log_{3}^{2}=\frac{5}{8}$ باشد، آن‌گاه $\log_{18}^{8}$ کدام است؟
+    \hfill {\small\color{MPSecondary}(خارج 1399)}
+    \begin{tasks}(2)
+        \task $\dfrac{15}{22}$
+        \task $\dfrac{5}{7}$
+        \task $\dfrac{8}{11}$
+        \task $\dfrac{3}{4}$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    اگر $A=\log_{2}^{\sqrt[5]{e^2}}$ باشد، حاصل $\log_{\sqrt{e}}^{32}$ کدام است؟
+    \begin{tasks}(2)
+        \task $\dfrac{A}{4}$
+        \task $\dfrac{A}{2}$
+        \task $\dfrac{2}{A}$
+        \task $\dfrac{4}{A}$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+  حاصل عبارت زیر را بدست آورید.
+  \hfill $81^{^{\textstyle \log_{9}^{\sqrt{5}}+\log_{3}^{\sqrt[4]{2}}}}=$
+\end{example}
