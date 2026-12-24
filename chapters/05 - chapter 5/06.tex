@@ -1,0 +1,90 @@
+\section{کاربرد توابع نمایی و لگاریتمی}
+
+\subsection{انرژی آزادشده در زمین‌لرزه}
+
+اگر بزرگی زمین‌لرزه برحسب ریشتر، $m$، باشد، انرژی آزادشده در زمین‌لرزه از رابطۀ زیر به‌دست می‌آید:
+
+\par\smallskip
+\noindent\makebox[\linewidth][c]{\begin{tikzpicture}[
+  baseline=(current bounding box.center),
+  law/.style={
+    draw=MPPrimary,
+    rounded corners=2pt,
+    line width=0.8pt,
+    minimum width=4.97cm,
+    minimum height=1.05cm,
+    inner sep=4pt
+  },
+  result/.style={
+    minimum width=4.492cm,
+    minimum height=1.05cm,
+    inner sep=4pt
+  }
+]
+\node[law] (loglaw) {$\log E=11.8+1.5m$};
+\node[result,right=0.645cm of loglaw] (exponential) {$E=10^{11.8+1.5m}$};
+\draw[-{Stealth[length=2mm]},MPSecondary,line width=0.9pt]
+  (loglaw.east) -- (exponential.west);
+\end{tikzpicture}}\par
+
+در این رابطه، $E$ انرژی آزادشده برحسب \lr{Erg} است.
+
+\begin{example}
+در کشور شیلی، زمین‌لرزه‌ای به بزرگی $6$ ریشتر اتفاق افتاده است. انرژی آزادشده از این زمین‌لرزه چند ارگ است؟
+\end{example}
+
+\begin{example}
+محققین، انرژی آزادشده از انفجار یک میلیارد تن مادۀ انفجاری \lr{TNT} را برابر $10^{23.8}$ ارگ محاسبه کرده‌اند. یک زمین‌لرزه با چه بزرگی می‌تواند این انرژی را آزاد کند؟
+\end{example}
+
+\begin{remark}[توجه]
+\[
+\begin{aligned}
+\log E_1 &= 11.8+1.5m_1,\\
+\log E_2 &= 11.8+1.5m_2
+\end{aligned}
+\quad \Longrightarrow
+\qquad\qquad\qquad\qquad
+\Longrightarrow \quad
+\frac{E_2}{E_1}=10^{1.5(m_2-m_1)}
+\]
+\end{remark}
+
+\begin{example}
+اگر بزرگی زمین‌لرزه $1$ ریشتر بیشتر شود، انرژی آزادشده تقریباً چه تغییری می‌کند؟
+
+\begin{tasks}(2)
+\task $1.5$ برابر می‌شود.
+\task $1.5$ واحد بیشتر می‌شود.
+\task $31$ برابر می‌شود.
+\task $31$ واحد بیشتر می‌شود.
+\end{tasks}
+\end{example}
+
+\begin{example}
+شدت دو زمین‌لرزه در مقیاس ریشتر به اندازۀ $0.6$ اختلاف دارند. انرژی زمین‌لرزۀ قوی‌تر چند برابر زمین‌لرزۀ ضعیف‌تر است؟ $(\log 2=0.3)$
+
+\begin{tasks}(2)
+\task $4$
+\task $9$
+\task $8$
+\task $6$
+\end{tasks}
+\end{example}
+
+\begin{remark}[توجه]
+اگر کمیتی پس از $n$ واحد زمان $m$ برابر شود، مقدار این کمیت در مدت زمان $t$ برابر است با:
+\[
+f(t)=A\times m^{\frac{t}{n}}
+\qquad (A:\text{مقدار اولیه})
+\]
+\end{remark}
+
+\begin{example}
+در شرایط ایده‌آل، تعداد باکتری خاص هر سه ساعت $2$ برابر می‌شود. اگر در ابتدا $1000$ باکتری موجود باشد:
+\begin{enumerate}[label=\alph*\rl{)},itemsep=0.2\baselineskip,topsep=0.2\baselineskip,parsep=0pt]
+\item رابطه‌ای بیابید که تعداد باکتری‌ها را بعد از $t$ ساعت به ما بدهد.
+\item تعداد باکتری‌ها را بعد از $15$ ساعت بیابید.
+\item بعد از چند ساعت تعداد باکتری‌ها $100\,000$ تا می‌شود؟ $(\log 2=0.3)$
+\end{enumerate}
+\end{example}

@@ -1,0 +1,87 @@
+\begin{moreactivities}
+\item زلزله‌ای به شدت 7 ریشتر، چند برابر زلزله‌ای به شدت 5 ریشتر، انرژی آزاد می‌کند؟
+\begin{tasks}(2)
+\task 100
+\task 200
+\task 1000
+\task 2000
+\end{tasks}
+
+\item جمعیت نوعی باکتری بصورت $f(t)=1000\times 4^{2t}$ در زمان $t$ ساعت پس از شروع کشت بدست می‌آید، کدام درست است؟
+\begin{tasks}(1)
+\task جمعیت این باکتری‌ها در هر دو ساعت 4 برابر می‌شود.
+\task جمعیت این باکتری‌ها در هر ساعت 4 برابر می‌شود.
+\task جمعیت این باکتری‌ها در هر نیم ساعت 8 برابر می‌شود.
+\task جمعیت این باکتری‌ها در هر 15 دقیقه 2 برابر می‌شود.
+\end{tasks}
+
+\item انرژی یک زلزله $25\sqrt{5}$ برابر زلزلۀ دیگر است. اگر $\log2=0.3$ بگیریم، دو زلزله چند ریشتر اختلاف دارند؟
+\begin{tasks}(2)
+\task $\dfrac{3}{5}$
+\task $\dfrac{5}{3}$
+\task $\dfrac{7}{6}$
+\task $\dfrac{6}{7}$
+\end{tasks}
+
+\item اگر جمعیت به طور نمایی و با ضریب $0.02$ در سال رشد کند، پس از چند سال این جمعیت $3.1$ برابر می‌شود؟
+\par\hfill($\log_{10}^{1.02}=0.0086$ و $\log_{10}^{3.1}=0.4902$)
+\begin{tasks}(2)
+\task 55
+\task 56
+\task 57
+\task 58
+\end{tasks}
+
+\item نمودار مقدار انرژی آزاد شده در زلزله‌ای به شدت $x$ ریشتر کدام است؟
+\begin{tasks}(4)
+\task \tikz[x=6.8mm,y=6.8mm,line cap=round,line join=round,>=stealth,baseline={(current bounding box.center)}]{
+\draw[MPSecondary,->,line width=0.9pt] (-.2,0) -- (2.8,0) node[right] {$x$};
+\draw[MPSecondary,->,line width=0.9pt] (0,-.2) -- (0,2.8) node[left] {$E$};
+\draw[color=MPPrimary,thick,domain=1:14,samples=80] plot ({0.2*(\x-1)},{ln(\x)});
+\draw[color=MPPrimary,thick,fill=white] (0,0) circle (0.1);
+}
+\task \tikz[x=6.8mm,y=6.8mm,line cap=round,line join=round,>=stealth,baseline={(current bounding box.center)}]{
+\draw[MPSecondary,->,line width=0.9pt] (-.2,0) -- (2.8,0) node[right] {$x$};
+\draw[MPSecondary,->,line width=0.9pt] (0,-.2) -- (0,2.8) node[left] {$E$};
+\draw[color=MPPrimary,thick,domain=0:5,samples=80] plot ({(0.5*\x)},{0.018*(exp(\x)-1)});
+\draw[color=MPPrimary,thick,fill=white] (0,0) circle (0.1);
+}
+\task \tikz[x=6.8mm,y=6.8mm,line cap=round,line join=round,>=stealth,baseline={(current bounding box.center)}]{
+\draw[MPSecondary,->,line width=0.9pt] (-.2,0) -- (2.8,0) node[right] {$x$};
+\draw[MPSecondary,->,line width=0.9pt] (0,-.2) -- (0,2.8) node[left] {$E$};
+\draw[color=MPPrimary,thick,domain=0:4.5,samples=80] plot ({\x*0.5},{0.018*(exp(\x)-1)+1});
+\draw[color=MPPrimary,thick,fill=white] (0,1) circle (0.1);
+}
+\task \tikz[x=6.8mm,y=6.8mm,line cap=round,line join=round,>=stealth,baseline={(current bounding box.center)}]{
+\draw[MPSecondary,->,line width=0.9pt] (-.2,0) -- (2.8,0) node[right] {$x$};
+\draw[MPSecondary,->,line width=0.9pt] (0,-.2) -- (0,2.8) node[left] {$E$};
+\draw[color=MPPrimary,thick,domain=0:2.5,samples=80] plot ({\x},{0.5*\x+1});
+\draw[color=MPPrimary,thick,fill=white] (0,1) circle (0.1);
+}
+\end{tasks}
+
+\item نیمه عمر یک نوع مادۀ هسته‌ای $M$ حدود 50 سال است. پس از چند سال از نمونه‌ای از $M$ که جرم 32 گرم دارد، 4 میلی گرم باقی می‌ماند؟
+\begin{tasks}(2)
+\task 100
+\task 150
+\task 200
+\task 250
+\end{tasks}
+
+\item بعد از 200 سال، $\dfrac{15}{16}$ جرم اولیۀ یک ماده از بین  می‌رود. نیمه عمر ماده چقدر است؟
+\begin{tasks}(2)
+\task 20
+\task 25
+\task 50
+\task 100
+\end{tasks}
+
+\item نیمه عمر یک نوع ماده حدود 20 سال است. اگر جرم این ماده در ابتدا 192 میلی گرم باشد، پس از چند سال 180 میلی گرم ماده از بین می‌رود؟
+\begin{tasks}(2)
+\task 60
+\task 80
+\task 100
+\task 120
+\end{tasks}
+
+\end{moreactivities}
