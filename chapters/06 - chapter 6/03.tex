@@ -176,3 +176,145 @@
 \end{minipage}
 \end{minipage}
 
+
+\begin{example}
+    اگر تابع $f$ در نقطۀ $x=1$ حد داشته باشد و
+    $\displaystyle \lim_{x\to 1}\frac{2f(x)-1}{f(x)+1}=1$،
+    آنگاه $\displaystyle \lim_{x\to 1}f(x)$ کدام است؟
+    \begin{tasks}(2)
+        \task $-3$
+        \task $-2$
+        \task $2$
+        \task $3$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    اگر توابع $f$ و $g$ در $x=1$ حد داشته باشند و
+    $\displaystyle \lim_{x\to 1}(f-3g)(x)=5$،
+    $\displaystyle \lim_{x\to 1}(2f+g)(x)=3$،
+    حاصل $\displaystyle \lim_{x\to 1}\left(\frac{f}{g}\right)(x)$ کدام است؟
+    \begin{tasks}(2)
+        \task $-2$
+        \task $2$
+        \task $3$
+        \task $-3$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    در تابع $\displaystyle f(x)=\begin{cases}
+        -1 & x\notin\mathbb{Z}\\
+        0 & x\in\mathbb{Z}
+    \end{cases}$، حاصل عبارت زیر را بدست آورید.
+
+    \hfill\(\displaystyle \lim_{x\to 0^+}f(x)+\lim_{x\to\left(\frac{1}{2}\right)^-}f(x)\)
+\end{example}
+
+\begin{remark}
+    اگر نمودار تابع $y=f(x)$ تابعی دو ضابطه‌ای به فرم
+    $\displaystyle f(x)=\begin{cases}
+        g(x) & x\ge a\\
+        h(x) & x<a
+    \end{cases}$
+    باشد، برای محاسبۀ حد راست در $x=a$ از ضابطۀ بالایی و برای محاسبۀ حد چپ در $x=a$ از ضابطۀ پایینی استفاده می‌کنیم.
+\end{remark}
+
+\begin{example}
+    تابع $\displaystyle f(x)=\begin{cases}
+        x^2+2x & x\ge 1\\
+        -3x+5 & x<1
+    \end{cases}$ را در نظر می‌گیریم، مطلوبست:
+    \begin{LTR}
+        \noindent
+        \begin{minipage}[t]{0.43\textwidth}
+            \begin{enumerate}[label=\alph*\lr{)},itemsep=0.9\baselineskip]
+                \item $\displaystyle \lim_{x\to 1^-}f(x)$
+                \item $\displaystyle \lim_{x\to 0}f(x)$
+                \item $\displaystyle \lim_{x\to -\frac{1}{3}}f(x)$
+            \end{enumerate}
+        \end{minipage}\hfill
+        \begin{minipage}[t]{0.40\textwidth}
+            \begin{enumerate}[label=\alph*\lr{)},start=4,itemsep=0.9\baselineskip]
+                \item $f(1)$
+                \item $\displaystyle \lim_{x\to 1}f(x)$
+            \end{enumerate}
+        \end{minipage}
+    \end{LTR}
+\end{example}
+
+\begin{example}
+    اگر $\displaystyle f(x)=\begin{cases}
+        ax-1 & x<1\\
+        x^2+2a & x\ge 1
+    \end{cases}$ و
+    $\displaystyle \lim_{x\to 1^+}f(x)-\lim_{x\to 1^-}f(x)=-1$ باشد، مقدار $a$ را بیابید.
+\end{example}
+
+\begin{example}
+    اگر $\displaystyle f(x)=\begin{cases}
+        \cos x-2 & x>0\\
+        \log(x+1)+a & x\le 0
+    \end{cases}$ و
+    $\displaystyle \lim_{x\to 0^+}f(x)-\lim_{x\to 0^-}f(x)=-1$ باشد، $a$ کدام است؟
+    \begin{tasks}(4)
+        \task $-1$
+        \task $0$
+        \task $1$
+        \task $2$
+    \end{tasks}
+\end{example}
+
+\begin{remark}
+در محاسبۀ حد توابعی که شامل جزء صحیح هستند، ابتدا باید جزء صحیح را برداریم.
+\end{remark}
+
+\begin{example}
+  \(\displaystyle
+    \lim_{x\to 1^+}\frac{\left[x\right]}{x^2+x}=
+  \)
+\end{example}
+
+\begin{remark}
+    تابع $y=\left[x\right]$ در نقاط $x=x_0\in\mathbb{Z}$ حد ندارد.
+
+    اگر در عبارت جزء صحیح عامل صفرکنندۀ $(x-a)$ باشد، به‌طوری‌که $a\in\mathbb{Z}$ وجود داشته باشد، تابع
+    $y=(x-a)\left[x\right]$ در $x=a$ حد خواهد داشت.
+\end{remark}
+
+\begin{example}
+  حدهای زیر را به‌دست آورید.
+  \begin{LTR}
+    \begin{enumerate}[itemsep=0.35\baselineskip,topsep=0pt,label=\alph*\lr{)}]
+      \item $\displaystyle \lim_{x\to 2}\left[x\right]$
+      \item $\displaystyle \lim_{x\to\sqrt{2}}\left[x\right]$
+      \item $\displaystyle \lim_{x\to 1}(x-1)\left[x\right]$
+      \item $\displaystyle \lim_{x\to\pi^-}\left(\left[\sin x\right]-\left[\cos x\right]\right)$
+      \item $\displaystyle \lim_{x\to\left(-\frac{1}{5}\right)^-}\left[\frac{1}{x}\right]$
+      \item $\displaystyle \lim_{x\to\left(-\frac{1}{3}\right)^-}\left(x\left[x\right]+\left[\frac{x}{3}\right]-\left[3 x\right]\right)$
+      \item $\displaystyle \lim_{x\to 4^-}\left(x-\left[x\right]+\sin\frac{\pi\left[x\right]}{2}\right)$
+    \end{enumerate}
+  \end{LTR}
+\end{example}
+
+\begin{example}
+    حد چپ عبارت
+    $\left[\sin x\right]+\left[\sin^2 x\right]+\cdots+\left[\sin^{20}x\right]$
+    در نقطه‌ای به طول صفر کدام است؟
+    \begin{tasks}(4)
+        \task $-10$
+        \task $-11$
+        \task $0$
+        \task $-19$
+    \end{tasks}
+\end{example}
+
+\begin{example}
+    $\displaystyle \lim_{x\to\left(\frac{\pi}{2}\right)^-}\left[\frac{5}{\sin7x}\right]$ کدام است؟
+    \begin{tasks}(4)
+        \task $-4$
+        \task $-5$
+        \task $-6$
+        \task $-10$
+    \end{tasks}
+\end{example}
