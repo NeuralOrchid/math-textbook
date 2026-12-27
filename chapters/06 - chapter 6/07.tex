@@ -1,0 +1,115 @@
+\begin{remark}[تعریف]
+\begin{enumerate}[label=\protect\circled{\arabic*},itemsep=0.25\baselineskip,topsep=0.15\baselineskip]
+    \item تابع $f$ روی بازه $(a,b)$ پیوسته است هرگاه در هر نقطه آن بازه پیوسته باشد.
+    \item تابع $f$ در بازه $[a,b)$ پیوسته است هرگاه در $(a,b)$ پیوسته باشد و در $a$ پیوسته راست باشد.
+    \item تابع $f$ در بازه $(a,b]$ پیوسته است هرگاه در $(a,b)$ پیوسته باشد و در $b$ پیوسته چپ باشد.
+    \item تابع $f$ در بازه $[a,b]$ پیوسته است هرگاه در $(a,b)$ پیوسته باشد و در $a$ پیوسته راست و در $b$ پیوسته چپ باشد.
+\end{enumerate}
+\end{remark}
+
+
+\begin{remark}[مثلاً]
+تابع $y=\sqrt{x+1}$،
+\tikz[x=0.684cm,y=0.563cm,line cap=round,line join=round,>=Stealth,every node/.style={inner sep=1pt},
+baseline={(current bounding box.center)}]{
+\draw[MPPrimary,->,line width=0.9pt] (-1.35,0)--(2.55,0);
+\draw[MPPrimary,->,line width=0.9pt] (0,-0.45)--(0,2.35);
+\draw[MPPrimary,line width=1.15pt,domain=-1:2.15,samples=60] plot (\x,{sqrt(\x+1)});
+\node[below=2pt] at (-1,0) {$-1$};}
+در بازه $(-1,+\infty)$ پیوسته بوده و در $x=-1$ پیوسته راست می‌باشد. لذا این تابع در بازه $[-1,+\infty)$ پیوسته است.
+(البته اگر تابع را در $\mathbb{R}$ بررسی کنیم، در $x=-1$ پیوسته نیست.)
+\end{remark}
+
+
+\begin{example}
+تابع $f(x)=\left[x\right]$ روی بازه $[a,3)$ پیوسته است. کمترین مقدار $a$ کدام است؟
+\begin{tasks}(4)
+    \task $-1$
+    \task صفر
+    \task $1$
+    \task $2$
+\end{tasks}
+\end{example}
+
+\begin{example}
+تابع $f(x)=\left[x^2\right]$ روی بازه $[2,2+k)$ پیوسته است. بیشترین مقدار $k$ کدام است؟
+\begin{tasks}(4)
+    \task $\sqrt{5}$
+    \task $\sqrt{5}-2$
+    \task $1$
+    \task $2-\sqrt{3}$
+\end{tasks}
+\end{example}
+
+\begin{remark}[توجه]
+تابع $f(x)=\left[x\right]$ اگر
+پشت جزء صحیح عامل صفر کننده به ازای $x=a\in\mathbb{Z}$ داشته باشد
+در $x=a$ پیوسته خواهد بود.
+\end{remark}
+
+\begin{remark}[مثلاً]
+    \hfill
+    $\displaystyle f(x)=(x-1)\left[x\right]$
+    \qquad
+    $\displaystyle f(x)=\sin\pi x\left[x\right]$
+\end{remark}
+
+\begin{example}
+اگر تابع $f(x)=(x^2-mx+n)\left[x\right]$ در نقاط $x=2$ و $x=-1$ پیوسته باشد، حاصل $m+2n$ کدام است؟
+\begin{tasks}(2)
+    \task $-4$
+    \task $-3$
+    \task $-2$
+    \task $-1$
+\end{tasks}
+\end{example}
+
+\begin{example}
+نمودار تابع $f$ با دامنۀ $[-6,6]$ در شکل زیر رسم شده است. تابع $g$ با ضابطه
+$\displaystyle g(x)=\frac{x-4}{f(x)-1}$ در چند نقطه ناپیوسته است؟
+
+\begin{minipage}[c]{0.34\textwidth}
+\begin{tasks}(2)
+    \task $2$
+    \task $3$
+    \task $5$
+    \task $7$
+\end{tasks}
+\end{minipage}\hfill\begin{minipage}[c]{0.60\textwidth}
+\centering
+\begin{tikzpicture}[x=0.762cm,y=0.533cm,line cap=round,line join=round,>=Stealth,every node/.style={inner sep=1pt}]
+    \draw[MPPrimary,->,line width=0.9pt] (-4.5,0)--(4.55,0);
+    \draw[MPPrimary,->,line width=0.9pt] (0,-0.75)--(0,3.4) node[above left] {$y$};
+
+    \draw[MPSecondary,densely dotted,line width=0.75pt] (-4,3)--(4,3);
+    \draw[MPSecondary,densely dotted,line width=0.75pt] (-4,0)--(-4,3);
+    \draw[MPSecondary,densely dotted,line width=0.75pt] (4,0)--(4,3);
+    \draw[MPSecondary,densely dotted,line width=0.75pt] (-1,0)--(-1,1);
+    \draw[MPSecondary,densely dotted,line width=0.75pt] (-1,1)--(0,1);
+    \draw[MPSecondary,densely dotted,line width=0.75pt] (0,2)--(2,2);
+    \draw[MPSecondary,densely dotted,line width=0.75pt] (2,0)--(2,2);
+
+    \draw[MPPrimary,line width=1.15pt]
+        (-4,3)
+        .. controls (-3.35,1.9) and (-2.75,0.1) .. (-2,0)
+        .. controls (-1.65,-0.02) and (-1.55,0.92) .. (-1,1)
+        .. controls (-0.65,1.02) and (-0.52,0.12) .. (0,-0.48)
+        .. controls (0.68,-0.72) and (1.28,-0.43) .. (1.68,0)
+        .. controls (1.82,0.42) and (1.87,1.82) .. (2,2)
+        .. controls (2.28,2.15) and (2.48,0.12) .. (3,0)
+        .. controls (3.42,0.08) and (3.75,1.78) .. (4,3);
+
+    \fill[MPPrimary] (-4,3) circle (2.2pt);
+    \fill[MPPrimary] (4,3) circle (2.2pt);
+
+    \foreach \x/\r in {-4/-6,-2/-3,-1/-2,2/2,3/4,4/6}{
+        \draw[MPPrimary,line width=0.65pt] (\x,0.07)--(\x,-0.07);
+        \node[below=2pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (\x,0) {$\r$};
+    }
+    \foreach \y in {1,2,3}{
+        \draw[MPPrimary,line width=0.65pt] (0.07,\y)--(-0.07,\y);
+        \node[left=2pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (0,\y) {$\y$};
+    }
+\end{tikzpicture}
+\end{minipage}
+\end{example}
