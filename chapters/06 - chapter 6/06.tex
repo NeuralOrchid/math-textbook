@@ -212,3 +212,119 @@ $\displaystyle \lim_{x\to a} f(x)=f(a)$
     \hfill
     $\displaystyle f(x)=\begin{cases} x^2+ax+b, & x>1,\\ 4x+b, & x<1,\\ 5, & x=1. \end{cases}$
 \end{example}
+
+\begin{example}
+به ازای کدام مقدار $a$، تابع $ f(x)=\begin{cases}
+3x+\dfrac{|2x|}{x}, & x\ne 0,\\[2pt]
+a-3, & x=0.
+\end{cases}$ در نقطهٔ $x=0$ پیوستگی چپ دارد؟
+
+\end{example}
+
+\begin{example}
+به ازای کدام مقدار $a$، تابع
+$
+ f(x)=\begin{cases}
+ \sin\left(\dfrac{\pi}{x^2}\right), & 1<x\le 4,\\[2pt]
+ a+\cos\left(\dfrac{\pi x}{4}\right), & x>4.
+ \end{cases}
+$
+بر روی مجموعهٔ اعداد حقیقی بزرگتر از $1$ پیوسته است؟
+
+\begin{tasks}(2)
+  \task $-\dfrac{1}{2}$
+  \task $-\dfrac{1}{4}$
+  \task $\dfrac{1}{2}$
+  \task $\dfrac{1}{4}$
+\end{tasks}
+\end{example}
+
+\begin{remark}[توجه]
+تابع $f(x)=[x]$ در نقطه‌های صحیح پیوسته نیست و در بقیهٔ نقطه‌ها پیوسته است.
+\end{remark}
+
+\begin{minipage}[t]{0.66\textwidth}
+\begin{example}
+تابع $f(x)=\left[\dfrac{\sqrt{x}}{4}\right]$ در کدام نقطه پیوسته نیست؟
+\begin{tasks}(2)
+  \task $x=1$
+  \task $x=4$
+  \task $x=9$
+  \task $x=16$
+\end{tasks}
+\end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}{0.30\textwidth}
+\centering
+\begin{tikzpicture}[
+    x=0.78cm,
+    y=0.78cm,
+    line cap=round,
+    line join=round,
+    >=stealth,
+    axis/.style={->,color=MPPrimary,line width=0.9pt},
+    graph/.style={color=MPSecondary,line width=1.35pt}
+]
+\draw[axis] (-0.95,0)--(3.35,0);
+\draw[axis] (0,-1.35)--(0,2.45);
+\draw[dotted,color=MPPrimary,line width=0.8pt] (0.98,0)--(0.98,1.07);
+\draw[dotted,color=MPPrimary,line width=0.8pt] (1.99,0)--(1.99,2.0);
+\draw[graph] (0,0)--(0.98,0);
+\draw[graph] (0.98,1.07)--(1.99,1.07);
+\draw[graph] (1.99,2.0)--(3.0,2.0);
+\fill[color=MPSecondary] (0,0) circle (2.1pt);
+\fill[color=MPSecondary] (0.98,1.07) circle (2.1pt);
+\fill[color=MPSecondary] (1.99,2.0) circle (2.1pt);
+\draw[color=MPSecondary,fill=MPBackground,line width=1pt] (0.98,0) circle (2.5pt);
+\draw[color=MPSecondary,fill=MPBackground,line width=1pt] (1.99,1.07) circle (2.5pt);
+\draw[color=MPSecondary,fill=MPBackground,line width=1pt] (3.0,2.0) circle (2.5pt);
+\end{tikzpicture}
+\end{minipage}%
+
+\begin{example}
+تابع $f(x)=[-x^2]$ در نقطهٔ $x=3$ چه وضعی دارد؟
+
+\begin{tasks}(2)
+  \task از چپ ناپیوسته و از راست پیوسته است.
+  \task از چپ پیوسته و از راست ناپیوسته است.
+  \task از چپ و از راست پیوسته است.
+  \task از چپ و از راست ناپیوسته است.
+\end{tasks}
+\end{example}
+
+\begin{example}
+تابع
+$
+ f(x)=\begin{cases}
+ \dfrac{|x|}{x}[x], & x\ne 0,\\[2pt]
+ 0, & x=0.
+ \end{cases}
+$
+از نظر پیوستگی در $x=0$ چگونه است؟
+
+\begin{tasks}(2)
+  \task پیوسته است.
+  \task فقط از چپ پیوسته است.
+  \task فقط از راست پیوسته است.
+  \task از چپ و از راست ناپیوسته است.
+\end{tasks}
+\end{example}
+
+\begin{example}
+تابع
+$
+ f(x)=\begin{cases}
+ [x]+[-x], & x\notin\mathbb{Z},\\[2pt]
+ a, & x\in\mathbb{Z}.
+ \end{cases}
+$
+با کدام مقدار $a$ روی مجموعهٔ اعداد حقیقی پیوسته است؟
+
+\begin{tasks}(2)
+  \task $-1$
+  \task $1$
+  \task صفر
+  \task همواره ناپیوسته است.
+\end{tasks}
+\end{example}
