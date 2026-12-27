@@ -1,0 +1,167 @@
+\begin{example}
+حدهای زیر ا بدست آورید.
+
+\begin{LTR}
+\begin{enumerate}[label=\arabic*\lr{)},itemsep=1.25\baselineskip,topsep=0pt,parsep=0pt]
+\item $\displaystyle \lim_{x\to 0}\frac{1-\cos x}{ \sin^2x } = $
+\item $\displaystyle \lim_{x\to \pi}\frac{ 1+\cos x }{ 1 + \cos^3x } = $
+\item $\displaystyle \lim_{x\to 0^-}\frac{ 1-|\cos x| }{ |\sin x| \sin x } = $
+\item $\displaystyle \lim_{x\to \frac{\pi}{4}}\frac{ 1-\cot^2x }{ \cos x - \sin x } = $
+\item $\displaystyle \lim_{x\to (\frac{3\pi}{4})^-}\frac{ 1 + \cot x }{ 1 + \tan x } = $
+\item $\displaystyle \lim_{x\to \frac{\pi}{4}}\frac{ 1 - 2\sin x \cos x }{ (1-\tan x)^2 } = $
+\item $\displaystyle \lim_{x\to 0}\frac{ \sqrt{1+\sin x} - \sqrt{1-\sin x} }{ \tan x } = $
+\end{enumerate}
+\end{LTR}
+\end{example}
+
+\begin{example}
+  اگر $\displaystyle\lim_{x\to0}\frac{\sqrt{4x+b}-2}{x}=a$ باشد که در آن $a$ عددی حقیقی و مخالف صفر است، حاصل $\dfrac{b}{a}$ کدام است؟
+  \begin{tasks}(2)
+  \task 1
+  \task 4
+  \task $-1$
+  \task $-4$
+  \end{tasks}
+\end{example}
+
+\begin{example}
+  اگر
+  $\displaystyle \lim_{x\to-1}\frac{4x^2+mx-2}{x^2+6x+5}=n$
+  و $n\in \mathbb{R}$ باشد، $m-n$ کدام است؟
+  \begin{tasks}(2)
+  \task $\dfrac{1}{2}$
+  \task 2
+  \task $\dfrac{7}{2}$
+  \task $-\dfrac{3}{2}$
+  \end{tasks}
+\end{example}
+
+\begin{example}
+اگر $f(x)=x^3+x$ باشد، حاصل $\displaystyle\lim_{x\to2} f^{-1}(x)$ کدام است؟
+\begin{tasks}(2)
+\task $10$
+\task $1$
+\task $-1$
+\task $\dfrac{1}{10}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر حد $\displaystyle f(x)=\frac{x+1-\sqrt{4x+1}}{2x^3+ax-4}$ وقتی $x\to2$ عدد غیر صفر باشد، $\displaystyle\lim_{x\to6}f(x)$ کدام است؟
+\begin{tasks}(2)
+\task $\dfrac{1}{196}$
+\task $\dfrac{1}{98}$
+\task $\dfrac{1}{48}$
+\task $\dfrac{1}{96}$
+\end{tasks}
+\end{example}
+
+\begin{minipage}[t]{.76\textwidth}
+\begin{example}
+نمودار تابع با ضابطۀ $y=\dfrac{x^2+bx+c}{x-1}$ به صورت زیر است، $b+c$ کدام است؟
+\begin{tasks}(2)
+\task صفر
+\task $-1$
+\task $2$
+\task $-2$
+\end{tasks}
+\end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.19\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.60,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+  \draw[->,color=MPPrimary,line width=0.9pt] (-2.4,0)--(2.5,0) node[right] {$x$};
+  \draw[->,color=MPPrimary,line width=0.9pt] (0,-1.24)--(0,2.5) node[above] {$y$};
+  \draw[color=MPSecondary,line width=1.15pt,domain=-1.4:1.5,samples=100,smooth]
+    plot (\x,{\x+1});
+
+  \draw[dotted,color=MPPrimary,line width=0.7pt] (1,2)--(0,2) node[left=1pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] {$2$};
+  \draw[dotted,color=MPPrimary,line width=0.7pt] (1,2)--(1,0) node[below=1pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] {$a$};
+
+  \draw[color=MPSecondary,thick,fill=white] (1,2) circle (0.1);
+\end{tikzpicture}
+\end{minipage}
+
+\begin{minipage}[t]{.76\textwidth}
+\begin{example}
+شکل زیر نمودار تابع با ضابطۀ $y=\dfrac{x^2+bx+c}{x-1}$ است، دوتایی مرتب $(a,b)$ کدام است؟
+\begin{tasks}(2)
+\task $(0,-4)$
+\task $(-4,0)$
+\task $(-4,1)$
+\task $(4,0)$
+\end{tasks}
+\end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.19\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.60,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+  \draw[->,color=MPPrimary,line width=0.9pt] (-2.4,0)--(2.5,0) node[right] {$x$};
+  \draw[->,color=MPPrimary,line width=0.9pt] (0,-1.24)--(0,3.64) node[above] {$y$};
+  \draw[color=MPSecondary,line width=1.15pt,domain=-2.2:2.2,samples=100,smooth]
+    plot (\x-1,{0.667*(\x*\x-1)});
+
+  \draw[dotted,color=MPPrimary,line width=0.7pt] (1,2)--(1,0) node[below=1pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] {$1$};
+
+  \draw[color=MPSecondary,thick,fill=white] (1,2) circle (0.1);
+\end{tikzpicture}
+\end{minipage}
+
+\begin{example}
+  حاصل $\displaystyle \lim_{x\to0} ([x]+[-x])\frac{1-\cos^3 x}{\sin^2 x}$ کدام است؟
+
+  \begin{tasks}(2)
+    \task $-\dfrac{1}{2}$
+    \task $-\dfrac{3}{2}$
+    \task $-1$
+    \task وجود ندارد
+  \end{tasks}
+\end{example}
+
+\begin{minipage}[t]{.76\textwidth}
+\begin{example}
+  نمودار تابع $f$ در شکل مقابل رسم شده است. مقدار $\displaystyle \lim_{x\to-2}\dfrac{f^3(x)-64}{f(x)-4}$ کدام است؟
+
+  \begin{tasks}(2)
+    \task $16$
+    \task $32$
+    \task $48$
+    \task $64$
+  \end{tasks}
+\end{example}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{.19\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.90,line cap=round,line join=round,>=stealth,
+baseline={(current bounding box.north)}]
+  \draw[->,color=MPPrimary,line width=0.9pt] (-2.4,0)--(2.5,0) node[above] {$x$};
+  \draw[->,color=MPPrimary,line width=0.9pt] (0,-1.24)--(0,2.5) node[left] {$y$};
+
+
+  \draw[color=MPSecondary,line width=1.15pt,smooth] (-2.3,-0.5)
+    .. controls (-2,1.5) and (-1.5,2)
+    .. (-1,2)
+    .. controls (-0.5,2) and (-0.26,1.67)
+    .. (0,1)
+    .. controls (0.15,0.45) and (0.54,0.13)
+    .. (1,0)
+    .. controls (1.67,-0.13) and (2.04,-0.55)
+    .. (2.15,-0.83);
+
+
+  \draw[dotted,color=MPPrimary,line width=0.7pt] (-1,2)--(0,2);
+  \draw[dotted,color=MPPrimary,line width=0.7pt] (-1,2)--(-1,0);
+  \node[below=1pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (1,0) {$2$};
+  \node[below=1pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (-1,0) {$-2$};
+  \node[right=1pt,fill=MPBackground,inner sep=1pt,text=MPTextMuted] at (0,2) {$4$};
+  \node[right=1pt,inner sep=1pt,text=MPTextMuted] at (0,1) {$2$};
+  \draw[color=MPSecondary,thick,fill=MPSecondary] (-1,2) circle (0.05);
+  \draw[color=MPSecondary,thick,fill=MPSecondary] (1,0) circle (0.05);
+  \draw[color=MPSecondary,thick,fill=MPSecondary] (0,1) circle (0.05);
+\end{tikzpicture}
+\end{minipage}
