@@ -1,10 +1,127 @@
 \section{احتمال}
 
-% here
+اگر $A$ یک پیشامد تصادفی از فضای نمونه‌ای $S$ باشد، آنگاه احتمال پیشامد $A$ را که با نماد $P(A)$ نمایش می‌دهیم، به صورت زیر محاسبه می‌کنیم:
+\[
+P(A)=\frac{n(A)}{n(S)}
+\]
 
-% first example can have:
-% \hfill{\small\color{MPSecondary}(کنکور سراسری 1394)}
+\begin{remark}
+\begin{LTR}
+    \begin{enumerate}[label=\alph*\lr{)}]
+        \item $0\leq P(A)\leq 1$
+        \item $P(A')=1-P(A)$
+        \item $P(A\cup B)=P(A)+P(B)-P(A\cap B)$
+        \item $P(A-B)=P(A)-P(A\cap B)$
+    \end{enumerate}
+\end{LTR}
+\end{remark}
+
+\begin{example}
+در جعبه‌ای $3$ مهره آبی، $2$ مهره سیاه و $5$ مهره قرمز موجود است. اگر دو مهره را از آن بیرون آوریم، با کدام احتمال این دو مهره هم‌رنگ \underline{نیستند}؟
+\hfill{\small\color{MPSecondary}(کنکور سراسری 1394)}
+
+\begin{tasks}(2)
+    \task $\dfrac{28}{45}$
+    \task $\dfrac{29}{45}$
+    \task $\dfrac{31}{45}$
+    \task $\dfrac{32}{45}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+در پرتاب دو تاس، با کدام احتمال هر دو رقم رو شده فرد یا مجموع آن‌ها $7$ است؟
+
+\begin{tasks}(2)
+    \task $\dfrac{4}{9}$
+    \task $\dfrac{5}{12}$
+    \task $\dfrac{11}{24}$
+    \task $\dfrac{1}{4}$
+\end{tasks}
+\end{example}
 
 \section{احتمال شرطی}
 
-% and here
+\begin{example}
+تاسی را پرتاب می‌کنیم. اگر بدانیم عدد فرد ظاهر می‌شود، احتمال آن‌که عدد اول باشد چقدر است؟
+\end{example}
+
+\[
+P(A\mid B)=\frac{n(A\cap B)}{n(B)}
+\qquad\text{یا}\qquad
+P(A\mid B)=\frac{P(A\cap B)}{P(B)}
+\]
+
+\begin{remark}
+در $P(A\mid B)$، پیشامد $B$ نقش فضای نمونه‌ای را بازی می‌کند.
+\end{remark}
+
+\begin{example}
+کارمندان اداره‌ای مطابق جدول زیر توزیع شده‌اند. احتمال آن‌که کارمند مردی تحصیلات دانشگاهی داشته باشد چقدر است؟
+
+\begin{minipage}{0.56\textwidth}
+\begin{tasks}(2)
+    \task $\dfrac{1}{7}$
+    \task $\dfrac{1}{13}$
+    \task $\dfrac{3}{5}$
+    \task $\dfrac{5}{39}$
+\end{tasks}
+\end{minipage}%
+\hfill
+\begin{minipage}{0.38\textwidth}
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\parbox{4.5cm}{\centering} & زن & مرد \\
+\hline
+\parbox{4.5cm}{\centering تحصیلات دانشگاهی} & $10$ & $15$ \\
+\hline
+\parbox{4.5cm}{\centering تحصیلات کمتر از دانشگاهی} & $80$ & $90$ \\
+\hline
+\end{tabular}
+\end{minipage}
+\end{example}
+
+
+\begin{example}
+دو تاس را پرتاب می‌کنیم. اگر بدانیم مجموع اعداد ظاهرشده $8$ است، احتمال آن‌که هر دو فرد آمده باشند چقدر است؟
+
+\begin{tasks}(2)
+    \task $\dfrac{2}{3}$
+    \task $\dfrac{2}{5}$
+    \task $\dfrac{2}{7}$
+    \task $\dfrac{2}{9}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+در پرتاب دو تاس اگر حداقل یکی از تاس‌ها $5$ ظاهر شود، احتمال آن‌که دو تاس اعداد متوالی را نشان دهند چقدر است؟
+
+\begin{tasks}(2)
+    \task $\dfrac{1}{3}$
+    \task $\dfrac{1}{9}$
+    \task $\dfrac{1}{8}$
+    \task $\dfrac{4}{11}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+در یک خانوادهٔ $4$ فرزندی، اگر خانواده حداقل دو پسر داشته باشد، احتمال آن‌که تعداد فرزندان پسر و دختر برابر باشد چقدر است؟
+
+\begin{tasks}(2)
+    \task $\dfrac{3}{5}$
+    \task $\dfrac{3}{8}$
+    \task $\dfrac{6}{11}$
+    \task $\dfrac{1}{2}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+پنج گوی سفید و پنج گوی سیاه با شماره‌های $1$ تا $5$ را در کیسه‌ای می‌ریزیم و به تصادف دو گوی انتخاب می‌کنیم. اگر مجموع اعداد ظاهرشده $6$ باشد، با کدام احتمال گوی‌ها هم‌رنگ هستند؟
+
+\begin{tasks}(2)
+    \task $\dfrac{2}{5}$
+    \task $\dfrac{4}{9}$
+    \task $\dfrac{1}{3}$
+    \task $\dfrac{5}{9}$
+\end{tasks}
+\end{example}

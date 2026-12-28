@@ -1,0 +1,161 @@
+\section{پیشامدهای مستقل}
+
+دو پیشامد $A$ و $B$ را مستقل گویند هرگاه، اطلاع از وقوع $B$، شانس وقوع $A$ را تغییر ندهد. به عبارت دیگر:
+\[
+P(A\mid B)=P(A)
+\]
+یعنی:
+\[
+\boxed{P(A\cap B)=P(A)\cdot P(B)}
+\qquad
+\text{(شرط مستقل بودن $A$ و $B$)}
+\]
+
+\begin{example}
+$3$ سکه پشت سر هم پرتاب می‌شوند. اگر دو سکۀ اول و دوم رو بیایند، با چه احتمالی سکۀ سوم نیز رو خواهد بود؟
+\end{example}
+
+\begin{example}
+اگر یک سکه و یک تاس را با هم می‌اندازیم، احتمال اینکه عدد رو شدۀ تاس، عدد اول و سکه «پشت» بیاید، کدام است؟
+\end{example}
+
+\begin{example}
+در فضای نمونه‌ای هم‌شانس $\{a,b,c,d\}$، پیشامد $\{a,c\}$ با کدام پیشامد مستقل است؟
+
+\begin{tasks}(2)
+    \task $\{b,d\}$
+    \task $\{a,d\}$
+    \task $\{a\}$
+    \task $\{a,b,c\}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+دو تاس را پرتاب می‌کنیم. پیشامد آنکه در پرتاب اولین تاس $2$ ظاهر شود، با کدام یک از دو پیشامد زیر مستقل است؟
+
+\begin{enumerate}[label=\alph*\rl{)}]
+    \item پیشامد آنکه مجموع دو تاس $5$ شود.
+    \item پیشامد آنکه مجموع دو تاس $7$ شود.
+\end{enumerate}
+\end{example}
+
+\begin{remark}
+اگر $A$ و $B$ دو پیشامد مستقل باشند، آن‌گاه:
+\[
+P(A\cup B)=P(A)+P(B)-P(A)\cdot P(B)
+\]
+\end{remark}
+
+\begin{example}
+اگر $A$ و $B$ دو پیشامد مستقل باشند و
+$P(A\cup B)=0.8$ و $P(A)=0.5$ باشند، آن‌گاه
+$P(B')$ برابر کدام است؟
+\begin{tasks}(2)
+    \task $0.4$
+    \task $0.5$
+    \task $0.6$
+    \task $0.7$
+\end{tasks}
+\end{example}
+
+\begin{example}
+صفحۀ عقربهٔ $A$ به $4$ قطاع مساوی با شماره‌های $1$ و $2$ و $3$ و $4$ و صفحۀ عقربهٔ $B$ به $5$ قطاع برابر با شماره‌های $1$ و $2$ و $3$ و $4$ و $5$ تقسیم شده است. هر دو عقربه را می‌چرخانیم. با کدام احتمال لااقل یکی از عقربه‌ها روی خانۀ فرد قرار می‌گیرد؟
+\begin{tasks}(2)
+    \task $0.6$
+    \task $0.7$
+    \task $0.8$
+    \task $0.9$
+\end{tasks}
+\end{example}
+
+\begin{remark}
+\begin{enumerate}[label=\alph*\rl{)}]
+    \item اگر $A$ و $B$ مستقل باشند، آن‌گاه $A$ و $B'$، $B$ و $A'$، $A'$ و $B'$ مستقلند.
+    
+    \item اگر پیشامد $A$ با خودش مستقل باشد، آن‌گاه:
+    \qquad\(
+    A=\varnothing \qquad \text{یا} \qquad A=S
+    \)
+    
+    \item اگر دو پیشامد هم مستقل و هم ناسازگار باشند، حداقل یکی تهی است.
+\end{enumerate}
+\end{remark}
+
+\begin{example}
+اگر $P(A\mid B)=P(A)$ باشد، حاصل
+$P(B\mid A')+P(B'\mid A')$ کدام است؟
+\begin{tasks}(2)
+    \task $1$
+    \task $P(A')+P(B)$
+    \task $\dfrac{1}{2}$
+    \task $P(A')$
+\end{tasks}
+\end{example}
+
+\begin{example}
+اگر $A$ و $B$ مستقل باشند، $P(A)=\dfrac{1}{4}$ و
+$P(B)=\dfrac{1}{3}$، حاصل $P(A\cup B')$ کدام است؟
+\begin{tasks}(2)
+    \task $\dfrac{1}{4}$
+    \task $\dfrac{3}{4}$
+    \task $\dfrac{1}{2}$
+    \task $1$
+\end{tasks}
+\end{example}
+
+\begin{example}
+خانوادۀ «الف» دارای $3$ فرزند و خانوادۀ «ب» دارای $4$ فرزند است. احتمال اینکه تعداد فرزندان پسر این دو خانواده برابر باشد، کدام است؟
+
+\begin{tasks}(2)
+    \task $\dfrac{35}{128}$
+    \task $\dfrac{23}{128}$
+    \task $\dfrac{29}{128}$
+    \task $\dfrac{1}{4}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+تیراندازی $\dfrac{1}{3}$ تیرهایش به هدف اصابت می‌کنند. با کدام احتمال سومین تیر او، اولین تیری است که به هدف اصابت خواهد کرد؟
+
+\begin{tasks}(2)
+    \task $\dfrac{12}{27}$
+    \task $\dfrac{8}{27}$
+    \task $\dfrac{4}{27}$
+    \task $\dfrac{6}{27}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+احتمال آنکه افراد $A$ و $B$ و $C$ و $D$ همگی در یک روز از روزهای هفته به دنیا آمده باشند کدام است؟
+
+\begin{tasks}(2)
+    \task $\dfrac{1}{7^3}$
+    \task $\dfrac{1}{7^4}$
+    \task $\dfrac{1}{7}$
+    \task $\dfrac{4}{7}$
+\end{tasks}
+\end{example}
+
+\begin{example}
+در ظرفی $5$ مهره سفید و $3$ مهره سیاه، در ظرف دیگر $4$ مهره سفید و $2$ مهره سیاه موجود است. به تصادف دو مهره از هر ظرف بیرون می‌کشیم. با کدام احتمال $4$ مهره خارج شده هم‌رنگ باشند؟
+
+\hfill{\small\color{MPSecondary}(ریاضی 93)}
+
+\begin{tasks}(2)
+    \task $0.12$
+    \task $0.15$
+    \task $0.18$
+    \task $0.24$
+\end{tasks}
+\end{example}
+
+\begin{example}
+دو تاس را با هم پرتاب می‌کنیم تا برای اولین بار هر دو عدد زوج باشند. با کدام احتمال حداکثر در سه پرتاب، این نتیجه حاصل می‌گردد؟
+
+\begin{tasks}(2)
+    \task $\dfrac{27}{64}$
+    \task $\dfrac{37}{64}$
+    \task $\dfrac{19}{32}$
+    \task $\dfrac{18}{35}$
+\end{tasks}
+\end{example}

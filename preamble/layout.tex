@@ -95,7 +95,8 @@
 % ------------------------------------------
 
 \KOMAoptions{
-    headsepline=1.15pt
+    headsepline=1.15pt,
+    footsepline=1.15pt
 }
 
 % Custom geometric header ornament
@@ -112,12 +113,12 @@
                 line join=round,
                 rounded corners=12pt
             ]
-                (\paperwidth-8.5mm-2pt,0)
-                -- (0.8cm,0)
-                -- (0.8cm,-6cm+2pt);
+                (\paperwidth-6mm-2pt,0)
+                -- (0.6cm,0)
+                -- (0.6cm,-10cm+2pt);
 
-            \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-8.5mm,0) circle (2.1pt);
-            \draw[MPRibbonFrame, line width=1.15pt] (0.8cm,-6cm) circle (2.1pt);
+            \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-6mm,0) circle (2.1pt);
+            \draw[MPRibbonFrame, line width=1.15pt] (0.6cm,-10cm) circle (2.1pt);
         \else
             \draw[
                 MPRibbonFrame,
@@ -125,7 +126,7 @@
                 line cap=round,
                 line join=round,
             ]
-                (8.5mm+2pt,0)
+                (6mm+2pt,0)
                 -- (3.3cm,0);
             
             \node[text=MPRibbonFrame] at (5cm,0) {\rl{ریاضی یازدهم تجربی}};
@@ -138,11 +139,72 @@
                 rounded corners=12pt
             ]
                 (6.7cm,0)
-                -- (\paperwidth-0.8cm,0)
-                -- (\paperwidth-0.8cm,-6cm+2pt);
+                -- (\paperwidth-0.6cm,0)
+                -- (\paperwidth-0.6cm,-10cm+2pt);
 
-            \draw[MPRibbonFrame, line width=1.15pt] (8.5mm,0) circle (2.1pt);
-            \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-0.8cm,-6cm) circle (2.1pt);
+            \draw[MPRibbonFrame, line width=1.15pt] (6mm,0) circle (2.1pt);
+            \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-0.6cm,-10cm) circle (2.1pt);
+        \fi
+    \end{tikzpicture}%
+}
+
+% ------------------------------------------
+% FOOTER SEPARATOR — GEOMETRIC ORNAMENT
+% ------------------------------------------
+
+\newcommand*{\MPFooterOrnament}{%
+    \begin{tikzpicture}[x=1pt,y=1pt,baseline=0pt]
+        \draw[white, line width=1pt] (0,0) circle (1pt);
+        \draw[white, line width=1pt] (\paperwidth,0) circle (1pt);
+
+        \ifodd\value{page}%
+            \draw[
+                MPRibbonFrame,
+                line width=1.15pt,
+                line cap=round,
+                line join=round,
+                rounded corners=12pt
+            ]
+                (12.8mm,1.75mm)
+                -- (0.6cm,1.75mm)
+                -- (0.6cm,15cm-2pt);
+
+            \draw[MPRibbonFrame, line width=1.15pt]
+                (\paperwidth-6mm,1.75mm) circle (2.1pt);
+
+            \draw[MPRibbonFrame, line width=1.15pt]
+                (0.6cm,15cm) circle (2.1pt);
+
+        \else
+            \draw[
+                MPRibbonFrame,
+                line width=1.15pt,
+                line cap=round,
+                line join=round
+            ]
+                (6mm+2pt,0)
+                -- (\paperwidth-5.2cm,0);
+
+            \node[text=MPRibbonFrame]
+                at (\paperwidth-3.6cm,0)
+                {\rl{دبیرستان افق گرگان}};
+
+            \draw[
+                MPRibbonFrame,
+                line width=1.15pt,
+                line cap=round,
+                line join=round,
+                rounded corners=12pt
+            ]
+                (\paperwidth-11.5mm,0)
+                -- (\paperwidth-0.6cm,0)
+                -- (\paperwidth-0.6cm,15cm-2pt);
+
+            \draw[MPRibbonFrame, line width=1.15pt]
+                (6mm,0) circle (2.1pt);
+
+            \draw[MPRibbonFrame, line width=1.15pt]
+                (\paperwidth-0.6cm,15cm) circle (2.1pt);
         \fi
     \end{tikzpicture}%
 }
@@ -153,6 +215,13 @@
     width=\paperwidth,
     contents={\MPHeaderOrnament}
 ]{scrheadings.head.below.line}
+
+% Footer ornament layer
+\ModifyLayer[
+    hoffset=0pt,
+    width=\paperwidth,
+    contents={\MPFooterOrnament}
+]{scrheadings.foot.above.line}
 
 \pagestyle{scrheadings}
 

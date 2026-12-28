@@ -1,0 +1,62 @@
+\begin{example}
+مطلوبست:
+\begin{LTR}
+    \begin{enumerate}[label=\alph*\lr{)}]
+        \item $P(A\mid A)=$
+        \item $P(A\mid A\cap B)=$
+        \item $P(\varnothing\mid A)=$
+        \item $P(S\mid A)=$
+        \item $P(A'\mid A)=$
+        \item \rl{اگر $A$ و $B$ ناسازگار باشند،} $\Longrightarrow P(A\mid B)=$
+        \item $P(A\cup B\mid A)=$
+    \end{enumerate}
+\end{LTR}
+\end{example}
+
+\begin{remark}
+\qquad
+$P(A'\mid B)=1-P(A\mid B)$
+\end{remark}
+
+\begin{remark}
+تعداد اعداد بخش‌پذیر بر $k$ در مجموعه
+$A=\{1,2,3,\ldots,n\}$ برابر است با:
+\qquad
+\(\displaystyle
+\left[\frac{n}{k}\right]
+\)
+\end{remark}
+
+\begin{example}
+عدد طبیعی و نابیشتر از $100$ را انتخاب می‌کنیم. احتمال آن‌که مضرب $4$ نباشد، اگر بدانیم مضرب $9$ می‌باشد، کدام است؟
+\end{example}
+
+\noindent\textbf{قانون ضرب احتمالات:}
+\[
+\begin{aligned}
+P(A\mid B)&=\frac{P(A\cap B)}{P(B)}
+\quad\Longrightarrow\quad
+\boxed{P(A\cap B)=P(B)\cdot P(A\mid B)}
+\\[1em]
+P(B\mid A)&=\frac{P(A\cap B)}{P(A)}
+\quad\Longrightarrow\quad
+\boxed{P(A\cap B)=P(A)\cdot P(B\mid A)}
+\end{aligned}
+\]
+
+\begin{example}
+دو مهره متوالیاً و بدون جایگذاری از جعبه‌ای که شامل $4$ مهرۀ سفید و $6$ مهرۀ سیاه است خارج می‌کنیم. مطلوبست احتمال آن‌که مهرۀ اول سفید و مهرۀ دوم سیاه باشد.
+\end{example}
+
+\begin{example}
+کیسه‌ای شامل $3$ مهرۀ سفید و $4$ مهرۀ سیاه است. دو مهره به تصادف و به صورت جداگانه و بدون جایگذاری از آن خارج می‌کنیم. احتمال آن‌که مهرۀ دوم سیاه باشد چقدر است؟
+\end{example}
+
+\begin{remark}
+همان‌طور که در مسألۀ قبل دیدیم، احتمال سیاه بودن مهره دوم برابر با احتمال ...
+\end{remark}
+
+\begin{remark}[نتیجه]
+    در حالت کلی در حالت مشابه این مثال که تعدادی مهره پشت سر هم و بدون جایگذاری از یک کیسه خارج می‌شوند، اگر انتخابی بی‌اهمیت باشد، می‌توان تصور کنیم این انتخاب انجام نشده است.
+\end{remark}
+    
