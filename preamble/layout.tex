@@ -162,6 +162,19 @@
                 MPRibbonFrame,
                 line width=1.15pt,
                 line cap=round,
+                line join=round
+            ]
+                (\paperwidth-6mm-2pt,1.75mm)
+                -- (10.5cm,1.75mm);
+
+            \node[text=MPRibbonFrame]
+                at (83mm,1.75mm)
+                {\detokenize{@ofogh_gorgan_highschool}};
+
+            \draw[
+                MPRibbonFrame,
+                line width=1.15pt,
+                line cap=round,
                 line join=round,
                 rounded corners=12pt
             ]
@@ -272,23 +285,24 @@
 \newcommand*{\MPPageNumberLeft}{%
     \ifMPPageNumbersEnabled
         \begin{tikzpicture}[remember picture,overlay]
-            \node[
-                anchor=south west,
-                draw=MPRibbonFrame,
-                fill=none,
-                line width=1.15pt,
-                line cap=round,
-                line join=round,
-                rounded corners=10pt,
-                minimum size=8.5mm,
-                inner sep=2pt
-            ]
-            at ([xshift=12mm,yshift=10mm]
-                current page.south west)
-            {%
-                {\usekomafont{pagenumber}
-                    \rl{\thepage}}%
-            };
+            % --- page number (unchanged position) ---
+            \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west] (pg) at ([xshift=12mm,yshift=10mm]current page.south west)
+                {\usekomafont{pagenumber}\rl{\thepage}};
+
+            % --- bale ---
+            \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=5mm of pg] (ig)
+                {\href{https://ble.ir/ofogh_gorgan_highschool}%
+                    {\includegraphics[height=5mm]{assets/logo-bale.pdf}}};
+
+            % --- telegram ---
+            \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=2mm of ig] (l1)
+                {\href{https://t.me/ofogh_gorgan_highschool}%
+                    {\includegraphics[width=5mm]{assets/logo-telegram.pdf}}};
+
+            % --- instagram ---
+            \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=2mm of l1] (l2)
+                {\href{https://Instagram.com/ofogh_gorgan_highschool}%
+                    {\includegraphics[height=5mm]{assets/logo-instagram.pdf}}};
         \end{tikzpicture}%
     \fi
 }
