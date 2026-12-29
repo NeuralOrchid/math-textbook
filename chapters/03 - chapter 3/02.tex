@@ -8,15 +8,16 @@
 \(f=\{(1,2),(5,4),(-2,1)\}\)، دامنه و برد تابع را بیابید.
 \end{example}
 
+\begin{minipage}{\linewidth}%
 \item اگر نمودار تابعی را داشته باشیم، به تصویر تمام نقاط روی محور \(x\)ها را دامنۀ تابع و به تصویر همۀ نقاط نمودار روی محور \(y\)ها را برد تابع گویند.
 
 \begin{flushleft}
 \vspace{-0.2\baselineskip}
 \begin{tikzpicture}[
-  x=0.49cm,
-  y=0.43cm,
-  line cap=round,
-  line join=round
+    x=0.49cm,
+    y=0.43cm,
+    line cap=round,
+    line join=round
 ]
 \draw[-{Stealth[length=2.2mm]},line width=0.85pt] (-1.8,0) -- (9.45,0);
 \draw[-{Stealth[length=2.2mm]},line width=0.85pt] (0,-1.2) -- (0,6.85);
@@ -25,7 +26,7 @@
 \draw[densely dotted,line width=0.8pt,MPSecondary] (2.56,0) -- (2.56,1.73) -- (0,1.73);
 \draw[densely dotted,line width=0.8pt,MPSecondary] (7.63,0) -- (7.63,5.98) -- (0,5.98);
 \draw[MPPrimary,line width=1.35pt]
-  plot[smooth,tension=0.8] coordinates {
+    plot[smooth,tension=0.8] coordinates {
     (2.56,1.73)
     (2.88,2.44)
     (3.33,3.04)
@@ -36,7 +37,7 @@
     (5.83,5.08)
     (6.56,5.77)
     (7.63,5.98)
-  };
+    };
 \fill[MPPrimary] (2.56,1.73) circle (1.7pt);
 \fill[MPPrimary] (7.63,5.98) circle (1.7pt);
 \node[anchor=west,font=\small] at (7.78,6.22) {$y=f(x)$};
@@ -45,6 +46,7 @@
 \end{tikzpicture}
 \end{flushleft}
 \vspace{-0.25\baselineskip}
+\end{minipage}
 
 \item اگر ضابطۀ تابعی را داشته باشیم، به مجموعۀ اعدادی که می‌توان به جای \(x\) جایگزین کرد تا \(y\) یا \(f(x)\) معنی‌دار گردد، دامنه گفته می‌شود و به جواب‌های حاصل از اعضای دامنۀ آن تابع، برد تابع گویند.
 \end{enumerate}

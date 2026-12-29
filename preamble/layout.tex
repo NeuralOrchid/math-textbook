@@ -49,7 +49,7 @@
 \ihead{%
     \ifodd\value{page}%
         % Odd pages: school logo — move toward center
-        \hfill\raisebox{1mm}{\MPHeaderLogo}\hspace*{8.5mm}%
+        \hfill%
     \else
         % Even pages: chapter title — move slightly right
         \hspace*{7mm}%
@@ -70,6 +70,7 @@
     \ifodd\value{page}%
         % Odd pages: teacher
         {%
+            \hfil
             \color{MPSecondary}%
             مدرس: \bfseries عبدالطیف پَقه
         }%
@@ -115,10 +116,9 @@
             ]
                 (\paperwidth-6mm-2pt,0)
                 -- (0.6cm,0)
-                -- (0.6cm,-10cm+2pt);
+                -- (0.6cm,-13cm);
 
             \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-6mm,0) circle (2.1pt);
-            \draw[MPRibbonFrame, line width=1.15pt] (0.6cm,-10cm) circle (2.1pt);
         \else
             \draw[
                 MPRibbonFrame,
@@ -140,10 +140,9 @@
             ]
                 (6.7cm,0)
                 -- (\paperwidth-0.6cm,0)
-                -- (\paperwidth-0.6cm,-10cm+2pt);
+                -- (\paperwidth-0.6cm,-12cm);
 
             \draw[MPRibbonFrame, line width=1.15pt] (6mm,0) circle (2.1pt);
-            \draw[MPRibbonFrame, line width=1.15pt] (\paperwidth-0.6cm,-10cm) circle (2.1pt);
         \fi
     \end{tikzpicture}%
 }
@@ -165,11 +164,7 @@
                 line join=round
             ]
                 (\paperwidth-6mm-2pt,1.75mm)
-                -- (10.5cm,1.75mm);
-
-            \node[text=MPRibbonFrame]
-                at (83mm,1.75mm)
-                {\detokenize{@ofogh_gorgan_highschool}};
+                -- (2.15cm,1.75mm);
 
             \draw[
                 MPRibbonFrame,
@@ -180,13 +175,10 @@
             ]
                 (12.8mm,1.75mm)
                 -- (0.6cm,1.75mm)
-                -- (0.6cm,15cm-2pt);
+                -- (0.6cm,15cm);
 
             \draw[MPRibbonFrame, line width=1.15pt]
                 (\paperwidth-6mm,1.75mm) circle (2.1pt);
-
-            \draw[MPRibbonFrame, line width=1.15pt]
-                (0.6cm,15cm) circle (2.1pt);
 
         \else
             \draw[
@@ -195,12 +187,8 @@
                 line cap=round,
                 line join=round
             ]
-                (6mm+2pt,0)
-                -- (\paperwidth-5.2cm,0);
-
-            \node[text=MPRibbonFrame]
-                at (\paperwidth-3.6cm,0)
-                {\rl{دبیرستان افق گرگان}};
+                (6mm+2pt,1.75mm)
+                -- (\paperwidth-2.05cm,1.75mm);
 
             \draw[
                 MPRibbonFrame,
@@ -209,15 +197,12 @@
                 line join=round,
                 rounded corners=12pt
             ]
-                (\paperwidth-11.5mm,0)
-                -- (\paperwidth-0.6cm,0)
-                -- (\paperwidth-0.6cm,15cm-2pt);
+                (\paperwidth-11.5mm,1.75mm)
+                -- (\paperwidth-0.6cm,1.75mm)
+                -- (\paperwidth-0.6cm,16cm);
 
             \draw[MPRibbonFrame, line width=1.15pt]
-                (6mm,0) circle (2.1pt);
-
-            \draw[MPRibbonFrame, line width=1.15pt]
-                (\paperwidth-0.6cm,15cm) circle (2.1pt);
+                (6mm,1.75mm) circle (2.1pt);
         \fi
     \end{tikzpicture}%
 }
@@ -289,20 +274,20 @@
             \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west] (pg) at ([xshift=12mm,yshift=10mm]current page.south west)
                 {\usekomafont{pagenumber}\rl{\thepage}};
 
-            % --- bale ---
-            \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=5mm of pg] (ig)
-                {\href{https://ble.ir/ofogh_gorgan_highschool}%
-                    {\includegraphics[height=5mm]{assets/logo-bale.pdf}}};
+            % % --- bale ---
+            % \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=5mm of pg] (ig)
+            %     {\href{https://ble.ir/ofogh_gorgan_highschool}%
+            %         {\includegraphics[height=5mm]{assets/logo-bale.pdf}}};
 
-            % --- telegram ---
-            \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=2mm of ig] (l1)
-                {\href{https://t.me/ofogh_gorgan_highschool}%
-                    {\includegraphics[width=5mm]{assets/logo-telegram.pdf}}};
+            % % --- telegram ---
+            % \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=2mm of ig] (l1)
+            %     {\href{https://t.me/ofogh_gorgan_highschool}%
+            %         {\includegraphics[width=5mm]{assets/logo-telegram.pdf}}};
 
-            % --- instagram ---
-            \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=2mm of l1] (l2)
-                {\href{https://Instagram.com/ofogh_gorgan_highschool}%
-                    {\includegraphics[height=5mm]{assets/logo-instagram.pdf}}};
+            % % --- instagram ---
+            % \node[draw=MPRibbonFrame,fill=none,line width=1.15pt,line cap=round,line join=round,rounded corners=10pt,minimum size=8.5mm,inner sep=2pt,anchor=south west, right=2mm of l1] (l2)
+            %     {\href{https://Instagram.com/ofogh_gorgan_highschool}%
+            %         {\includegraphics[height=5mm]{assets/logo-instagram.pdf}}};
         \end{tikzpicture}%
     \fi
 }
@@ -339,10 +324,10 @@
 % ==========================================
 
 % Even (2, 4, 6, ...) pages: bottom-right
-\lefoot*{\MPPageNumberRight}
+\lefoot{\MPPageNumberRight}
 
 % Odd (1, 3, 5, ...) pages: bottom-left
-\rofoot*{\MPPageNumberLeft}
+\rofoot{\MPPageNumberLeft}
 
 % Clear centered footer fields
 \cefoot*{}
